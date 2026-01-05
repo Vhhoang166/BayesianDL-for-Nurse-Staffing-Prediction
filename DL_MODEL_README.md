@@ -219,6 +219,8 @@ For a facility with census=100, previous CNA=200:
 4. **Computational Cost**: Bayesian inference is slower than deterministic models
 5. **Feature Engineering**: Requires careful feature selection and preprocessing
 
+*Note: For project-level limitations and business context, see `PROJECT_SUMMARY.md`.*
+
 ---
 
 ## Usage
@@ -265,10 +267,16 @@ std_original = scaler_y.inverse_transform(std_pred)
 
 ## Model Files
 
-- `bayesian_deep_learning.py`: Training script
-- `bayesian_staffing_model/`: Saved model directory
-- `bayesian_predictions.csv`: Test set predictions with uncertainty
-- `model_visualizations.py`: Visualization generation script
+### Scripts
+- `04_train_bayesian_model.py`: Training script (generates model files below)
+- `05_create_model_visualizations.py`: Model visualization generation script
+- `06_advanced_model_analysis.py`: Advanced model analysis script
+
+### Generated Files (Created by `04_train_bayesian_model.py`)
+- `bayesian_staffing_model/`: Saved model directory (generated after training)
+- `bayesian_predictions.csv`: Test set predictions with uncertainty (generated after training)
+
+**Note**: Model files are large and excluded from git (see `.gitignore`). Run `04_train_bayesian_model.py` to generate them.
 
 ---
 
@@ -296,6 +304,8 @@ seaborn >= 0.12
 6. **Explainability**: Add SHAP values or attention mechanisms
 7. **Hyperparameter Tuning**: Optimize architecture and training parameters
 
+*Note: For project-level future work, see `PROJECT_SUMMARY.md`.*
+
 ---
 
 ## References
@@ -303,10 +313,4 @@ seaborn >= 0.12
 - **TensorFlow Probability**: https://www.tensorflow.org/probability
 - **Variational Inference**: Blundell et al. (2015) "Weight Uncertainty in Neural Networks"
 - **CMS PBJ Data**: https://data.cms.gov/quality-of-care/payroll-based-journal-daily-nurse-staffing
-
----
-
-## Contact
-
-For questions or issues with the model, please refer to the project documentation or contact the development team.
 

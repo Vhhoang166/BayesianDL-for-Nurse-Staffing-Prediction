@@ -112,62 +112,8 @@ else:
 
 os.makedirs('visualizations', exist_ok=True)
 
-# 1. Model Architecture Visualization
-print("\n2. Creating model architecture visualization...")
-fig, ax = plt.subplots(figsize=(14, 10))
-ax.axis('off')
-
-# Draw model architecture
-layer_names = ['Input\n(16 features)', 'Bayesian Dense 1\n(128 units)', 
-               'Dropout\n(0.2)', 'Bayesian Dense 2\n(128 units)', 
-               'Dropout\n(0.2)', 'Bayesian Dense 3\n(128 units)', 
-               'Dropout\n(0.2)', 'Bayesian Output\n(Probabilistic)', 
-               'Output\n(3 targets\nwith uncertainty)']
-
-n_layers = len(layer_names)
-box_width = 2
-box_height = 1.5
-spacing = 0.5
-start_x = 1
-start_y = 5
-
-colors = ['#e8f4f8', '#c8e6f5', '#a8d8ea', '#88c8df', '#68b8d4', 
-          '#48a8c9', '#2898be', '#1e7aa3', '#156088']
-
-for i, (name, color) in enumerate(zip(layer_names, colors)):
-    x = start_x
-    y = start_y - i * (box_height + spacing)
-    
-    # Draw box
-    rect = plt.Rectangle((x, y), box_width, box_height, 
-                        facecolor=color, edgecolor='black', linewidth=2)
-    ax.add_patch(rect)
-    
-    # Add text
-    ax.text(x + box_width/2, y + box_height/2, name, 
-           ha='center', va='center', fontsize=10, fontweight='bold')
-    
-    # Draw arrow
-    if i < len(layer_names) - 1:
-        ax.arrow(x + box_width/2, y, 0, -spacing, 
-                head_width=0.15, head_length=0.1, fc='black', ec='black')
-
-# Add title and notes
-ax.text(start_x + box_width/2, start_y + 1, 
-       'Bayesian Neural Network Architecture', 
-       ha='center', fontsize=16, fontweight='bold')
-
-ax.text(start_x + box_width/2, start_y - (n_layers * (box_height + spacing)) - 0.5,
-       'Variational Inference | Probabilistic Outputs | Uncertainty Quantification',
-       ha='center', fontsize=10, style='italic')
-
-plt.tight_layout()
-plt.savefig('visualizations/model_architecture.png', dpi=300, bbox_inches='tight')
-plt.close()
-print("   Saved: model_architecture.png")
-
-# 2. Feature Importance (using permutation importance)
-print("3. Creating feature importance visualization...")
+# 1. Feature Importance (using permutation importance)
+print("\n2. Creating feature importance visualization...")
 
 # Sample subset for faster computation
 sample_size = min(2000, len(X_test_scaled))
@@ -210,8 +156,8 @@ plt.savefig('visualizations/model_feature_importance.png', dpi=300, bbox_inches=
 plt.close()
 print("   Saved: model_feature_importance.png")
 
-# 3. Prediction Distribution Comparison
-print("4. Creating prediction distribution comparison...")
+# 2. Prediction Distribution Comparison
+print("\n3. Creating prediction distribution comparison...")
 fig, axes = plt.subplots(1, 3, figsize=(18, 6))
 fig.suptitle('Prediction vs Actual Distribution Comparison', fontsize=16, fontweight='bold')
 
@@ -233,8 +179,8 @@ plt.savefig('visualizations/model_prediction_distributions.png', dpi=300, bbox_i
 plt.close()
 print("   Saved: model_prediction_distributions.png")
 
-# 4. Uncertainty Heatmap
-print("5. Creating uncertainty heatmap...")
+# 3. Uncertainty Heatmap
+print("\n4. Creating uncertainty heatmap...")
 fig, axes = plt.subplots(1, 3, figsize=(18, 6))
 fig.suptitle('Prediction Uncertainty Heatmap', fontsize=16, fontweight='bold')
 
@@ -261,8 +207,8 @@ plt.savefig('visualizations/model_uncertainty_heatmap.png', dpi=300, bbox_inches
 plt.close()
 print("   Saved: model_uncertainty_heatmap.png")
 
-# 5. Performance Metrics by State
-print("6. Creating performance metrics by state...")
+# 4. Performance Metrics by State
+print("\n5. Creating performance metrics by state...")
 # Get state information for test set
 test_indices = np.arange(len(X_test))
 test_df = df_clean.iloc[test_indices].copy()
@@ -343,8 +289,8 @@ plt.savefig('visualizations/model_performance_by_state.png', dpi=300, bbox_inche
 plt.close()
 print("   Saved: model_performance_by_state.png")
 
-# 7. Prediction Intervals Coverage
-print("7. Creating prediction interval coverage analysis...")
+# 5. Prediction Intervals Coverage
+print("\n6. Creating prediction interval coverage analysis...")
 fig, axes = plt.subplots(1, 3, figsize=(18, 6))
 fig.suptitle('Prediction Interval Coverage Analysis', fontsize=16, fontweight='bold')
 
@@ -405,8 +351,8 @@ plt.savefig('visualizations/model_coverage_analysis.png', dpi=300, bbox_inches='
 plt.close()
 print("   Saved: model_coverage_analysis.png")
 
-# 8. Error Analysis by Magnitude
-print("8. Creating error analysis by prediction magnitude...")
+# 6. Error Analysis by Magnitude
+print("\n7. Creating error analysis by prediction magnitude...")
 fig, axes = plt.subplots(1, 3, figsize=(18, 6))
 fig.suptitle('Error Analysis: Prediction Magnitude vs Error', fontsize=16, fontweight='bold')
 
@@ -443,8 +389,8 @@ plt.savefig('visualizations/model_error_analysis.png', dpi=300, bbox_inches='tig
 plt.close()
 print("   Saved: model_error_analysis.png")
 
-# 9. Model Summary Dashboard
-print("9. Creating model summary dashboard...")
+# 7. Model Summary Dashboard
+print("\n8. Creating model summary dashboard...")
 fig = plt.figure(figsize=(20, 12))
 gs = fig.add_gridspec(3, 3, hspace=0.3, wspace=0.3)
 
@@ -546,14 +492,13 @@ print("   Saved: model_summary_dashboard.png")
 print("\n" + "="*80)
 print("MODEL VISUALIZATIONS COMPLETE!")
 print("="*80)
-print("\nCreated 9 visualization files:")
-print("  1. model_architecture.png")
-print("  2. model_feature_importance.png")
-print("  3. model_prediction_distributions.png")
-print("  4. model_uncertainty_heatmap.png")
-print("  5. model_performance_by_state.png")
-print("  6. model_coverage_analysis.png")
-print("  7. model_error_analysis.png")
-print("  8. model_summary_dashboard.png")
-print("  9. (plus existing training visualizations)")
+print("\nCreated 8 visualization files:")
+print("  1. model_feature_importance.png")
+print("  2. model_prediction_distributions.png")
+print("  3. model_uncertainty_heatmap.png")
+print("  4. model_performance_by_state.png")
+print("  5. model_coverage_analysis.png")
+print("  6. model_error_analysis.png")
+print("  7. model_summary_dashboard.png")
+print("  8. (plus existing training visualizations)")
 

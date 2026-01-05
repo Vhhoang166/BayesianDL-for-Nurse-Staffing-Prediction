@@ -3,23 +3,34 @@ import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 import warnings
+import os
 warnings.filterwarnings('ignore')
 
 # Set style
 sns.set_style("whitegrid")
 plt.rcParams['figure.figsize'] = (12, 8)
 
-# Load data
-print("Loading data...")
+# Load and merge all 3 CSV files
+print("="*80)
+print("MERGING CSV FILES AND CREATING VISUALIZATIONS")
+print("="*80)
+
 ct_df = pd.read_csv('pbj_data_connecticut.csv')
 fl_df = pd.read_csv('pbj_data_florida.csv')
 in_df = pd.read_csv('pbj_data_indiana.csv')
 
-ct_df['STATE_FULL'] = 'Connecticut'
-fl_df['STATE_FULL'] = 'Florida'
-in_df['STATE_FULL'] = 'Indiana'
+print(f"Connecticut: {len(ct_df):,} rows")
+print(f"Florida: {len(fl_df):,} rows")
+print(f"Indiana: {len(in_df):,} rows")
 
+# Merge into single dataframe
 all_df = pd.concat([ct_df, fl_df, in_df], ignore_index=True)
+
+# Save merged CSV
+merged_file = 'pbj_data_all_states.csv'
+all_df.to_csv(merged_file, index=False)
+print(f"\nMerged CSV saved: {merged_file}")
+print(f"Total rows: {len(all_df):,}")
 
 # Convert WorkDate to datetime
 all_df['WorkDate'] = pd.to_datetime(all_df['WorkDate'], format='%Y%m%d')
@@ -29,6 +40,7 @@ all_df['MonthName'] = all_df['WorkDate'].dt.month_name()
 all_df['DayOfWeek'] = all_df['WorkDate'].dt.day_name()
 all_df['DayOfWeekNum'] = all_df['WorkDate'].dt.dayofweek
 all_df['Weekend'] = all_df['DayOfWeekNum'].isin([5, 6])
+all_df['Quarter'] = all_df['WorkDate'].dt.quarter
 
 # Calculate derived metrics
 all_df['Total_Staff_Hours'] = all_df['Hrs_RN'] + all_df['Hrs_LPN'] + all_df['Hrs_CNA']
@@ -37,18 +49,23 @@ all_df['LPN_per_Patient'] = all_df['Hrs_LPN'] / (all_df['MDScensus'] + 1)
 all_df['CNA_per_Patient'] = all_df['Hrs_CNA'] / (all_df['MDScensus'] + 1)
 
 # Create output directory
-import os
 os.makedirs('visualizations', exist_ok=True)
 
-print(f"Loaded {len(all_df):,} total records")
-print("Creating visualizations...\n")
+print("\n" + "="*80)
+print("CREATING VISUALIZATIONS")
+print("="*80)
+print()
 
 # 1. Distribution of Staffing Hours by State
 print("1. Creating distribution plots...")
 fig, axes = plt.subplots(2, 2, figsize=(16, 12))
 fig.suptitle('Distribution of Staffing Hours by State', fontsize=16, fontweight='bold')
 
-axes[0, 0].hist([ct_df['Hrs_RN'], fl_df['Hrs_RN'], in_df['Hrs_RN']], 
+ct_data = all_df[all_df['STATE'] == 'CT']
+fl_data = all_df[all_df['STATE'] == 'FL']
+in_data = all_df[all_df['STATE'] == 'IN']
+
+axes[0, 0].hist([ct_data['Hrs_RN'], fl_data['Hrs_RN'], in_data['Hrs_RN']], 
                 bins=50, alpha=0.7, label=['CT', 'FL', 'IN'], color=['blue', 'orange', 'green'])
 axes[0, 0].set_title('RN Hours Distribution', fontweight='bold')
 axes[0, 0].set_xlabel('Hours')
@@ -56,7 +73,7 @@ axes[0, 0].set_ylabel('Frequency')
 axes[0, 0].legend()
 axes[0, 0].grid(True, alpha=0.3)
 
-axes[0, 1].hist([ct_df['Hrs_LPN'], fl_df['Hrs_LPN'], in_df['Hrs_LPN']], 
+axes[0, 1].hist([ct_data['Hrs_LPN'], fl_data['Hrs_LPN'], in_data['Hrs_LPN']], 
                 bins=50, alpha=0.7, label=['CT', 'FL', 'IN'], color=['blue', 'orange', 'green'])
 axes[0, 1].set_title('LPN Hours Distribution', fontweight='bold')
 axes[0, 1].set_xlabel('Hours')
@@ -64,7 +81,7 @@ axes[0, 1].set_ylabel('Frequency')
 axes[0, 1].legend()
 axes[0, 1].grid(True, alpha=0.3)
 
-axes[1, 0].hist([ct_df['Hrs_CNA'], fl_df['Hrs_CNA'], in_df['Hrs_CNA']], 
+axes[1, 0].hist([ct_data['Hrs_CNA'], fl_data['Hrs_CNA'], in_data['Hrs_CNA']], 
                 bins=50, alpha=0.7, label=['CT', 'FL', 'IN'], color=['blue', 'orange', 'green'])
 axes[1, 0].set_title('CNA Hours Distribution', fontweight='bold')
 axes[1, 0].set_xlabel('Hours')
@@ -72,7 +89,7 @@ axes[1, 0].set_ylabel('Frequency')
 axes[1, 0].legend()
 axes[1, 0].grid(True, alpha=0.3)
 
-axes[1, 1].hist([ct_df['MDScensus'], fl_df['MDScensus'], in_df['MDScensus']], 
+axes[1, 1].hist([ct_data['MDScensus'], fl_data['MDScensus'], in_data['MDScensus']], 
                 bins=50, alpha=0.7, label=['CT', 'FL', 'IN'], color=['blue', 'orange', 'green'])
 axes[1, 1].set_title('MDS Census Distribution', fontweight='bold')
 axes[1, 1].set_xlabel('Census Count')
@@ -90,9 +107,9 @@ print("2. Creating time series plots...")
 fig, axes = plt.subplots(3, 1, figsize=(16, 12))
 fig.suptitle('Time Series of Staffing Hours (Daily Averages by State)', fontsize=16, fontweight='bold')
 
-for idx, (state_df, state_name) in enumerate([(ct_df, 'Connecticut'), (fl_df, 'Florida'), (in_df, 'Indiana')]):
-    state_df['WorkDate'] = pd.to_datetime(state_df['WorkDate'], format='%Y%m%d')
-    daily_avg = state_df.groupby('WorkDate').agg({
+for idx, (state_code, state_name) in enumerate([('CT', 'Connecticut'), ('FL', 'Florida'), ('IN', 'Indiana')]):
+    state_data = all_df[all_df['STATE'] == state_code]
+    daily_avg = state_data.groupby('WorkDate').agg({
         'Hrs_RN': 'mean',
         'Hrs_LPN': 'mean',
         'Hrs_CNA': 'mean',
@@ -118,21 +135,21 @@ print("3. Creating box plots...")
 fig, axes = plt.subplots(1, 3, figsize=(18, 6))
 fig.suptitle('Staffing Hours Comparison Across States', fontsize=16, fontweight='bold')
 
-staffing_data = pd.melt(all_df, id_vars=['STATE_FULL'], 
+staffing_data = pd.melt(all_df, id_vars=['STATE'], 
                         value_vars=['Hrs_RN', 'Hrs_LPN', 'Hrs_CNA'],
                         var_name='Staff_Type', value_name='Hours')
 
-sns.boxplot(data=staffing_data, x='Staff_Type', y='Hours', hue='STATE_FULL', ax=axes[0])
+sns.boxplot(data=staffing_data, x='Staff_Type', y='Hours', hue='STATE', ax=axes[0])
 axes[0].set_title('All Staffing Types', fontweight='bold')
 axes[0].set_xticklabels(['RN', 'LPN', 'CNA'])
 axes[0].tick_params(axis='x', rotation=0)
 
-sns.boxplot(data=all_df, x='STATE_FULL', y='Hrs_RN', ax=axes[1])
+sns.boxplot(data=all_df, x='STATE', y='Hrs_RN', ax=axes[1])
 axes[1].set_title('RN Hours by State', fontweight='bold')
 axes[1].set_xlabel('State')
 axes[1].set_ylabel('Hours')
 
-sns.boxplot(data=all_df, x='STATE_FULL', y='Hrs_CNA', ax=axes[2])
+sns.boxplot(data=all_df, x='STATE', y='Hrs_CNA', ax=axes[2])
 axes[2].set_title('CNA Hours by State', fontweight='bold')
 axes[2].set_xlabel('State')
 axes[2].set_ylabel('Hours')
@@ -162,7 +179,7 @@ print("5. Creating day-of-week analysis...")
 day_order = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 all_df['DayOfWeek'] = pd.Categorical(all_df['DayOfWeek'], categories=day_order, ordered=True)
 
-day_avg = all_df.groupby(['DayOfWeek', 'STATE_FULL']).agg({
+day_avg = all_df.groupby(['DayOfWeek', 'STATE']).agg({
     'Hrs_RN': 'mean',
     'Hrs_LPN': 'mean',
     'Hrs_CNA': 'mean'
@@ -172,7 +189,7 @@ fig, axes = plt.subplots(1, 3, figsize=(18, 6))
 fig.suptitle('Average Staffing Hours by Day of Week', fontsize=16, fontweight='bold')
 
 for idx, staff_type in enumerate(['Hrs_RN', 'Hrs_LPN', 'Hrs_CNA']):
-    pivot_data = day_avg.pivot(index='DayOfWeek', columns='STATE_FULL', values=staff_type)
+    pivot_data = day_avg.pivot(index='DayOfWeek', columns='STATE', values=staff_type)
     pivot_data.plot(kind='bar', ax=axes[idx], width=0.8)
     axes[idx].set_title(staff_type.replace('Hrs_', ''), fontweight='bold')
     axes[idx].set_xlabel('Day of Week')
@@ -211,7 +228,6 @@ axes[1, 0].set_xlabel('MDS Census')
 axes[1, 0].set_ylabel('CNA Hours')
 axes[1, 0].grid(True, alpha=0.3)
 
-sample_df['Total_Staff_Hours'] = sample_df['Hrs_RN'] + sample_df['Hrs_LPN'] + sample_df['Hrs_CNA']
 axes[1, 1].scatter(sample_df['MDScensus'], sample_df['Total_Staff_Hours'], alpha=0.3, s=10, color='purple')
 axes[1, 1].set_title('Census vs Total Staffing Hours', fontweight='bold')
 axes[1, 1].set_xlabel('MDS Census')
@@ -272,7 +288,7 @@ fig, axes = plt.subplots(1, 3, figsize=(18, 6))
 fig.suptitle('Staffing Hours Distribution (Violin Plots) by State', fontsize=16, fontweight='bold')
 
 for idx, (var, title) in enumerate([('Hrs_RN', 'RN Hours'), ('Hrs_LPN', 'LPN Hours'), ('Hrs_CNA', 'CNA Hours')]):
-    sns.violinplot(data=all_df, x='STATE_FULL', y=var, ax=axes[idx], palette='Set2')
+    sns.violinplot(data=all_df, x='STATE', y=var, ax=axes[idx], palette='Set2')
     axes[idx].set_title(title, fontweight='bold', fontsize=12)
     axes[idx].set_xlabel('State')
     axes[idx].set_ylabel('Hours')
@@ -289,7 +305,7 @@ month_order = ['January', 'February', 'March', 'April', 'May', 'June',
                'July', 'August', 'September', 'October', 'November', 'December']
 all_df['MonthName'] = pd.Categorical(all_df['MonthName'], categories=month_order, ordered=True)
 
-monthly_avg = all_df.groupby(['MonthName', 'STATE_FULL']).agg({
+monthly_avg = all_df.groupby(['MonthName', 'STATE']).agg({
     'Hrs_RN': 'mean',
     'Hrs_LPN': 'mean',
     'Hrs_CNA': 'mean',
@@ -302,8 +318,8 @@ fig.suptitle('Monthly Patterns in Staffing and Census', fontsize=16, fontweight=
 for idx, (var, title) in enumerate([('Hrs_RN', 'RN Hours'), ('Hrs_LPN', 'LPN Hours'), 
                                      ('Hrs_CNA', 'CNA Hours'), ('MDScensus', 'MDS Census')]):
     ax = axes[idx // 2, idx % 2]
-    for state in ['Connecticut', 'Florida', 'Indiana']:
-        state_data = monthly_avg[monthly_avg['STATE_FULL'] == state]
+    for state in ['CT', 'FL', 'IN']:
+        state_data = monthly_avg[monthly_avg['STATE'] == state]
         ax.plot(state_data['MonthName'], state_data[var], marker='o', label=state, linewidth=2)
     ax.set_title(title, fontweight='bold')
     ax.set_xlabel('Month')
@@ -325,25 +341,25 @@ fig.suptitle('Staffing Efficiency: Hours per Patient', fontsize=16, fontweight='
 ratio_df = all_df[(all_df['RN_per_Patient'] < 5) & (all_df['LPN_per_Patient'] < 5) & 
                   (all_df['CNA_per_Patient'] < 10) & (all_df['MDScensus'] > 0)]
 
-sns.boxplot(data=ratio_df, x='STATE_FULL', y='RN_per_Patient', ax=axes[0, 0], palette='pastel')
+sns.boxplot(data=ratio_df, x='STATE', y='RN_per_Patient', ax=axes[0, 0], palette='pastel')
 axes[0, 0].set_title('RN Hours per Patient', fontweight='bold')
 axes[0, 0].set_xlabel('State')
 axes[0, 0].set_ylabel('Hours per Patient')
 axes[0, 0].grid(True, alpha=0.3, axis='y')
 
-sns.boxplot(data=ratio_df, x='STATE_FULL', y='LPN_per_Patient', ax=axes[0, 1], palette='pastel')
+sns.boxplot(data=ratio_df, x='STATE', y='LPN_per_Patient', ax=axes[0, 1], palette='pastel')
 axes[0, 1].set_title('LPN Hours per Patient', fontweight='bold')
 axes[0, 1].set_xlabel('State')
 axes[0, 1].set_ylabel('Hours per Patient')
 axes[0, 1].grid(True, alpha=0.3, axis='y')
 
-sns.boxplot(data=ratio_df, x='STATE_FULL', y='CNA_per_Patient', ax=axes[1, 0], palette='pastel')
+sns.boxplot(data=ratio_df, x='STATE', y='CNA_per_Patient', ax=axes[1, 0], palette='pastel')
 axes[1, 0].set_title('CNA Hours per Patient', fontweight='bold')
 axes[1, 0].set_xlabel('State')
 axes[1, 0].set_ylabel('Hours per Patient')
 axes[1, 0].grid(True, alpha=0.3, axis='y')
 
-sns.boxplot(data=ratio_df, x='STATE_FULL', y='Total_Staff_Hours', ax=axes[1, 1], palette='pastel')
+sns.boxplot(data=ratio_df, x='STATE', y='Total_Staff_Hours', ax=axes[1, 1], palette='pastel')
 axes[1, 1].set_title('Total Staffing Hours', fontweight='bold')
 axes[1, 1].set_xlabel('State')
 axes[1, 1].set_ylabel('Hours')
@@ -356,7 +372,7 @@ print("   Saved: 10_staffing_ratios.png")
 
 # 11. Weekend vs Weekday
 print("11. Creating weekend vs weekday comparison...")
-weekend_comparison = all_df.groupby(['STATE_FULL', 'Weekend']).agg({
+weekend_comparison = all_df.groupby(['STATE', 'Weekend']).agg({
     'Hrs_RN': 'mean',
     'Hrs_LPN': 'mean',
     'Hrs_CNA': 'mean',
@@ -367,7 +383,7 @@ fig, axes = plt.subplots(1, 3, figsize=(18, 6))
 fig.suptitle('Weekend vs Weekday Staffing Comparison', fontsize=16, fontweight='bold')
 
 for idx, (var, title) in enumerate([('Hrs_RN', 'RN Hours'), ('Hrs_LPN', 'LPN Hours'), ('Hrs_CNA', 'CNA Hours')]):
-    pivot_data = weekend_comparison.pivot(index='STATE_FULL', columns='Weekend', values=var)
+    pivot_data = weekend_comparison.pivot(index='STATE', columns='Weekend', values=var)
     pivot_data.columns = ['Weekday', 'Weekend']
     pivot_data.plot(kind='bar', ax=axes[idx], width=0.8, color=['#66b3ff', '#ff9999'])
     axes[idx].set_title(title, fontweight='bold')
@@ -391,8 +407,8 @@ fig, axes = plt.subplots(1, 3, figsize=(18, 6))
 fig.suptitle('Heatmap: Average Staffing Hours by Day of Week and State', fontsize=16, fontweight='bold')
 
 for idx, var in enumerate(['Hrs_RN', 'Hrs_LPN', 'Hrs_CNA']):
-    heatmap_data = all_df.groupby(['DayOfWeek', 'STATE_FULL'])[var].mean().reset_index()
-    heatmap_pivot = heatmap_data.pivot(index='DayOfWeek', columns='STATE_FULL', values=var)
+    heatmap_data = all_df.groupby(['DayOfWeek', 'STATE'])[var].mean().reset_index()
+    heatmap_pivot = heatmap_data.pivot(index='DayOfWeek', columns='STATE', values=var)
     
     sns.heatmap(heatmap_pivot, annot=True, fmt='.1f', cmap='YlOrRd', ax=axes[idx], 
                 cbar_kws={'label': 'Average Hours'}, linewidths=0.5)
@@ -407,14 +423,14 @@ print("   Saved: 12_heatmap_day_state.png")
 
 # 13. Top Facilities
 print("13. Creating top facilities analysis...")
-facility_totals = all_df.groupby(['PROVNAME', 'STATE_FULL']).agg({
+facility_totals = all_df.groupby(['PROVNAME', 'STATE']).agg({
     'Hrs_RN': 'sum',
     'Hrs_LPN': 'sum',
     'Hrs_CNA': 'sum',
     'MDScensus': 'mean',
     'WorkDate': 'count'
 }).reset_index()
-facility_totals.columns = ['PROVNAME', 'STATE_FULL', 'Total_RN', 'Total_LPN', 'Total_CNA', 'Avg_Census', 'Days']
+facility_totals.columns = ['PROVNAME', 'STATE', 'Total_RN', 'Total_LPN', 'Total_CNA', 'Avg_Census', 'Days']
 facility_totals['Total_Staff'] = facility_totals['Total_RN'] + facility_totals['Total_LPN'] + facility_totals['Total_CNA']
 
 top_facilities = facility_totals.nlargest(10, 'Total_Staff')
@@ -452,7 +468,7 @@ print("   Saved: 13_top_facilities.png")
 # 14. Cumulative Staffing
 print("14. Creating cumulative staffing...")
 all_df_sorted = all_df.sort_values('WorkDate')
-cumulative = all_df_sorted.groupby(['WorkDate', 'STATE_FULL']).agg({
+cumulative = all_df_sorted.groupby(['WorkDate', 'STATE']).agg({
     'Hrs_RN': 'sum',
     'Hrs_LPN': 'sum',
     'Hrs_CNA': 'sum'
@@ -462,8 +478,8 @@ fig, axes = plt.subplots(3, 1, figsize=(16, 12))
 fig.suptitle('Cumulative Staffing Hours Over Time by State', fontsize=16, fontweight='bold')
 
 for idx, (var, title) in enumerate([('Hrs_RN', 'RN'), ('Hrs_LPN', 'LPN'), ('Hrs_CNA', 'CNA')]):
-    for state in ['Connecticut', 'Florida', 'Indiana']:
-        state_data = cumulative[cumulative['STATE_FULL'] == state].copy()
+    for state in ['CT', 'FL', 'IN']:
+        state_data = cumulative[cumulative['STATE'] == state].copy()
         state_data['Cumulative'] = state_data[var].cumsum()
         axes[idx].plot(state_data['WorkDate'], state_data['Cumulative'], label=state, linewidth=2)
     axes[idx].set_title(f'Cumulative {title} Hours', fontweight='bold')
@@ -479,7 +495,7 @@ print("   Saved: 14_cumulative_staffing.png")
 
 # 15. Staffing Mix
 print("15. Creating staffing mix analysis...")
-facility_daily = all_df.groupby(['PROVNAME', 'STATE_FULL']).agg({
+facility_daily = all_df.groupby(['PROVNAME', 'STATE']).agg({
     'Hrs_RN': 'mean',
     'Hrs_LPN': 'mean',
     'Hrs_CNA': 'mean'
@@ -489,7 +505,7 @@ facility_daily['RN_Pct'] = (facility_daily['Hrs_RN'] / facility_daily['Total']) 
 facility_daily['LPN_Pct'] = (facility_daily['Hrs_LPN'] / facility_daily['Total']) * 100
 facility_daily['CNA_Pct'] = (facility_daily['Hrs_CNA'] / facility_daily['Total']) * 100
 
-state_mix = facility_daily.groupby('STATE_FULL')[['RN_Pct', 'LPN_Pct', 'CNA_Pct']].mean()
+state_mix = facility_daily.groupby('STATE')[['RN_Pct', 'LPN_Pct', 'CNA_Pct']].mean()
 
 fig, axes = plt.subplots(1, 2, figsize=(18, 6))
 fig.suptitle('Staffing Mix Analysis', fontsize=16, fontweight='bold')
@@ -552,5 +568,5 @@ print("   Saved: 16_density_plots.png")
 print("\n" + "="*80)
 print("ALL VISUALIZATIONS CREATED SUCCESSFULLY!")
 print("="*80)
-print(f"\nTotal: 16 PNG files created in 'visualizations/' directory")
-
+print(f"\nMerged CSV file: pbj_data_all_states.csv ({len(all_df):,} rows)")
+print(f"Total: 16 PNG files created in 'visualizations/' directory")

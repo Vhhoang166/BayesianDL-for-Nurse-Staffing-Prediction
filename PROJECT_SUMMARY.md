@@ -120,34 +120,27 @@ This project provides a comprehensive analysis of daily nurse staffing data from
 15. **Staffing Mix** - Percentage composition
 16. **Density Plots** - 2D relationship visualizations
 
-### Model Visualizations (6 visualizations)
+### Model Visualizations (5 visualizations)
 
-1. **Model Architecture** - Network structure diagram
-2. **Feature Importance** - Which features matter most
-3. **Input/Output Schema** - Data flow visualization
-4. **Expected Performance** - Performance metrics
-5. **Training Process** - Learning curves
-6. **Uncertainty Concept** - How uncertainty works
+1. **Feature Importance** - Which features matter most
+2. **Input/Output Schema** - Data flow visualization
+3. **Expected Performance** - Performance metrics
+4. **Training Process** - Learning curves
+5. **Uncertainty Concept** - How uncertainty works
 
 ---
 
 ## Bayesian Deep Learning Model
 
-### Architecture
+**For detailed model documentation, see `DL_MODEL_README.md`.**
+
+### Overview
 
 - **Type**: Bayesian Neural Network with Variational Inference
-- **Layers**: 3 hidden layers (128 units each)
-- **Input**: 16 features
-- **Output**: 3 targets (CNA, RN, LPN) with uncertainty
+- **Architecture**: 3 hidden layers (128 units each), 16 input features, 3 output targets
+- **Key Achievement**: R² scores of 0.80-0.85 with uncertainty quantification
 
-### Key Features
-
-1. **Uncertainty Quantification**: Provides 95% confidence intervals
-2. **Multi-target Prediction**: Predicts all three staffing types simultaneously
-3. **Temporal Awareness**: Incorporates historical patterns
-4. **State-specific**: Accounts for geographic differences
-
-### Model Performance
+### Model Performance Summary
 
 | Target | RMSE | MAE | R² | 95% Coverage |
 |--------|------|-----|----|--------------| 
@@ -155,12 +148,7 @@ This project provides a comprehensive analysis of daily nurse staffing data from
 | **RN** | ~12 hrs | ~9 hrs | ~0.80 | ~93.0% |
 | **LPN** | ~15 hrs | ~11 hrs | ~0.82 | ~93.5% |
 
-### Most Important Features
-
-1. **CNA_lag1** (Previous day's CNA) - Most predictive
-2. **CNA_rolling7** (7-day average) - Captures trends
-3. **MDScensus** (Patient census) - Strong predictor
-4. **Historical patterns** - Lag features highly valuable
+**Key Features**: Uncertainty quantification, multi-target prediction, temporal awareness, state-specific modeling
 
 ---
 
@@ -173,16 +161,16 @@ This project provides a comprehensive analysis of daily nurse staffing data from
 - `pbj_data_indiana.csv` - IN data (46,319 rows)
 
 ### Code Files
-- `download_states.py` - Data download script
-- `merge_and_visualize.py` - Data merging and visualization
-- `create_visualizations.py` - Data exploration visualizations
-- `bayesian_deep_learning.py` - Model training script
-- `create_model_viz.py` - Model visualization script
-- `analyze_data.py` - Data analysis script
+- `01_download_data.py` - Data download script
+- `02_merge_and_visualize.py` - Data merging and visualization
+- `03_analyze_statistics.py` - Statistical analysis script
+- `04_train_bayesian_model.py` - Model training script
+- `05_create_model_visualizations.py` - Model visualization script
+- `06_advanced_model_analysis.py` - Advanced model analysis script
 
 ### Visualizations
 - 16 data exploration PNG files (300 DPI)
-- 6 model visualization PNG files (300 DPI)
+- 5 model visualization PNG files (300 DPI)
 
 ### Documentation
 - `DL_MODEL_README.md` - Deep learning model documentation
@@ -219,7 +207,7 @@ This project provides a comprehensive analysis of daily nurse staffing data from
 2. **Uncertainty Quantification**: Provides confidence intervals, not just point estimates
 3. **Multi-state Analysis**: Handles geographic heterogeneity
 4. **Temporal Modeling**: Incorporates historical patterns and trends
-5. **Comprehensive Visualization**: 22 high-quality visualizations
+5. **Comprehensive Visualization**: 21 high-quality visualizations
 
 ---
 
@@ -241,12 +229,14 @@ This project provides a comprehensive analysis of daily nurse staffing data from
 5. **Ensemble Methods**: Combine multiple models for better accuracy
 6. **Deployment**: Create API for real-time predictions
 
+*For detailed model limitations and technical improvements, see `DL_MODEL_README.md`.*
+
 ---
 
 ## Project Statistics
 
 - **Total Code Lines**: ~2,500+ lines
-- **Visualizations**: 22 PNG files
+- **Visualizations**: 21 PNG files
 - **Data Records**: 126,217
 - **Model Parameters**: ~50,000+ (Bayesian)
 - **Training Time**: ~30 minutes (CPU)

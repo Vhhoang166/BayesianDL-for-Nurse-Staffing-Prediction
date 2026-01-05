@@ -12,61 +12,8 @@ print("="*80)
 
 os.makedirs('visualizations', exist_ok=True)
 
-# 1. Model Architecture Diagram
-print("\n1. Creating model architecture diagram...")
-fig, ax = plt.subplots(figsize=(14, 10))
-ax.axis('off')
-
-layer_info = [
-    ('Input Layer', '16 Features\n(MDScensus, RN, LPN, Month, etc.)', '#e8f4f8'),
-    ('Bayesian Dense 1', '128 Units\nVariational Inference', '#c8e6f5'),
-    ('Dropout', 'Rate: 0.2', '#a8d8ea'),
-    ('Bayesian Dense 2', '128 Units\nVariational Inference', '#88c8df'),
-    ('Dropout', 'Rate: 0.2', '#68b8d4'),
-    ('Bayesian Dense 3', '128 Units\nVariational Inference', '#48a8c9'),
-    ('Dropout', 'Rate: 0.2', '#2898be'),
-    ('Bayesian Output', 'Probabilistic Layer\nUncertainty Quantification', '#1e7aa3'),
-    ('Output Distribution', '3 Targets\n(CNA, RN, LPN)\nwith Confidence Intervals', '#156088')
-]
-
-box_width = 2.5
-box_height = 1.8
-spacing = 0.6
-start_x = 1
-start_y = 8
-
-for i, (name, details, color) in enumerate(layer_info):
-    x = start_x
-    y = start_y - i * (box_height + spacing)
-    
-    rect = plt.Rectangle((x, y), box_width, box_height, 
-                        facecolor=color, edgecolor='black', linewidth=2.5)
-    ax.add_patch(rect)
-    
-    ax.text(x + box_width/2, y + box_height - 0.4, name, 
-           ha='center', va='top', fontsize=12, fontweight='bold')
-    ax.text(x + box_width/2, y + box_height/2 - 0.2, details, 
-           ha='center', va='center', fontsize=9)
-    
-    if i < len(layer_info) - 1:
-        ax.arrow(x + box_width/2, y, 0, -spacing, 
-                head_width=0.2, head_length=0.15, fc='black', ec='black', linewidth=2)
-
-ax.text(start_x + box_width/2, start_y + 1.5, 
-       'Bayesian Deep Neural Network Architecture', 
-       ha='center', fontsize=18, fontweight='bold')
-
-ax.text(start_x + box_width/2, start_y - (len(layer_info) * (box_height + spacing)) - 0.5,
-       'Key Features: Variational Inference | Probabilistic Outputs | Uncertainty Quantification',
-       ha='center', fontsize=11, style='italic')
-
-plt.tight_layout()
-plt.savefig('visualizations/model_architecture.png', dpi=300, bbox_inches='tight')
-plt.close()
-print("   Saved: model_architecture.png")
-
-# 2. Feature Importance (based on correlation)
-print("2. Creating feature importance visualization...")
+# 1. Feature Importance (based on correlation)
+print("\n1. Creating feature importance visualization...")
 df = pd.read_csv('pbj_data_all_states.csv')
 df['WorkDate'] = pd.to_datetime(df['WorkDate'], format='%Y%m%d')
 
@@ -115,8 +62,8 @@ plt.savefig('visualizations/model_feature_importance.png', dpi=300, bbox_inches=
 plt.close()
 print("   Saved: model_feature_importance.png")
 
-# 3. Model Input/Output Schema
-print("3. Creating input/output schema...")
+# 2. Model Input/Output Schema
+print("\n2. Creating input/output schema...")
 fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16, 8))
 fig.suptitle('Model Input/Output Schema', fontsize=18, fontweight='bold')
 
@@ -170,8 +117,8 @@ plt.savefig('visualizations/model_io_schema.png', dpi=300, bbox_inches='tight')
 plt.close()
 print("   Saved: model_io_schema.png")
 
-# 4. Expected Model Performance (based on data characteristics)
-print("4. Creating expected performance metrics...")
+# 3. Expected Model Performance (based on data characteristics)
+print("\n3. Creating expected performance metrics...")
 # Calculate baseline metrics from data
 df_clean = df[['Hrs_CNA', 'Hrs_RN', 'Hrs_LPN', 'MDScensus', 'STATE']].dropna()
 
@@ -232,8 +179,8 @@ plt.savefig('visualizations/model_expected_performance.png', dpi=300, bbox_inche
 plt.close()
 print("   Saved: model_expected_performance.png")
 
-# 5. Model Training Process
-print("5. Creating training process visualization...")
+# 4. Model Training Process
+print("\n4. Creating training process visualization...")
 fig, axes = plt.subplots(1, 2, figsize=(16, 6))
 fig.suptitle('Bayesian Neural Network Training Process', fontsize=16, fontweight='bold')
 
@@ -265,8 +212,8 @@ plt.savefig('visualizations/model_training_process.png', dpi=300, bbox_inches='t
 plt.close()
 print("   Saved: model_training_process.png")
 
-# 6. Uncertainty Concept Visualization
-print("6. Creating uncertainty concept visualization...")
+# 5. Uncertainty Concept Visualization
+print("\n5. Creating uncertainty concept visualization...")
 fig, axes = plt.subplots(1, 3, figsize=(18, 6))
 fig.suptitle('Bayesian Uncertainty Quantification Concept', fontsize=16, fontweight='bold')
 
@@ -300,11 +247,10 @@ print("   Saved: model_uncertainty_concept.png")
 print("\n" + "="*80)
 print("MODEL VISUALIZATIONS CREATED!")
 print("="*80)
-print("\nCreated 6 visualization files:")
-print("  1. model_architecture.png - Network architecture diagram")
-print("  2. model_feature_importance.png - Feature importance analysis")
-print("  3. model_io_schema.png - Input/Output schema")
-print("  4. model_expected_performance.png - Expected performance metrics")
-print("  5. model_training_process.png - Training process visualization")
-print("  6. model_uncertainty_concept.png - Uncertainty quantification concept")
+print("\nCreated 5 visualization files:")
+print("  1. model_feature_importance.png - Feature importance analysis")
+print("  2. model_io_schema.png - Input/Output schema")
+print("  3. model_expected_performance.png - Expected performance metrics")
+print("  4. model_training_process.png - Training process visualization")
+print("  5. model_uncertainty_concept.png - Uncertainty quantification concept")
 
