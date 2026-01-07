@@ -97,6 +97,29 @@ This project provides a comprehensive analysis of daily nurse staffing data from
 - RN: **0.49 hours/patient** (mean), 0.42 (median)
 - LPN: **0.71 hours/patient** (mean), 0.72 (median)
 
+### 5. Census Variation and Uncertainty Analysis
+
+**Facility-Level Census Statistics**:
+- **Total Facilities Analyzed**: 1,387
+- **Mean Average Census**: 93.28 patients per facility
+- **Median Average Census**: 93.85 patients per facility
+- **Standard Deviation**: 42.47 patients
+- **Range**: 5.67 to 369.53 patients (64.5x difference between smallest and largest)
+
+**Census Variation (Coefficient of Variation)**:
+- **Mean CV**: 0.037 (very low variation)
+- **Median CV**: 0.031 (stable census)
+- **98.5%** of facilities have low variation (CV < 0.1) - indicating stable, predictable demand
+- **1.2%** have moderate variation (CV 0.1-0.2)
+- **0.4%** have high variation (CV > 0.2) - requiring flexible staffing strategies
+
+**By State**:
+- **Connecticut**: Mean census 101.89, Mean CV 0.034 (most stable)
+- **Florida**: Mean census 107.92, Mean CV 0.035 (largest facilities, stable)
+- **Indiana**: Mean census 70.29, Mean CV 0.041 (smallest facilities, slightly more variation)
+
+**Key Insight**: The vast majority of facilities (98.5%) have stable census patterns, making staffing demand highly predictable. Only 5 facilities (0.4%) show high variation requiring special attention for staffing planning.
+
 ---
 
 ## Visualizations Created
@@ -127,6 +150,15 @@ This project provides a comprehensive analysis of daily nurse staffing data from
 3. **Expected Performance** - Performance metrics
 4. **Training Process** - Learning curves
 5. **Uncertainty Concept** - How uncertainty works
+
+### Additional Analysis (1 visualization)
+
+1. **Census Variation Analysis** - Comprehensive facility-level demand variation and uncertainty analysis
+   - Analyzes 1,387 facilities across 3 states
+   - Calculates census statistics (mean, std, CV) for each facility
+   - Identifies facilities with high census uncertainty
+   - Compares variation patterns by state and facility size
+   - **Key Finding**: 98.5% of facilities show low census variation (CV < 0.1), indicating generally stable demand
 
 ---
 
@@ -167,10 +199,12 @@ This project provides a comprehensive analysis of daily nurse staffing data from
 - `04_train_bayesian_model.py` - Model training script
 - `05_create_model_visualizations.py` - Model visualization script
 - `06_advanced_model_analysis.py` - Advanced model analysis script
+- `07_census_variation_analysis.py` - Census variation and uncertainty analysis script
 
 ### Visualizations
 - 16 data exploration PNG files (300 DPI)
 - 5 model visualization PNG files (300 DPI)
+- 1 census variation analysis PNG file (300 DPI)
 
 ### Documentation
 - `DL_MODEL_README.md` - Deep learning model documentation
@@ -207,7 +241,8 @@ This project provides a comprehensive analysis of daily nurse staffing data from
 2. **Uncertainty Quantification**: Provides confidence intervals, not just point estimates
 3. **Multi-state Analysis**: Handles geographic heterogeneity
 4. **Temporal Modeling**: Incorporates historical patterns and trends
-5. **Comprehensive Visualization**: 21 high-quality visualizations
+5. **Comprehensive Visualization**: 22 high-quality visualizations
+6. **Demand-Side Analysis**: Facility-level census variation analysis revealing demand stability patterns
 
 ---
 
@@ -236,7 +271,7 @@ This project provides a comprehensive analysis of daily nurse staffing data from
 ## Project Statistics
 
 - **Total Code Lines**: ~2,500+ lines
-- **Visualizations**: 21 PNG files
+- **Visualizations**: 22 PNG files
 - **Data Records**: 126,217
 - **Model Parameters**: ~50,000+ (Bayesian)
 - **Training Time**: ~30 minutes (CPU)

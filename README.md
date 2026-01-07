@@ -19,7 +19,7 @@ A comprehensive project analyzing CMS Payroll Based Journal (PBJ) daily nurse st
 
 This project:
 - Downloads and analyzes 126,217 daily staffing records from 3 states (CT, FL, IN)
-- Creates 21 comprehensive visualizations
+- Creates 22 comprehensive visualizations
 - Builds a Bayesian Neural Network to predict staffing hours with uncertainty
 - Achieves R² scores of 0.80-0.85 for CNA/RN/LPN predictions
 
@@ -77,6 +77,7 @@ BayesianDL-for-Nurse-Staffing-Prediction/
 ├── 04_train_bayesian_model.py          # Step 4: Train Bayesian Deep Learning model
 ├── 05_create_model_visualizations.py   # Step 5: Create model architecture visualizations
 ├── 06_advanced_model_analysis.py       # Step 6: Advanced model analysis (requires trained model)
+├── 07_census_variation_analysis.py     # Step 7: Analyze MDS census variation by facility
 │
 ├── Data Files (generated)
 ├── pbj_data_all_states.csv            # Merged dataset
@@ -195,6 +196,26 @@ python 06_advanced_model_analysis.py
 
 **Note**: This script requires the trained model from Step 4. If model training failed, this will also fail.
 
+#### Step 7: Census Variation Analysis (Optional)
+
+```bash
+python 07_census_variation_analysis.py
+```
+
+**What it does**: Analyzes MDS census variation and uncertainty across facilities
+- Calculates facility-level census statistics (mean, std, CV)
+- Identifies facilities with high census variation
+- Compares census patterns by state and facility size
+- Creates comprehensive census analysis visualization
+
+**Output**: 
+- 1 PNG file in `visualizations/` (`17_census_variation_analysis.png`)
+- Console output with detailed statistics
+
+**Time**: ~1 minute
+
+**Note**: This script helps understand demand-side variation and uncertainty, which impacts staffing predictability.
+
 ---
 
 ### Option 2: Individual Scripts
@@ -260,6 +281,13 @@ python 04_train_bayesian_model.py
 - **Dependencies**: `tensorflow`, `tensorflow-probability`, `pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`
 - **Note**: Requires trained model from Step 4
 
+### 7. `07_census_variation_analysis.py`
+- **Purpose**: Analyze MDS census variation and uncertainty by facility
+- **Input**: Merged CSV file
+- **Output**: 1 comprehensive census analysis visualization PNG file
+- **Dependencies**: `pandas`, `numpy`, `matplotlib`, `seaborn`
+- **Note**: Helps understand demand-side variation and uncertainty
+
 ---
 
 ## Output Files
@@ -276,7 +304,7 @@ python 04_train_bayesian_model.py
 
 **Note**: These files are created when you run `04_train_bayesian_model.py`. They are excluded from git due to size (see `.gitignore`).
 
-### Visualizations (21 total)
+### Visualizations (22 total)
 - `visualizations/01_distributions_by_state.png` - Distribution histograms
 - `visualizations/02_time_series.png` - Time series plots
 - `visualizations/03_boxplots_by_state.png` - Box plots
@@ -293,6 +321,7 @@ python 04_train_bayesian_model.py
 - `visualizations/14_cumulative_staffing.png` - Cumulative trends
 - `visualizations/15_staffing_mix.png` - Staffing composition
 - `visualizations/16_density_plots.png` - 2D density plots
+- `visualizations/17_census_variation_analysis.png` - Census variation and uncertainty analysis (9-panel comprehensive analysis of facility-level demand variation)
 - `visualizations/model_feature_importance.png` - Feature importance
 - `visualizations/model_io_schema.png` - Input/Output schema
 - `visualizations/model_expected_performance.png` - Performance metrics
@@ -390,6 +419,7 @@ python 02_merge_and_visualize.py
 | `04_train_bayesian_model.py` | 20-30 minutes |
 | `05_create_model_visualizations.py` | 1 minute |
 | `06_advanced_model_analysis.py` | 2-3 minutes |
+| `07_census_variation_analysis.py` | 1 minute |
 
 **Total**: ~35-50 minutes for complete pipeline
 
@@ -446,6 +476,60 @@ Census vs CNA: 0.914 (very strong correlation)
 Florida - CNA Mean: 248.51 hours, Std: 108.97
 Weekend vs Weekday: 5% lower staffing on weekends
 ```
+
+---
+
+## Visualization Analysis
+
+### 17. Census Variation Analysis (`17_census_variation_analysis.png`)
+
+This comprehensive 9-panel visualization analyzes MDS census variation and uncertainty across all 1,387 facilities.
+
+**What it shows**:
+1. **Distribution of Average Census** - Histogram showing facility size distribution
+2. **Census Variation (CV) Distribution** - Histogram of coefficient of variation
+3. **Census Size vs Variation** - Scatter plot showing relationship between size and stability
+4. **Census by State** - Box plots comparing facility sizes across CT, FL, IN
+5. **Variation by State** - Box plots comparing census stability across states
+6. **Facility Size Categories** - Distribution across size categories
+7. **Time Series Sample** - Census volatility patterns for sample facilities
+8. **Census Range Analysis** - Relationship between average size and census range
+9. **Summary Statistics Table** - Key metrics and findings
+
+**Key Statistical Findings**:
+
+**Facility Size Distribution**:
+- Mean average census: **93.28 patients** per facility
+- Median: **93.85 patients**
+- Range: **5.67 to 369.53 patients** (64.5x difference)
+- Standard deviation: **42.47 patients**
+- Interquartile range: **54.52 patients**
+
+**Census Variation (Uncertainty)**:
+- Mean CV: **0.037** (very low - indicates stable demand)
+- Median CV: **0.031** (highly stable)
+- **98.5%** of facilities have low variation (CV < 0.1) - predictable demand
+- **1.2%** have moderate variation (CV 0.1-0.2)
+- **0.4%** have high variation (CV > 0.2) - require flexible staffing
+- Only **1 facility (0.1%)** has very high variation (CV > 0.3)
+
+**State Comparisons**:
+- **Connecticut**: 191 facilities, mean census 101.89, CV 0.034 (most stable)
+- **Florida**: 687 facilities, mean census 107.92, CV 0.035 (largest, stable)
+- **Indiana**: 509 facilities, mean census 70.29, CV 0.041 (smallest, slightly more variation)
+
+**Implications for Staffing**:
+- **High Predictability**: 98.5% of facilities have stable census → predictable staffing needs
+- **Size Matters**: Larger facilities tend to have more stable census (lower CV)
+- **State Differences**: Indiana shows slightly more variation, possibly due to smaller facility sizes
+- **Special Cases**: 5 facilities (0.4%) with high variation may need flexible staffing strategies
+
+**Business Value**:
+- Helps identify facilities with unpredictable demand
+- Enables targeted staffing strategies for high-variation facilities
+- Supports risk assessment for staffing planning
+- Provides evidence for demand-side stability in most facilities
+
 ---
 
 ## Additional Notes
