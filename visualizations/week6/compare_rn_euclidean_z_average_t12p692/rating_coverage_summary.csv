@@ -1,0 +1,2 @@
+scenario_name,facilities_total,facilities_with_rating,facilities_missing_rating,rating_coverage_fraction
+compare_rn_euclidean_z_average_t12p692,687,682,5,0.992721979621543

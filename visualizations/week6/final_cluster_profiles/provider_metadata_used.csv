@@ -1,0 +1,696 @@
+PROVNUM,ownership_type,certified_beds,chain_name,chain_facility_count,cms_overall_rating,health_inspection_rating,staffing_rating,qm_rating,cycle1_total_health_deficiencies,total_weighted_health_survey_score,number_of_fines,total_fines_dollars,total_number_of_penalties,cms_county
+105001,For profit - Individual,90,EXCELSIOR CARE GROUP,33.0,2.0,1.0,3.0,5.0,10.0,107.0,0,0.0,0,Lake
+105002,For profit - Corporation,99,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,4.0,3.0,4.0,5.0,8.0,33.0,0,0.0,0,Volusia
+105005,For profit - Limited Liability company,87,,,5.0,5.0,4.0,3.0,2.0,6.0,0,0.0,0,Miami-Dade
+105008,For profit - Limited Liability company,98,ONYX HEALTH,8.0,5.0,4.0,4.0,5.0,4.0,25.0,0,0.0,0,Miami-Dade
+105009,Non profit - Corporation,67,BENJAMIN LANDA,58.0,3.0,3.0,3.0,4.0,9.0,48.0,1,40755.0,1,Broward
+105012,For profit - Limited Liability company,58,AVIATA HEALTH GROUP,52.0,3.0,2.0,,5.0,11.0,54.0,15,79797.0,15,Pinellas
+105016,Non profit - Corporation,180,,,5.0,5.0,5.0,4.0,0.0,0.0,0,0.0,0,Duval
+105029,Non profit - Corporation,120,SENIOR HEALTH SOUTH,8.0,1.0,1.0,2.0,4.0,22.0,282.0,2,175586.0,2,Hillsborough
+105030,Non profit - Corporation,393,,,4.0,3.0,5.0,3.0,7.0,32.0,2,15593.0,3,Miami-Dade
+105037,For profit - Individual,120,,,2.0,1.0,2.0,5.0,18.0,97.0,0,0.0,0,Highlands
+105038,For profit - Limited Liability company,239,,,5.0,4.0,3.0,5.0,2.0,16.0,1,4226.0,1,Volusia
+105039,Non profit - Corporation,85,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,4.0,4.0,4.0,4.0,5.0,18.0,1,6900.0,1,Palm Beach
+105045,For profit - Limited Liability company,208,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,3.0,3.0,5.0,10.0,47.0,0,0.0,0,Manatee
+105050,For profit - Limited Liability company,109,GOLD FL TRUST II,46.0,3.0,3.0,,,8.0,40.0,0,0.0,0,Pinellas
+105052,For profit - Limited Liability company,192,ASTON HEALTH,30.0,4.0,4.0,2.0,4.0,3.0,10.0,0,0.0,0,Volusia
+105057,For profit - Limited Liability company,46,,,4.0,3.0,4.0,5.0,4.0,39.75,1,11187.0,1,Miami-Dade
+105067,For profit - Corporation,167,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,3.0,4.0,5.0,7.0,30.0,0,0.0,0,Palm Beach
+105071,For profit - Limited Liability company,92,GOLD FL TRUST II,46.0,2.0,2.0,4.0,4.0,10.0,49.5,1,3728.0,1,Pinellas
+105072,For profit - Limited Liability company,159,GOLD FL TRUST II,46.0,3.0,2.0,2.0,5.0,15.0,90.0,0,0.0,0,Pinellas
+105083,For profit - Corporation,198,MILLENNIUM HEALTH SYSTEMS,5.0,5.0,4.0,5.0,3.0,3.0,14.0,0,0.0,0,Broward
+105089,For profit - Limited Liability company,206,CARERITE CENTERS,34.0,2.0,2.0,3.0,4.0,21.0,85.0,1,34937.0,1,Broward
+105117,Non profit - Corporation,74,SENIOR HEALTH SOUTH,8.0,1.0,1.0,3.0,4.0,20.0,130.0,1,90405.0,1,Pinellas
+105119,For profit - Individual,147,GOLD FL TRUST II,46.0,4.0,3.0,4.0,5.0,6.0,43.0,0,0.0,0,Broward
+105120,For profit - Individual,143,,,2.0,1.0,5.0,,12.0,123.75,1,46569.0,1,Miami-Dade
+105125,For profit - Limited Liability company,91,GOLD FL TRUST II,46.0,3.0,3.0,3.0,4.0,10.0,33.0,0,0.0,0,Palm Beach
+105128,Non profit - Corporation,126,,,4.0,3.0,5.0,4.0,5.0,44.0,0,0.0,0,Pinellas
+105132,For profit - Corporation,93,AVIATA HEALTH GROUP,52.0,2.0,2.0,1.0,5.0,8.0,63.0,0,0.0,0,Pinellas
+105135,For profit - Limited Liability company,240,ASTON HEALTH,30.0,2.0,2.0,3.0,3.0,8.0,81.25,4,57854.0,4,Duval
+105138,For profit - Corporation,120,,,3.0,2.0,2.0,5.0,10.0,71.0,0,0.0,0,Duval
+105140,For profit - Individual,266,,,,,,,14.0,107.75,6,170271.0,6,Hillsborough
+105145,For profit - Corporation,122,ASTON HEALTH,30.0,4.0,4.0,2.0,4.0,2.0,16.0,0,0.0,0,Volusia
+105146,For profit - Corporation,99,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,2.0,2.0,4.0,4.0,13.0,65.75,0,0.0,0,Palm Beach
+105147,Non profit - Corporation,171,,,5.0,5.0,4.0,5.0,1.0,8.0,0,0.0,0,Sarasota
+105148,For profit - Corporation,77,AVIATA HEALTH GROUP,52.0,4.0,4.0,2.0,3.0,3.0,13.0,0,0.0,0,Bay
+105149,For profit - Limited Liability company,45,GOLD FL TRUST II,46.0,3.0,3.0,1.0,5.0,5.0,41.0,0,0.0,0,Pinellas
+105153,For profit - Corporation,100,MILLENNIUM HEALTH SYSTEMS,5.0,4.0,4.0,4.0,4.0,4.0,21.0,1,27593.0,1,Miami-Dade
+105155,Non profit - Other,144,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,1.0,1.0,4.0,4.0,18.0,376.75,5,230102.0,5,Sarasota
+105158,Non profit - Corporation,113,,,5.0,5.0,5.0,5.0,0.0,1.0,1,8018.0,1,Leon
+105159,For profit - Corporation,79,GOLD FL TRUST II,46.0,3.0,3.0,3.0,4.0,5.0,38.0,3,30610.0,3,Manatee
+105166,For profit - Limited Liability company,119,GOLD FL TRUST II,46.0,3.0,2.0,3.0,5.0,11.0,83.0,1,33413.0,1,Pasco
+105172,For profit - Limited Liability company,139,,,4.0,3.0,3.0,5.0,7.0,29.0,0,0.0,0,Miami-Dade
+105175,For profit - Limited Liability company,152,MILLENNIUM HEALTH SYSTEMS,5.0,5.0,4.0,3.0,5.0,7.0,25.0,0,0.0,0,Broward
+105176,Non profit - Corporation,140,SENIOR HEALTH SOUTH,8.0,2.0,2.0,3.0,3.0,12.0,67.5,1,4190.0,1,Polk
+105190,For profit - Corporation,180,SOVEREIGN HEALTHCARE HOLDINGS,43.0,5.0,5.0,4.0,5.0,1.0,3.0,0,0.0,0,Okaloosa
+105193,For profit - Individual,148,GOLD FL TRUST II,46.0,1.0,1.0,3.0,1.0,13.0,379.5,3,184287.0,3,Alachua
+105196,For profit - Limited Liability company,99,GOLD FL TRUST II,46.0,3.0,2.0,2.0,5.0,10.0,74.5,1,17737.0,1,Marion
+105202,For profit - Limited Liability company,99,GOLD FL TRUST II,46.0,3.0,2.0,3.0,5.0,8.0,67.0,0,0.0,0,Pinellas
+105205,For profit - Corporation,116,CARERITE CENTERS,34.0,2.0,2.0,3.0,4.0,21.0,76.0,1,29816.0,1,Broward
+105207,For profit - Individual,138,EXCELSIOR CARE GROUP,33.0,1.0,1.0,4.0,4.0,10.0,105.5,3,59140.0,3,Brevard
+105210,Non profit - Corporation,69,,,1.0,1.0,1.0,2.0,5.0,158.5,1,26320.0,1,Baker
+105217,For profit - Limited Liability company,99,GOLD FL TRUST II,46.0,1.0,1.0,4.0,4.0,10.0,185.5,2,117329.0,2,Miami-Dade
+105219,Non profit - Corporation,120,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,3.0,3.0,3.0,4.0,7.0,35.0,0,0.0,0,Palm Beach
+105228,For profit - Limited Liability company,60,PLAINVIEW HEALTHCARE PARTNERS,14.0,3.0,2.0,2.0,5.0,4.0,51.0,1,37316.0,1,Pinellas
+105229,For profit - Limited Liability company,230,ONYX HEALTH,8.0,5.0,4.0,4.0,5.0,4.0,22.0,0,0.0,0,Miami-Dade
+105232,Non profit - Corporation,212,,,2.0,1.0,4.0,5.0,10.0,204.75,1,118460.0,1,Miami-Dade
+105234,Non profit - Corporation,174,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,1.0,1.0,4.0,4.0,7.0,169.5,2,231152.0,2,Hillsborough
+105237,For profit - Limited Liability company,120,,,2.0,2.0,4.0,4.0,14.0,69.0,1,33891.0,1,Broward
+105248,For profit - Limited Liability company,180,KR MANAGEMENT,5.0,4.0,3.0,3.0,5.0,4.0,30.0,1,4017.0,1,Pinellas
+105250,For profit - Limited Liability company,100,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,1.0,1.0,4.0,4.0,7.0,183.5,2,206547.0,2,Brevard
+105251,For profit - Limited Liability company,107,GOLD FL TRUST II,46.0,2.0,2.0,3.0,4.0,8.0,52.0,0,0.0,0,Brevard
+105252,Government - County,163,,,4.0,3.0,5.0,4.0,7.0,33.0,2,28045.0,3,Miami-Dade
+105255,Non profit - Corporation,194,,,4.0,3.0,5.0,3.0,5.0,31.0,0,0.0,0,Broward
+105257,For profit - Limited Liability company,171,AVIATA HEALTH GROUP,52.0,1.0,1.0,3.0,3.0,24.0,134.75,2,65361.0,2,St. Lucie
+105258,For profit - Limited Liability company,83,AVIATA HEALTH GROUP,52.0,2.0,2.0,2.0,4.0,19.0,94.0,0,0.0,0,Broward
+105259,For profit - Corporation,116,SOVEREIGN HEALTHCARE HOLDINGS,43.0,3.0,3.0,4.0,4.0,11.0,36.0,0,0.0,0,Palm Beach
+105261,For profit - Limited Liability company,60,ELEVATION HEALTHCARE,5.0,1.0,2.0,2.0,1.0,7.0,64.0,10,61744.0,10,Volusia
+105262,For profit - Limited Liability company,60,ELEVATION HEALTHCARE,5.0,1.0,1.0,2.0,4.0,15.0,246.5,18,152994.0,18,Volusia
+105265,For profit - Individual,120,HEARTHSTONE SENIOR COMMUNITIES,8.0,4.0,4.0,3.0,3.0,3.0,25.0,2,17114.0,2,Okaloosa
+105267,For profit - Limited Liability company,120,BENJAMIN LANDA,58.0,5.0,5.0,2.0,3.0,0.0,8.0,0,0.0,0,Escambia
+105268,For profit - Corporation,107,LIFE CARE CENTERS OF AMERICA,194.0,3.0,3.0,4.0,4.0,7.0,28.0,0,0.0,0,Palm Beach
+105269,For profit - Limited Liability company,120,HEARTHSTONE SENIOR COMMUNITIES,8.0,1.0,1.0,2.0,3.0,23.0,1074.0,1,162553.0,1,Polk
+105271,For profit - Corporation,120,HEARTHSTONE SENIOR COMMUNITIES,8.0,2.0,2.0,3.0,4.0,12.0,74.0,0,0.0,0,Pinellas
+105274,Non profit - Corporation,109,HEARTHSTONE SENIOR COMMUNITIES,8.0,1.0,1.0,2.0,3.0,16.0,492.0,1,76496.0,1,Pinellas
+105275,For profit - Limited Liability company,120,BENJAMIN LANDA,58.0,2.0,2.0,2.0,2.0,15.0,89.0,3,15592.0,3,Pasco
+105277,For profit - Limited Liability company,120,,,4.0,4.0,4.0,3.0,9.0,23.0,0,0.0,0,Martin
+105280,Non profit - Corporation,114,HEARTHSTONE SENIOR COMMUNITIES,8.0,1.0,1.0,4.0,3.0,17.0,139.0,1,10170.0,1,Pinellas
+105282,For profit - Corporation,120,,,5.0,5.0,3.0,4.0,0.0,8.0,4,19207.0,4,Wakulla
+105283,Non profit - Corporation,120,HEARTHSTONE SENIOR COMMUNITIES,8.0,2.0,1.0,2.0,5.0,15.0,323.5,1,214420.0,2,Polk
+105286,Non profit - Corporation,120,HEARTHSTONE SENIOR COMMUNITIES,8.0,2.0,2.0,2.0,3.0,9.0,73.5,2,8034.0,2,Polk
+105287,For profit - Limited Liability company,180,BENJAMIN LANDA,58.0,1.0,1.0,4.0,4.0,10.0,228.5,1,149065.0,1,Duval
+105289,For profit - Corporation,180,LIFE CARE CENTERS OF AMERICA,194.0,3.0,2.0,4.0,5.0,5.0,49.5,1,8151.0,1,Charlotte
+105291,For profit - Corporation,120,LIFE CARE CENTERS OF AMERICA,194.0,5.0,4.0,4.0,5.0,2.0,14.0,0,0.0,0,Brevard
+105292,For profit - Limited Liability company,59,BLUE RIDGE HEALTHCARE,2.0,1.0,1.0,1.0,1.0,15.0,250.5,4,322272.0,4,Pinellas
+105293,Non profit - Corporation,120,HEARTHSTONE SENIOR COMMUNITIES,8.0,2.0,2.0,2.0,2.0,11.0,56.0,1,5346.0,1,Pinellas
+105295,For profit - Limited Liability company,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,5.0,5.0,3.0,5.0,2.0,6.0,0,0.0,0,Okaloosa
+105296,For profit - Corporation,88,ELIYAHU MIRLIS,12.0,2.0,2.0,4.0,4.0,8.0,52.75,1,14521.0,1,Broward
+105297,Non profit - Corporation,180,HEALTH SERVICES MANAGEMENT,16.0,2.0,2.0,3.0,2.0,6.0,83.5,1,37811.0,2,Hernando
+105298,For profit - Limited Liability company,169,,,4.0,3.0,4.0,5.0,7.0,37.0,0,0.0,0,Broward
+105299,Non profit - Corporation,236,SENIOR HEALTH SOUTH,8.0,3.0,2.0,4.0,5.0,10.0,88.5,1,57437.0,1,Hillsborough
+105300,For profit - Individual,120,,,3.0,2.0,4.0,5.0,12.0,57.0,0,0.0,0,Martin
+105301,For profit - Limited Liability company,249,"SUMMITT CARE II, INC.",9.0,1.0,1.0,3.0,4.0,11.0,118.5,3,24236.0,3,Polk
+105302,For profit - Corporation,120,ASTON HEALTH,30.0,1.0,1.0,3.0,4.0,13.0,96.0,3,12051.0,3,Polk
+105304,For profit - Corporation,116,AVANTE CENTERS,11.0,3.0,3.0,2.0,3.0,10.0,42.0,0,0.0,0,Lake
+105305,For profit - Individual,120,ASTON HEALTH,30.0,1.0,2.0,1.0,3.0,15.0,60.0,0,0.0,0,Hillsborough
+105307,For profit - Limited Liability company,138,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,4.0,2.0,4.0,3.0,19.0,0,0.0,0,Orange
+105308,For profit - Corporation,104,AVANTE CENTERS,11.0,4.0,3.0,2.0,5.0,7.0,35.0,0,0.0,0,Citrus
+105310,For profit - Corporation,133,AVANTE CENTERS,11.0,4.0,3.0,2.0,5.0,3.0,34.0,0,0.0,0,Volusia
+105311,For profit - Limited Liability company,180,NHS MANAGEMENT,43.0,2.0,2.0,4.0,4.0,5.0,82.5,1,261550.0,1,Volusia
+105315,For profit - Limited Liability company,120,NHS MANAGEMENT,43.0,3.0,3.0,4.0,4.0,7.0,40.0,0,0.0,0,St. Johns
+105317,For profit - Limited Liability company,150,NHS MANAGEMENT,43.0,4.0,3.0,4.0,5.0,7.0,36.0,0,0.0,0,Citrus
+105319,For profit - Partnership,130,CLEAR CHOICE HEALTHCARE,9.0,4.0,4.0,3.0,3.0,4.0,18.0,0,0.0,0,Hillsborough
+105320,For profit - Limited Liability company,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,1.0,1.0,2.0,3.0,16.0,209.0,3,67467.0,4,Pasco
+105321,For profit - Limited Liability company,180,NHS MANAGEMENT,43.0,4.0,3.0,3.0,5.0,9.0,37.0,0,0.0,0,Marion
+105323,For profit - Limited Liability company,60,,,2.0,2.0,2.0,3.0,13.0,78.0,1,7409.0,1,Pinellas
+105324,For profit - Limited Liability company,120,ASTON HEALTH,30.0,4.0,4.0,3.0,4.0,4.0,27.0,0,0.0,0,Lake
+105325,For profit - Corporation,120,EXCELSIOR CARE GROUP,33.0,2.0,1.0,3.0,5.0,21.0,231.25,4,128889.0,4,Brevard
+105326,Non profit - Corporation,60,,,5.0,4.0,5.0,3.0,3.0,15.0,0,0.0,0,Hillsborough
+105327,Non profit - Other,240,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,1.0,1.0,4.0,3.0,16.0,457.5,1,73220.0,1,Manatee
+105328,For profit - Limited Liability company,110,INFINITE CARE,20.0,5.0,4.0,3.0,5.0,4.0,13.0,0,0.0,0,Santa Rosa
+105331,For profit - Limited Liability company,86,ONYX HEALTH,8.0,5.0,4.0,4.0,5.0,6.0,22.0,0,0.0,0,Miami-Dade
+105332,For profit - Limited Liability company,103,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,1.0,1.0,1.0,4.0,4.0,150.25,2,132556.0,2,Orange
+105333,For profit - Corporation,116,AVANTE CENTERS,11.0,4.0,4.0,2.0,3.0,5.0,21.0,0,0.0,0,Lake
+105335,Non profit - Corporation,100,LIFESPACE COMMUNITIES,16.0,3.0,2.0,4.0,5.0,6.0,79.5,1,29780.0,1,Palm Beach
+105336,For profit - Corporation,120,GOLD FL TRUST II,46.0,3.0,2.0,4.0,5.0,10.0,49.0,1,11517.0,1,Broward
+105342,Non profit - Other,118,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,1.0,1.0,3.0,4.0,14.0,174.0,3,32188.0,3,Lee
+105343,Non profit - Other,105,HEALTH SERVICES MANAGEMENT,16.0,2.0,2.0,4.0,4.0,9.0,66.0,0,0.0,0,Pasco
+105346,For profit - Limited Liability company,95,ROBERT SCHOENFELD,8.0,5.0,4.0,4.0,5.0,6.0,20.0,0,0.0,0,Columbia
+105349,For profit - Partnership,130,,,4.0,4.0,4.0,4.0,2.0,13.0,0,0.0,0,Volusia
+105350,For profit - Corporation,104,ELIYAHU MIRLIS,12.0,1.0,1.0,2.0,3.0,18.0,192.5,5,281689.0,6,Pinellas
+105351,Non profit - Church related,163,CONCORDIA LUTHERAN MINISTRIES,8.0,3.0,2.0,3.0,5.0,12.0,64.0,2,16801.0,2,Hillsborough
+105352,For profit - Corporation,104,VIVO HEALTHCARE,11.0,3.0,2.0,3.0,5.0,12.0,57.0,0,0.0,0,Highlands
+105353,For profit - Limited Liability company,222,SOLARIS HEALTHCARE,22.0,4.0,3.0,2.0,5.0,5.0,29.0,1,15269.0,1,Seminole
+105354,For profit - Limited Liability company,185,VIVO HEALTHCARE,11.0,1.0,1.0,2.0,4.0,18.0,224.0,17,181077.0,18,Polk
+105355,Non profit - Corporation,89,ACTS RETIREMENT-LIFE COMMUNITIES,26.0,4.0,3.0,5.0,3.0,8.0,32.0,0,0.0,0,Palm Beach
+105358,Non profit - Corporation,240,MARQUIS HEALTH SERVICES,80.0,1.0,1.0,3.0,2.0,11.0,94.0,2,17777.0,2,Duval
+105360,For profit - Corporation,120,,,5.0,5.0,4.0,5.0,1.0,5.0,0,0.0,0,Broward
+105362,For profit - Corporation,79,VIVO HEALTHCARE,11.0,2.0,2.0,3.0,3.0,12.0,55.5,0,0.0,0,Hardee
+105363,For profit - Corporation,164,EXCELSIOR CARE GROUP,33.0,1.0,1.0,4.0,4.0,9.0,341.25,2,274053.0,2,Charlotte
+105364,For profit - Limited Liability company,156,"SUMMITT CARE II, INC.",9.0,4.0,4.0,2.0,3.0,6.0,20.0,0,0.0,0,Leon
+105365,For profit - Corporation,228,LIFE CARE CENTERS OF AMERICA,194.0,2.0,1.0,4.0,5.0,6.0,176.25,1,83493.0,2,Seminole
+105366,For profit - Corporation,117,VIVO HEALTHCARE,11.0,4.0,3.0,2.0,5.0,4.0,32.0,0,0.0,0,Duval
+105371,Non profit - Corporation,181,,,3.0,3.0,4.0,4.0,12.0,48.0,1,25155.0,1,Broward
+105372,For profit - Corporation,138,AVANTE CENTERS,11.0,1.0,1.0,4.0,4.0,24.0,231.75,0,0.0,0,Palm Beach
+105373,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,2.0,1.0,2.0,5.0,17.0,153.5,3,175634.0,3,Pinellas
+105374,Non profit - Corporation,150,,,5.0,5.0,5.0,4.0,1.0,3.0,0,0.0,0,Volusia
+105375,For profit - Corporation,120,GOLD FL TRUST II,46.0,3.0,3.0,2.0,4.0,10.0,45.0,0,0.0,0,Lake
+105376,For profit - Corporation,180,NHS MANAGEMENT,43.0,2.0,2.0,4.0,3.0,10.0,77.0,1,8648.0,1,Brevard
+105377,For profit - Corporation,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,1.0,1.0,4.0,4.0,8.0,164.0,3,78798.0,3,Seminole
+105378,Non profit - Corporation,80,,,5.0,5.0,4.0,5.0,0.0,2.0,0,0.0,0,Pinellas
+105379,For profit - Limited Liability company,59,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,3.0,2.0,5.0,3.0,6.0,65.0,0,0.0,0,Osceola
+105381,For profit - Limited Liability company,105,BENJAMIN LANDA,58.0,4.0,4.0,3.0,4.0,5.0,16.0,0,0.0,0,Clay
+105382,For profit - Limited Liability company,107,ASTON HEALTH,30.0,2.0,2.0,2.0,3.0,19.0,87.0,0,0.0,0,St. Lucie
+105385,Non profit - Corporation,120,HEALTH SERVICES MANAGEMENT,16.0,4.0,3.0,4.0,5.0,6.0,32.0,0,0.0,0,Pasco
+105387,For profit - Corporation,107,EXCELSIOR CARE GROUP,33.0,1.0,1.0,2.0,4.0,15.0,121.0,4,89968.0,4,Lee
+105389,For profit - Corporation,87,,,2.0,2.0,2.0,4.0,6.0,51.0,1,49680.0,1,Sarasota
+105390,For profit - Limited Liability company,299,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,1.0,1.0,4.0,1.0,7.0,104.25,2,114133.0,2,Pinellas
+105392,Government - County,180,,,5.0,4.0,5.0,5.0,3.0,17.0,1,7901.0,1,Miami-Dade
+105393,Non profit - Corporation,120,HEALTH SERVICES MANAGEMENT,16.0,2.0,2.0,3.0,4.0,6.0,72.5,2,37198.0,2,Pasco
+105394,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,1.0,1.0,1.0,3.0,12.0,357.0,1,433464.0,1,Pinellas
+105395,For profit - Individual,60,MAXIMUS HEALTHCARE GROUP,11.0,5.0,5.0,4.0,4.0,1.0,3.0,0,0.0,0,Okaloosa
+105396,Non profit - Corporation,106,,,5.0,4.0,5.0,4.0,5.0,27.0,0,0.0,0,Collier
+105397,Non profit - Corporation,120,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,3.0,2.0,4.0,5.0,13.0,68.0,1,24850.0,1,Hernando
+105398,For profit - Corporation,120,ASTON HEALTH,30.0,2.0,3.0,1.0,2.0,5.0,37.0,1,4147.0,1,Pinellas
+105399,For profit - Corporation,110,ASTON HEALTH,30.0,3.0,3.0,2.0,3.0,6.0,29.0,2,7456.0,2,Indian River
+105401,Non profit - Corporation,120,HEALTH SERVICES MANAGEMENT,16.0,3.0,2.0,4.0,5.0,5.0,71.25,1,24850.0,1,Gilchrist
+105402,For profit - Limited Liability company,139,ASTON HEALTH,30.0,3.0,4.0,1.0,4.0,2.0,16.0,0,0.0,0,Volusia
+105404,Non profit - Corporation,60,LIFESPACE COMMUNITIES,16.0,4.0,4.0,4.0,4.0,4.0,19.0,0,0.0,0,Palm Beach
+105407,For profit - Limited Liability company,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,2.0,2.0,3.0,3.0,3.0,80.75,1,317977.0,2,Sarasota
+105408,Non profit - Corporation,176,SENIOR HEALTH SOUTH,8.0,2.0,1.0,3.0,5.0,18.0,92.0,0,0.0,0,Miami-Dade
+105409,For profit - Limited Liability company,56,BENJAMIN LANDA,58.0,2.0,2.0,3.0,2.0,7.0,55.5,16,111585.0,16,Pinellas
+105410,For profit - Corporation,180,,,4.0,4.0,4.0,2.0,2.0,17.0,0,0.0,0,St. Lucie
+105411,Non profit - Corporation,90,LIFESPACE COMMUNITIES,16.0,4.0,2.0,5.0,5.0,13.0,59.0,1,4963.0,1,Palm Beach
+105413,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,1.0,2.0,1.0,4.0,4.0,51.0,2,55049.0,2,Hernando
+105416,For profit - Individual,120,AVIATA HEALTH GROUP,52.0,1.0,1.0,2.0,4.0,16.0,104.0,0,0.0,0,Sarasota
+105417,For profit - Limited Liability company,150,AVIATA HEALTH GROUP,52.0,1.0,1.0,2.0,4.0,20.0,243.75,10,152565.0,10,Hillsborough
+105419,For profit - Individual,120,AVIATA HEALTH GROUP,52.0,2.0,1.0,,5.0,18.0,162.5,6,36659.0,6,Pinellas
+105420,Non profit - Corporation,132,CARMELITE SISTERS FOR THE AGED & INFIRM,7.0,3.0,3.0,4.0,4.0,14.0,49.0,0,0.0,0,Palm Beach
+105421,For profit - Limited Liability company,120,,,1.0,1.0,1.0,4.0,14.0,209.0,1,82285.0,1,Collier
+105422,For profit - Corporation,120,PLAINVIEW HEALTHCARE PARTNERS,14.0,2.0,2.0,,2.0,8.0,82.5,1,19734.0,1,Pinellas
+105423,For profit - Partnership,180,,,5.0,5.0,3.0,5.0,1.0,8.0,0,0.0,0,Duval
+105426,For profit - Individual,120,GOLD FL TRUST II,46.0,3.0,2.0,4.0,5.0,8.0,54.0,2,4938.0,2,Hillsborough
+105427,For profit - Corporation,120,JONATHAN BLEIER,18.0,3.0,2.0,5.0,4.0,10.0,61.5,0,0.0,0,Lee
+105428,For profit - Limited Liability company,120,ROBERT SCHOENFELD,8.0,1.0,1.0,4.0,4.0,36.0,522.5,4,353123.0,4,Polk
+105429,Non profit - Other,100,SENIOR HEALTH SOUTH,8.0,3.0,3.0,3.0,4.0,4.0,41.0,0,0.0,0,Duval
+105430,For profit - Limited Liability company,180,BEDROCK CARE,10.0,2.0,2.0,2.0,4.0,12.0,78.0,0,0.0,0,Orange
+105431,For profit - Limited Liability company,120,GOLD FL TRUST II,46.0,2.0,3.0,2.0,1.0,5.0,46.0,3,15764.0,3,Orange
+105432,For profit - Individual,120,,,5.0,4.0,5.0,4.0,3.0,14.0,0,0.0,0,Miami-Dade
+105433,For profit - Limited Liability company,180,AVIATA HEALTH GROUP,52.0,2.0,2.0,2.0,4.0,10.0,68.0,1,3728.0,1,Leon
+105434,For profit - Limited Liability company,180,GOLD FL TRUST II,46.0,5.0,4.0,2.0,5.0,3.0,16.0,0,0.0,0,Alachua
+105435,For profit - Limited Liability company,120,ELIYAHU MIRLIS,12.0,1.0,1.0,3.0,3.0,10.0,390.75,1,137446.0,1,Gulf
+105436,For profit - Limited Liability company,120,,,3.0,2.0,2.0,5.0,7.0,82.5,1,72858.0,1,Pinellas
+105437,Non profit - Corporation,120,HEALTH SERVICES MANAGEMENT,16.0,5.0,4.0,4.0,5.0,2.0,10.0,0,0.0,0,Citrus
+105438,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,3.0,3.0,2.0,4.0,7.0,40.0,2,7558.0,2,Pasco
+105439,For profit - Limited Liability company,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,1.0,1.0,4.0,4.0,16.0,171.0,3,183051.0,3,Collier
+105440,For profit - Limited Liability company,180,AVIATA HEALTH GROUP,52.0,1.0,1.0,2.0,3.0,11.0,200.0,4,38060.0,4,Orange
+105441,For profit - Corporation,237,MICHAEL FEIST,7.0,4.0,3.0,4.0,5.0,7.0,42.0,1,28008.0,1,Broward
+105442,For profit - Corporation,120,ASTON HEALTH,30.0,3.0,2.0,2.0,5.0,10.0,72.0,3,13380.0,3,Polk
+105443,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,2.0,2.0,3.0,2.0,10.0,75.0,1,28009.0,1,Sarasota
+105444,Non profit - Corporation,24,ACTS RETIREMENT-LIFE COMMUNITIES,26.0,5.0,5.0,5.0,5.0,0.0,0.0,0,0.0,0,Escambia
+105445,For profit - Corporation,120,,,3.0,2.0,2.0,5.0,7.0,70.75,5,39545.0,5,Escambia
+105447,For profit - Limited Liability company,120,EXCELSIOR CARE GROUP,33.0,3.0,2.0,3.0,5.0,4.0,55.0,16,88215.0,16,Volusia
+105448,Non profit - Corporation,157,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,2.0,2.0,3.0,4.0,13.0,83.75,1,17369.0,1,Brevard
+105449,For profit - Limited Liability company,99,,,3.0,3.0,4.0,4.0,13.0,49.0,0,0.0,0,Miami-Dade
+105451,For profit - Limited Liability company,120,BENJAMIN LANDA,58.0,1.0,1.0,3.0,3.0,9.0,107.0,8,169096.0,8,Pinellas
+105452,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,2.0,2.0,2.0,2.0,4.0,34.0,0,0.0,0,Sarasota
+105453,For profit - Individual,150,ASTON HEALTH,30.0,2.0,2.0,3.0,3.0,12.0,82.0,2,18070.0,2,Pinellas
+105454,For profit - Corporation,178,,,2.0,2.0,3.0,4.0,11.0,68.0,0,0.0,0,Sarasota
+105455,For profit - Limited Liability company,180,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,1.0,1.0,4.0,4.0,17.0,215.5,0,0.0,0,Highlands
+105458,For profit - Limited Liability company,60,BENJAMIN LANDA,58.0,3.0,3.0,4.0,4.0,5.0,35.0,0,0.0,0,Volusia
+105459,For profit - Corporation,120,ASTON HEALTH,30.0,1.0,2.0,1.0,4.0,14.0,66.0,1,5735.0,1,Pasco
+105460,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,1.0,1.0,2.0,4.0,17.0,431.25,2,160499.0,2,Alachua
+105461,For profit - Individual,120,AVIATA HEALTH GROUP,52.0,1.0,2.0,1.0,2.0,13.0,56.0,0,0.0,0,Citrus
+105462,For profit - Corporation,155,ALLEGIANT HEALTHCARE,3.0,2.0,2.0,4.0,4.0,9.0,71.0,2,40691.0,2,Hendry
+105463,For profit - Individual,80,,,2.0,2.0,3.0,3.0,10.0,93.25,0,0.0,0,Brevard
+105464,For profit - Limited Liability company,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,4.0,4.0,2.0,3.0,4.0,26.0,2,14852.0,2,Brevard
+105465,For profit - Limited Liability company,180,AVIATA HEALTH GROUP,52.0,1.0,2.0,1.0,4.0,14.0,69.0,0,0.0,0,Marion
+105466,For profit - Limited Liability company,120,EXCELSIOR CARE GROUP,33.0,3.0,2.0,3.0,5.0,16.0,65.0,6,44771.0,6,Palm Beach
+105467,For profit - Limited Liability company,120,GOLD FL TRUST II,46.0,2.0,1.0,2.0,5.0,8.0,94.25,2,15593.0,2,Levy
+105468,For profit - Corporation,120,GOLD FL TRUST II,46.0,5.0,5.0,2.0,4.0,0.0,6.0,0,0.0,0,St. Johns
+105470,For profit - Limited Liability company,120,ASTON HEALTH,30.0,2.0,1.0,1.0,5.0,12.0,98.0,3,31051.0,3,Nassau
+105471,For profit - Corporation,120,BEDROCK CARE,10.0,2.0,2.0,3.0,3.0,7.0,91.75,16,117410.0,17,Orange
+105472,For profit - Corporation,48,,,5.0,4.0,5.0,5.0,2.0,10.0,0,0.0,0,Sarasota
+105473,For profit - Corporation,150,SOVEREIGN HEALTHCARE HOLDINGS,43.0,5.0,4.0,4.0,5.0,4.0,12.0,0,0.0,0,Calhoun
+105474,For profit - Corporation,159,ASTON HEALTH,30.0,1.0,1.0,2.0,4.0,25.0,110.0,2,15774.0,2,Indian River
+105475,For profit - Limited Liability company,120,,,4.0,3.0,4.0,5.0,13.0,43.0,0,0.0,0,Palm Beach
+105476,For profit - Corporation,180,CARERITE CENTERS,34.0,4.0,3.0,3.0,5.0,7.0,43.0,0,0.0,0,Palm Beach
+105477,For profit - Corporation,120,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,5.0,4.0,3.0,5.0,6.0,26.0,0,0.0,0,Pinellas
+105478,For profit - Limited Liability company,120,GOLD FL TRUST II,46.0,3.0,3.0,2.0,4.0,11.0,48.0,0,0.0,0,Pinellas
+105479,Non profit - Corporation,218,,,2.0,1.0,5.0,5.0,8.0,130.0,1,57145.0,2,Orange
+105480,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,2.0,2.0,2.0,4.0,6.0,52.0,0,0.0,0,Orange
+105481,For profit - Corporation,180,EXCELSIOR CARE GROUP,33.0,2.0,2.0,4.0,3.0,10.0,57.0,0,0.0,0,Palm Beach
+105482,For profit - Limited Liability company,120,EXCELSIOR CARE GROUP,33.0,2.0,2.0,2.0,4.0,12.0,76.0,1,6351.0,1,Polk
+105484,For profit - Limited Liability company,210,VENTURA SERVICES FLORIDA,10.0,4.0,3.0,4.0,5.0,6.0,38.0,0,0.0,0,Okeechobee
+105485,Non profit - Corporation,120,,,4.0,4.0,4.0,3.0,3.0,16.0,0,0.0,0,Palm Beach
+105486,For profit - Limited Liability company,120,PLAINVIEW HEALTHCARE PARTNERS,14.0,2.0,2.0,3.0,3.0,12.0,74.0,0,0.0,0,Pinellas
+105487,For profit - Corporation,120,BENJAMIN LANDA,58.0,3.0,4.0,1.0,3.0,2.0,9.0,0,0.0,0,Santa Rosa
+105488,For profit - Limited Liability company,120,THE SHERMAN FAMILY,7.0,2.0,2.0,1.0,5.0,8.0,92.0,2,20286.0,2,Bradford
+105489,Non profit - Corporation,44,ACTS RETIREMENT-LIFE COMMUNITIES,26.0,5.0,5.0,5.0,5.0,0.0,8.0,0,0.0,0,Palm Beach
+105491,For profit - Limited Liability company,160,PLAINVIEW HEALTHCARE PARTNERS,14.0,4.0,3.0,2.0,5.0,7.0,27.75,0,0.0,0,Hillsborough
+105492,For profit - Corporation,120,EXCELSIOR CARE GROUP,33.0,2.0,2.0,4.0,4.0,16.0,71.0,0,0.0,0,Palm Beach
+105494,For profit - Limited Liability company,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,3.0,3.0,4.0,4.0,9.0,38.0,1,4156.0,1,Palm Beach
+105495,For profit - Limited Liability company,240,VENTURA SERVICES FLORIDA,10.0,3.0,2.0,4.0,5.0,13.0,88.75,11,75117.0,11,Broward
+105496,For profit - Corporation,180,EXCELSIOR CARE GROUP,33.0,3.0,2.0,4.0,5.0,12.0,69.0,2,16152.0,2,Palm Beach
+105497,For profit - Limited Liability company,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,2.0,2.0,3.0,4.0,6.0,66.0,2,17185.0,2,Sarasota
+105498,For profit - Limited Liability company,120,ALLAIRE HEALTH SERVICES,19.0,4.0,3.0,3.0,5.0,6.0,28.0,0,0.0,0,Miami-Dade
+105499,For profit - Limited Liability company,117,SOLARIS HEALTHCARE,22.0,1.0,1.0,4.0,4.0,7.0,100.25,2,43674.0,2,Collier
+105504,Non profit - Other,180,,,2.0,2.0,4.0,4.0,13.0,80.0,0,0.0,0,Pinellas
+105505,For profit - Limited Liability company,170,ONYX HEALTH,8.0,5.0,4.0,3.0,5.0,4.0,26.0,0,0.0,0,Broward
+105506,For profit - Corporation,154,CARERITE CENTERS,34.0,3.0,2.0,2.0,5.0,18.0,80.0,0,0.0,0,Palm Beach
+105507,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,1.0,2.0,1.0,4.0,9.0,62.0,3,14120.0,3,Lee
+105508,Non profit - Corporation,74,,,5.0,4.0,2.0,5.0,3.0,24.0,1,8788.0,1,Miami-Dade
+105509,For profit - Corporation,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,3.0,3.0,4.0,2.0,5.0,32.0,0,0.0,0,Martin
+105510,For profit - Individual,294,GOLD FL TRUST II,46.0,4.0,4.0,4.0,,3.0,18.0,0,0.0,0,Miami-Dade
+105511,For profit - Corporation,106,,,5.0,5.0,4.0,4.0,0.0,2.0,0,0.0,0,Miami-Dade
+105512,Non profit - Corporation,182,,,4.0,4.0,4.0,4.0,5.0,26.0,0,0.0,0,Lake
+105513,For profit - Corporation,240,VENTURA SERVICES FLORIDA,10.0,1.0,1.0,3.0,4.0,16.0,109.0,1,24850.0,1,Miami-Dade
+105514,For profit - Limited Liability company,120,ASTON HEALTH,30.0,5.0,4.0,3.0,5.0,5.0,21.0,0,0.0,0,Volusia
+105515,Non profit - Corporation,180,SOLARIS HEALTHCARE,22.0,4.0,4.0,4.0,4.0,2.0,12.0,0,0.0,0,Hillsborough
+105516,For profit - Limited Liability company,220,LIFE CARE CENTERS OF AMERICA,194.0,1.0,1.0,4.0,4.0,12.0,152.5,0,0.0,0,Palm Beach
+105518,For profit - Limited Liability company,120,ASTON HEALTH,30.0,2.0,2.0,2.0,4.0,9.0,51.0,0,0.0,0,Orange
+105519,For profit - Corporation,120,CONSULATE HEALTH CARE/INDEPENDENCE LIVING CENTERS/NSPIRE HEALTHCARE/RAYDIANT HEALTH CARE,44.0,3.0,3.0,3.0,4.0,6.0,39.0,8,35989.0,8,Broward
+105521,For profit - Corporation,144,AVANTE CENTERS,11.0,1.0,1.0,4.0,1.0,20.0,103.0,1,30495.0,1,Palm Beach
+105522,For profit - Limited Liability company,128,GOLD FL TRUST II,46.0,2.0,1.0,2.0,5.0,9.0,331.25,2,132889.0,2,Lee
+105523,For profit - Limited Liability company,120,ASTON HEALTH,30.0,3.0,2.0,2.0,5.0,10.0,88.5,2,20056.0,2,Sarasota
+105524,For profit - Partnership,152,CLEAR CHOICE HEALTHCARE,9.0,3.0,3.0,4.0,3.0,7.0,48.0,1,45920.0,1,Charlotte
+105525,For profit - Limited Liability company,120,JONATHAN BLEIER,18.0,5.0,3.0,5.0,5.0,9.0,47.0,0,0.0,0,Manatee
+105526,For profit - Limited Liability company,60,,,4.0,4.0,3.0,4.0,2.0,19.0,1,8512.0,1,Volusia
+105528,For profit - Limited Liability company,120,,,4.0,4.0,2.0,3.0,3.0,23.0,1,8512.0,1,Osceola
+105529,For profit - Limited Liability company,120,BENJAMIN LANDA,58.0,4.0,4.0,2.0,2.0,4.0,25.0,1,4475.0,1,Manatee
+105530,For profit - Corporation,120,,,2.0,2.0,3.0,4.0,8.0,63.0,2,13335.0,2,Brevard
+105531,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,4.0,4.0,2.0,3.0,7.0,25.0,0,0.0,0,Duval
+105532,For profit - Limited Liability company,170,BENJAMIN LANDA,58.0,4.0,4.0,4.0,3.0,3.0,13.0,0,0.0,0,Escambia
+105533,For profit - Limited Liability company,120,ROBERT SCHOENFELD,8.0,4.0,4.0,2.0,3.0,2.0,15.0,0,0.0,0,Duval
+105537,For profit - Limited Liability company,109,"SUMMITT CARE II, INC.",9.0,4.0,3.0,4.0,5.0,7.0,47.0,0,0.0,0,Pinellas
+105538,For profit - Limited Liability company,104,"HEALTHPEAK PROPERTIES, INC.",15.0,2.0,2.0,4.0,4.0,10.0,48.0,2,51167.0,2,Charlotte
+105539,Non profit - Other,114,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,3.0,3.0,2.0,3.0,1.0,34.0,0,0.0,0,Seminole
+105541,For profit - Partnership,88,,,5.0,4.0,4.0,5.0,2.0,9.0,0,0.0,0,Miami-Dade
+105543,For profit - Limited Liability company,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,5.0,5.0,2.0,3.0,1.0,6.0,0,0.0,0,Bay
+105544,Non profit - Other,180,SOLARIS HEALTHCARE,22.0,3.0,2.0,4.0,5.0,12.0,78.0,1,90650.0,1,Pasco
+105546,For profit - Limited Liability company,115,ROBERT SCHOENFELD,8.0,4.0,4.0,4.0,4.0,4.0,26.0,2,14442.0,2,Orange
+105547,For profit - Limited Liability company,120,ASTON HEALTH,30.0,3.0,3.0,1.0,5.0,4.0,32.0,0,0.0,0,Flagler
+105548,For profit - Corporation,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,5.0,5.0,3.0,5.0,2.0,8.0,0,0.0,0,St. Johns
+105549,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,2.0,2.0,,3.0,7.0,67.5,0,0.0,0,Pinellas
+105550,For profit - Corporation,180,BENJAMIN LANDA,58.0,2.0,2.0,4.0,4.0,9.0,78.0,1,27749.0,1,Miami-Dade
+105551,For profit - Corporation,110,AVIATA HEALTH GROUP,52.0,4.0,3.0,4.0,5.0,8.0,40.0,0,0.0,0,Manatee
+105552,For profit - Corporation,60,INFINITE CARE,20.0,4.0,4.0,2.0,4.0,0.0,9.0,1,14521.0,1,Santa Rosa
+105553,For profit - Limited Liability company,120,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,1.0,1.0,3.0,4.0,8.0,149.75,1,62126.0,1,Hillsborough
+105554,For profit - Corporation,214,VENTURA SERVICES FLORIDA,10.0,4.0,4.0,4.0,4.0,4.0,18.0,0,0.0,0,Miami-Dade
+105555,For profit - Individual,120,,,2.0,2.0,2.0,4.0,15.0,77.0,0,0.0,0,Palm Beach
+105556,Non profit - Corporation,60,LIFESPACE COMMUNITIES,16.0,5.0,4.0,3.0,5.0,2.0,9.0,0,0.0,0,Seminole
+105558,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,3.0,2.0,2.0,5.0,6.0,65.75,2,18249.0,2,Palm Beach
+105559,Non profit - Corporation,161,GOOD SAMARITAN SOCIETY,92.0,2.0,3.0,1.0,4.0,6.0,46.0,3,276319.0,3,Osceola
+105560,Non profit - Corporation,213,,,4.0,2.0,5.0,5.0,8.0,38.0,2,7456.0,2,Miami-Dade
+105561,For profit - Individual,180,SOLARIS HEALTHCARE,22.0,3.0,3.0,3.0,4.0,0.0,28.75,0,0.0,0,Escambia
+105562,For profit - Limited Liability company,180,PALM GARDEN HEALTH AND REHABILITATION,14.0,4.0,3.0,2.0,5.0,6.0,36.0,1,8512.0,1,Marion
+105563,For profit - Limited Liability company,140,CLEAR CHOICE HEALTHCARE,9.0,4.0,4.0,4.0,3.0,2.0,12.0,0,0.0,0,Leon
+105564,For profit - Limited Liability company,180,VENTURA SERVICES FLORIDA,10.0,3.0,2.0,2.0,5.0,10.0,68.0,3,18875.0,3,Orange
+105565,For profit - Limited Liability company,120,ASTON HEALTH,30.0,4.0,4.0,2.0,4.0,1.0,14.0,0,0.0,0,Volusia
+105566,For profit - Limited Liability company,120,PALM GARDEN HEALTH AND REHABILITATION,14.0,4.0,3.0,5.0,4.0,8.0,47.0,1,24395.0,1,Polk
+105567,For profit - Limited Liability company,101,"SUMMITT CARE II, INC.",9.0,2.0,1.0,2.0,5.0,8.0,103.25,6,67186.0,6,Sarasota
+105568,Non profit - Other,103,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,3.0,3.0,3.0,3.0,9.0,46.0,0,0.0,0,Pasco
+105570,For profit - Limited Liability company,173,BEDROCK HEALTHCARE,8.0,1.0,1.0,2.0,4.0,5.0,126.75,4,67419.0,5,Volusia
+105571,For profit - Limited Liability company,150,PALM GARDEN HEALTH AND REHABILITATION,14.0,3.0,3.0,3.0,4.0,10.0,45.0,0,0.0,0,Alachua
+105572,Non profit - Corporation,127,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,2.0,2.0,3.0,3.0,18.0,72.0,1,4963.0,1,Broward
+105574,For profit - Limited Liability company,140,PALM GARDEN HEALTH AND REHABILITATION,14.0,1.0,1.0,3.0,4.0,19.0,124.5,2,84515.0,2,Pinellas
+105575,For profit - Limited Liability company,90,GOLD FL TRUST II,46.0,5.0,4.0,4.0,5.0,2.0,9.0,0,0.0,0,Miami-Dade
+105577,For profit - Limited Liability company,132,PALM GARDEN HEALTH AND REHABILITATION,14.0,4.0,3.0,4.0,5.0,3.0,41.75,2,73226.0,2,Orange
+105578,For profit - Limited Liability company,59,AVIATA HEALTH GROUP,52.0,3.0,2.0,2.0,5.0,13.0,59.0,8,31577.0,8,Broward
+105579,For profit - Limited Liability company,120,ROBERT SCHOENFELD,8.0,3.0,3.0,3.0,4.0,11.0,49.0,0,0.0,0,St. Lucie
+105580,For profit - Limited Liability company,118,GOLD FL TRUST II,46.0,4.0,4.0,1.0,5.0,1.0,16.0,0,0.0,0,Volusia
+105581,For profit - Corporation,165,PALM GARDEN HEALTH AND REHABILITATION,14.0,2.0,1.0,3.0,5.0,11.0,243.75,2,26685.0,2,Pinellas
+105584,Non profit - Corporation,120,,,5.0,4.0,5.0,5.0,2.0,12.0,0,0.0,0,Sarasota
+105586,For profit - Corporation,120,ROBERT SCHOENFELD,8.0,5.0,5.0,4.0,4.0,1.0,8.0,0,0.0,0,Clay
+105587,For profit - Individual,120,AVIATA HEALTH GROUP,52.0,3.0,3.0,3.0,3.0,6.0,31.0,0,0.0,0,Pinellas
+105588,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,2.0,1.0,2.0,5.0,17.0,898.25,12,498334.0,12,Lee
+105589,For profit - Limited Liability company,120,ASTON HEALTH,30.0,5.0,5.0,1.0,5.0,0.0,4.0,0,0.0,0,Volusia
+105591,For profit - Corporation,120,PALM GARDEN HEALTH AND REHABILITATION,14.0,3.0,2.0,3.0,5.0,9.0,55.0,0,0.0,0,Hillsborough
+105592,For profit - Limited Liability company,189,PALM GARDEN HEALTH AND REHABILITATION,14.0,4.0,3.0,3.0,5.0,6.0,39.0,0,0.0,0,Indian River
+105593,Non profit - Corporation,20,ACTS RETIREMENT-LIFE COMMUNITIES,26.0,5.0,4.0,5.0,4.0,2.0,10.0,1,18330.0,1,Indian River
+105596,For profit - Corporation,180,,,1.0,1.0,3.0,3.0,13.0,116.0,1,64981.0,2,Miami-Dade
+105597,For profit - Limited Liability company,60,BENJAMIN LANDA,58.0,3.0,3.0,4.0,4.0,6.0,28.0,1,65816.0,1,Suwannee
+105598,Non profit - Other,54,LIFESPACE COMMUNITIES,16.0,4.0,3.0,4.0,5.0,7.0,30.0,0,0.0,0,Palm Beach
+105599,For profit - Individual,120,,,3.0,2.0,2.0,5.0,11.0,64.0,1,3728.0,1,Pasco
+105600,For profit - Corporation,120,PALM GARDEN HEALTH AND REHABILITATION,14.0,5.0,4.0,4.0,5.0,6.0,24.0,0,0.0,0,St. Lucie
+105601,For profit - Limited Liability company,97,BENJAMIN LANDA,58.0,5.0,5.0,4.0,4.0,2.0,7.0,0,0.0,0,Walton
+105602,For profit - Limited Liability company,120,INFINITE CARE,20.0,2.0,1.0,2.0,5.0,7.0,195.75,1,157729.0,1,Marion
+105603,For profit - Limited Liability company,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,2.0,1.0,4.0,5.0,8.0,119.75,0,0.0,0,Manatee
+105604,Non profit - Corporation,60,COVENANT LIVING,15.0,5.0,4.0,5.0,5.0,5.0,20.0,0,0.0,0,Broward
+105606,For profit - Limited Liability company,120,INFINITE CARE,20.0,2.0,2.0,3.0,4.0,10.0,56.5,1,20770.0,1,Hernando
+105607,For profit - Limited Liability company,176,PALM GARDEN HEALTH AND REHABILITATION,14.0,2.0,2.0,3.0,3.0,5.0,56.5,1,16153.0,1,Palm Beach
+105609,For profit - Corporation,141,CONSULATE HEALTH CARE/INDEPENDENCE LIVING CENTERS/NSPIRE HEALTHCARE/RAYDIANT HEALTH CARE,44.0,2.0,2.0,4.0,2.0,14.0,73.0,0,0.0,0,Broward
+105610,For profit - Corporation,120,PALM GARDEN HEALTH AND REHABILITATION,14.0,4.0,4.0,4.0,2.0,3.0,23.5,1,25310.0,1,Miami-Dade
+105611,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,2.0,2.0,3.0,3.0,3.0,59.5,3,129401.0,3,Palm Beach
+105612,For profit - Limited Liability company,60,BENJAMIN LANDA,58.0,5.0,4.0,3.0,5.0,4.0,14.0,0,0.0,0,Okaloosa
+105613,For profit - Limited Liability company,180,EXCELSIOR CARE GROUP,33.0,1.0,1.0,2.0,3.0,16.0,94.0,5,26657.0,5,Suwannee
+105616,For profit - Corporation,120,,,2.0,2.0,3.0,3.0,7.0,60.0,0,0.0,0,Pinellas
+105617,Non profit - Other,165,AVANTE CENTERS,11.0,4.0,4.0,3.0,4.0,5.0,25.0,0,0.0,0,Duval
+105618,For profit - Limited Liability company,120,ROBERT SCHOENFELD,8.0,2.0,2.0,3.0,2.0,2.0,84.25,4,207935.0,4,Orange
+105620,For profit - Corporation,179,ASTON HEALTH,30.0,2.0,2.0,3.0,4.0,19.0,86.0,0,0.0,0,Polk
+105621,For profit - Limited Liability company,90,,,3.0,3.0,2.0,4.0,2.0,32.0,0,0.0,0,Lake
+105622,Non profit - Corporation,194,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,2.0,2.0,4.0,4.0,9.0,50.0,1,36089.0,1,Broward
+105623,For profit - Individual,120,MARQUIS HEALTH SERVICES,80.0,5.0,5.0,4.0,5.0,2.0,8.0,0,0.0,0,Miami-Dade
+105624,For profit - Corporation,180,SOVEREIGN HEALTHCARE HOLDINGS,43.0,5.0,5.0,3.0,4.0,0.0,0.0,0,0.0,0,Holmes
+105626,For profit - Limited Liability company,180,BENJAMIN LANDA,58.0,4.0,4.0,4.0,4.0,4.0,13.0,0,0.0,0,Walton
+105628,For profit - Individual,118,ARABELLA HEALTHCARE MANAGEMENT,13.0,4.0,4.0,2.0,3.0,2.0,9.0,0,0.0,0,Escambia
+105629,For profit - Corporation,74,"SUMMITT CARE II, INC.",9.0,4.0,3.0,3.0,5.0,6.0,31.0,0,0.0,0,Manatee
+105630,Non profit - Corporation,30,,,5.0,4.0,5.0,4.0,2.0,9.0,0,0.0,0,St. Johns
+105631,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,1.0,1.0,2.0,4.0,10.0,385.75,0,0.0,0,Taylor
+105632,For profit - Limited Liability company,180,AVIATA HEALTH GROUP,52.0,3.0,2.0,2.0,5.0,14.0,57.0,0,0.0,0,Duval
+105634,For profit - Limited Liability company,76,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,2.0,2.0,3.0,4.0,12.0,63.0,12,53128.0,13,Pinellas
+105635,For profit - Limited Liability company,179,CLEAR CHOICE HEALTHCARE,9.0,3.0,3.0,4.0,4.0,6.0,42.0,2,15646.0,2,Brevard
+105636,For profit - Partnership,120,CLEAR CHOICE HEALTHCARE,9.0,4.0,4.0,2.0,3.0,5.0,21.0,0,0.0,0,Pinellas
+105637,Government - City,180,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,4.0,4.0,4.0,4.0,14.0,0,0.0,0,Jackson
+105638,For profit - Limited Liability company,120,THE SHERMAN FAMILY,7.0,5.0,4.0,2.0,5.0,4.0,22.0,0,0.0,0,Alachua
+105640,For profit - Limited Liability company,85,GOLD FL TRUST II,46.0,3.0,3.0,3.0,4.0,9.0,47.0,1,10206.0,1,Palm Beach
+105641,For profit - Corporation,120,CONSULATE HEALTH CARE/INDEPENDENCE LIVING CENTERS/NSPIRE HEALTHCARE/RAYDIANT HEALTH CARE,44.0,4.0,3.0,5.0,4.0,5.0,28.0,4,29355.0,4,Miami-Dade
+105643,For profit - Individual,120,ASTON HEALTH,30.0,3.0,4.0,1.0,4.0,4.0,17.0,0,0.0,0,Seminole
+105644,For profit - Individual,120,AVIATA HEALTH GROUP,52.0,2.0,1.0,2.0,5.0,11.0,105.5,2,57962.0,2,Hillsborough
+105645,Non profit - Corporation,100,,,5.0,4.0,5.0,4.0,1.0,22.0,0,0.0,0,Duval
+105649,For profit - Limited Liability company,180,GOLD FL TRUST II,46.0,2.0,2.0,3.0,4.0,12.0,57.0,2,38160.0,2,Sumter
+105650,For profit - Limited Liability company,117,SOVEREIGN HEALTHCARE HOLDINGS,43.0,3.0,2.0,4.0,5.0,12.0,76.0,5,23560.0,5,Hillsborough
+105651,For profit - Limited Liability company,100,,,5.0,4.0,2.0,5.0,5.0,19.0,0,0.0,0,Volusia
+105652,For profit - Limited Liability company,180,INFINITE CARE,20.0,3.0,2.0,2.0,5.0,10.0,56.0,0,0.0,0,Putnam
+105653,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,4.0,4.0,2.0,4.0,2.0,23.0,0,0.0,0,Clay
+105654,For profit - Limited Liability company,120,THE GOODMAN GROUP,10.0,4.0,3.0,4.0,5.0,8.0,31.0,0,0.0,0,Pinellas
+105655,For profit - Limited Liability company,120,"HEALTHPEAK PROPERTIES, INC.",15.0,3.0,3.0,4.0,3.0,9.0,44.0,0,0.0,0,Manatee
+105657,For profit - Individual,142,"SUMMITT CARE II, INC.",9.0,5.0,4.0,2.0,5.0,6.0,26.0,0,0.0,0,Citrus
+105658,For profit - Limited Liability company,120,SOLARIS HEALTHCARE,22.0,3.0,3.0,3.0,4.0,5.0,28.0,0,0.0,0,Pasco
+105659,For profit - Corporation,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,2.0,2.0,4.0,4.0,10.0,70.75,2,36003.0,2,Palm Beach
+105660,Non profit - Corporation,72,,,3.0,2.0,4.0,5.0,5.0,45.0,1,24252.0,1,Polk
+105662,For profit - Individual,147,BENJAMIN LANDA,58.0,5.0,5.0,4.0,3.0,0.0,0.0,0,0.0,0,Jackson
+105663,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,3.0,2.0,2.0,5.0,3.0,58.5,2,13039.0,2,Clay
+105664,For profit - Limited Liability company,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,2.0,3.0,1.0,2.0,5.0,33.0,3,12930.0,3,Alachua
+105665,For profit - Corporation,65,AVIATA HEALTH GROUP,52.0,2.0,3.0,1.0,3.0,6.0,40.0,8,25723.0,8,Volusia
+105666,For profit - Limited Liability company,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,2.0,2.0,3.0,4.0,6.0,52.0,0,0.0,0,Duval
+105668,Government - Hospital district,120,,,5.0,4.0,5.0,3.0,3.0,12.0,0,0.0,0,Broward
+105670,For profit - Corporation,131,AVANTE CENTERS,11.0,4.0,3.0,2.0,5.0,10.0,45.0,1,5710.0,1,Osceola
+105671,For profit - Corporation,110,AVANTE CENTERS,11.0,1.0,1.0,2.0,4.0,16.0,181.75,2,87952.0,3,Brevard
+105672,Non profit - Corporation,85,,,,,,,4.0,141.25,3,96018.0,3,Lee
+105673,For profit - Corporation,179,ASTON HEALTH,30.0,1.0,1.0,3.0,2.0,9.0,178.0,1,74386.0,1,Brevard
+105679,For profit - Corporation,120,ROBERT SCHOENFELD,8.0,3.0,2.0,4.0,5.0,6.0,83.25,0,0.0,0,Broward
+105680,For profit - Corporation,109,CONSULATE HEALTH CARE/INDEPENDENCE LIVING CENTERS/NSPIRE HEALTHCARE/RAYDIANT HEALTH CARE,44.0,3.0,3.0,4.0,4.0,14.0,47.0,0,0.0,0,Broward
+105682,For profit - Corporation,120,PALM GARDEN HEALTH AND REHABILITATION,14.0,4.0,3.0,3.0,5.0,6.0,43.0,0,0.0,0,Duval
+105683,For profit - Limited Liability company,93,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,5.0,5.0,4.0,5.0,1.0,8.0,0,0.0,0,Hendry
+105684,For profit - Limited Liability company,120,VIVO HEALTHCARE,11.0,5.0,4.0,2.0,5.0,0.0,9.0,0,0.0,0,Duval
+105685,For profit - Limited Liability company,120,,,2.0,2.0,4.0,4.0,13.0,62.0,0,0.0,0,Palm Beach
+105686,For profit - Limited Liability company,110,MILLENNIUM HEALTH SYSTEMS,5.0,5.0,3.0,5.0,5.0,7.0,34.0,0,0.0,0,Broward
+105687,Non profit - Corporation,117,SOLARIS HEALTHCARE,22.0,3.0,3.0,4.0,3.0,5.0,27.0,1,9318.0,1,Martin
+105688,For profit - Partnership,274,AVENTURA HEALTH GROUP,12.0,,,,,27.0,448.25,2,294304.0,2,Pinellas
+105690,Non profit - Corporation,115,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,1.0,1.0,2.0,2.0,20.0,481.75,3,272512.0,3,Pinellas
+105692,For profit - Limited Liability company,120,VIVO HEALTHCARE,11.0,5.0,4.0,2.0,5.0,1.0,21.0,0,0.0,0,Clay
+105693,For profit - Limited Liability company,120,EXCELSIOR CARE GROUP,33.0,1.0,1.0,2.0,3.0,12.0,162.5,1,58256.0,1,Polk
+105694,For profit - Limited Liability company,244,THE GOODMAN GROUP,10.0,2.0,2.0,3.0,3.0,7.0,82.75,0,0.0,0,Pinellas
+105696,For profit - Limited Liability company,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,4.0,4.0,3.0,4.0,2.0,16.0,0,0.0,0,Bradford
+105697,For profit - Limited Liability company,120,CLEAR CHOICE HEALTHCARE,9.0,4.0,3.0,4.0,5.0,6.0,32.0,0,0.0,0,Pinellas
+105700,For profit - Corporation,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,3.0,3.0,3.0,4.0,6.0,38.0,0,0.0,0,Hillsborough
+105701,Non profit - Corporation,180,SOLARIS HEALTHCARE,22.0,3.0,2.0,3.0,5.0,11.0,56.0,0,0.0,0,Brevard
+105702,For profit - Limited Liability company,120,VIVO HEALTHCARE,11.0,1.0,1.0,3.0,4.0,6.0,98.75,2,647392.0,2,Sarasota
+105703,For profit - Limited Liability company,116,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,4.0,3.0,4.0,5.0,23.0,0,0.0,0,Citrus
+105705,For profit - Limited Liability company,80,"HEALTHPEAK PROPERTIES, INC.",15.0,3.0,3.0,3.0,3.0,7.0,34.0,0,0.0,0,Lake
+105706,For profit - Corporation,120,VIVO HEALTHCARE,11.0,4.0,4.0,2.0,4.0,2.0,24.0,2,16801.0,2,Orange
+105707,For profit - Limited Liability company,120,ASTON HEALTH,30.0,3.0,3.0,2.0,3.0,5.0,38.0,0,0.0,0,Duval
+105708,Non profit - Other,180,,,5.0,4.0,2.0,5.0,5.0,27.0,0,0.0,0,Pinellas
+105709,For profit - Corporation,120,CONSULATE HEALTH CARE/INDEPENDENCE LIVING CENTERS/NSPIRE HEALTHCARE/RAYDIANT HEALTH CARE,44.0,4.0,3.0,4.0,5.0,7.0,33.0,0,0.0,0,Miami-Dade
+105710,For profit - Limited Liability company,163,SOVEREIGN HEALTHCARE HOLDINGS,43.0,5.0,4.0,2.0,5.0,2.0,10.0,0,0.0,0,Duval
+105711,For profit - Corporation,150,ONYX HEALTH,8.0,5.0,5.0,4.0,5.0,1.0,8.0,0,0.0,0,Miami-Dade
+105712,For profit - Limited Liability company,60,GOLD FL TRUST II,46.0,2.0,2.0,2.0,4.0,8.0,61.0,0,0.0,0,Pinellas
+105713,Non profit - Corporation,57,SENIOR HEALTH SOUTH,8.0,3.0,3.0,2.0,3.0,8.0,48.0,0,0.0,0,Pinellas
+105714,For profit - Limited Liability company,39,SENIOR HEALTH SOUTH,8.0,1.0,1.0,2.0,4.0,14.0,334.25,0,0.0,0,Pinellas
+105715,For profit - Limited Liability company,120,,,5.0,4.0,4.0,5.0,2.0,9.0,0,0.0,0,Miami-Dade
+105717,For profit - Corporation,180,INFINITE CARE,20.0,3.0,2.0,3.0,5.0,5.0,73.75,1,119636.0,1,Marion
+105718,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,2.0,2.0,1.0,5.0,13.0,72.0,2,7456.0,2,Hillsborough
+105719,For profit - Partnership,180,,,5.0,4.0,4.0,5.0,4.0,19.0,0,0.0,0,Miami-Dade
+105720,Non profit - Corporation,60,,,5.0,5.0,5.0,5.0,2.0,8.0,0,0.0,0,Orange
+105721,Government - City/county,120,ELIYAHU MIRLIS,12.0,3.0,2.0,3.0,5.0,6.0,85.5,2,21921.0,2,Duval
+105723,For profit - Corporation,120,,,2.0,2.0,3.0,4.0,10.0,75.0,1,16801.0,1,Lee
+105724,For profit - Corporation,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,3.0,3.0,3.0,4.0,7.0,32.0,0,0.0,0,Marion
+105725,Non profit - Corporation,96,,,2.0,2.0,4.0,4.0,14.0,71.0,2,10079.0,2,Hillsborough
+105727,For profit - Corporation,180,VENTURA SERVICES FLORIDA,10.0,5.0,5.0,3.0,3.0,1.0,4.0,0,0.0,0,Washington
+105728,Non profit - Other,391,,,1.0,1.0,4.0,4.0,22.0,203.0,1,65951.0,1,Orange
+105729,For profit - Limited Liability company,60,CONSULATE HEALTH CARE/INDEPENDENCE LIVING CENTERS/NSPIRE HEALTHCARE/RAYDIANT HEALTH CARE,44.0,4.0,4.0,4.0,3.0,8.0,25.0,0,0.0,0,Jackson
+105730,For profit - Partnership,132,CLEAR CHOICE HEALTHCARE,9.0,4.0,3.0,4.0,5.0,7.0,32.0,0,0.0,0,Polk
+105731,Non profit - Corporation,168,,,4.0,4.0,4.0,4.0,5.0,27.0,0,0.0,0,Orange
+105732,Non profit - Corporation,100,ACTS RETIREMENT-LIFE COMMUNITIES,26.0,5.0,5.0,4.0,3.0,0.0,1.0,0,0.0,0,Pinellas
+105733,For profit - Individual,120,PALM GARDEN HEALTH AND REHABILITATION,14.0,1.0,1.0,3.0,4.0,15.0,130.5,2,10039.0,2,Pinellas
+105734,For profit - Limited Liability company,120,SOLARIS HEALTHCARE,22.0,4.0,4.0,3.0,4.0,0.0,18.75,2,19036.0,2,Osceola
+105735,For profit - Corporation,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,3.0,4.0,5.0,1.0,42.25,2,16801.0,2,Volusia
+105736,For profit - Limited Liability company,132,PALM GARDEN HEALTH AND REHABILITATION,14.0,1.0,1.0,3.0,4.0,12.0,95.0,4,85965.0,4,Hillsborough
+105737,For profit - Limited Liability company,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,5.0,5.0,4.0,5.0,0.0,0.0,0,0.0,0,Baker
+105738,Non profit - Corporation,113,SOLARIS HEALTHCARE,22.0,3.0,2.0,4.0,5.0,9.0,56.0,1,29738.0,1,Collier
+105743,Non profit - Corporation,100,,,5.0,5.0,5.0,5.0,2.0,8.0,0,0.0,0,Duval
+105744,For profit - Limited Liability company,60,"HEALTHPEAK PROPERTIES, INC.",15.0,2.0,1.0,5.0,4.0,3.0,103.5,0,0.0,0,Pinellas
+105745,For profit - Corporation,100,"HEALTHPEAK PROPERTIES, INC.",15.0,5.0,5.0,4.0,4.0,0.0,6.0,4,18324.0,4,Duval
+105747,For profit - Limited Liability company,155,BENJAMIN LANDA,58.0,4.0,4.0,4.0,,4.0,14.0,0,0.0,0,Escambia
+105749,Non profit - Corporation,132,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,1.0,1.0,3.0,2.0,8.0,194.0,2,139355.0,2,Pinellas
+105751,For profit - Limited Liability company,120,BENJAMIN LANDA,58.0,4.0,4.0,4.0,2.0,3.0,11.0,0,0.0,0,Escambia
+105754,For profit - Partnership,120,CLEAR CHOICE HEALTHCARE,9.0,1.0,1.0,4.0,2.0,15.0,174.5,6,94672.0,6,Orange
+105755,For profit - Limited Liability company,120,EXCELSIOR CARE GROUP,33.0,3.0,3.0,4.0,4.0,8.0,35.0,0,0.0,0,Palm Beach
+105756,For profit - Corporation,120,LIFE CARE CENTERS OF AMERICA,194.0,5.0,4.0,3.0,5.0,4.0,22.0,0,0.0,0,Nassau
+105757,Non profit - Corporation,120,WESTMINSTER COMMUNITIES OF FLORIDA,8.0,3.0,2.0,4.0,5.0,7.0,87.25,2,22133.0,2,Orange
+105761,For profit - Limited Liability company,120,GOLD FL TRUST II,46.0,2.0,1.0,2.0,5.0,8.0,231.5,2,365758.0,2,Sarasota
+105762,For profit - Limited Liability company,120,,,2.0,2.0,2.0,3.0,13.0,75.0,7,64643.0,7,Palm Beach
+105764,For profit - Limited Liability company,109,AVIATA HEALTH GROUP,52.0,4.0,3.0,2.0,5.0,9.0,39.0,0,0.0,0,Leon
+105765,For profit - Corporation,120,ELIYAHU MIRLIS,12.0,2.0,1.0,4.0,5.0,38.0,635.75,6,277745.0,7,Miami-Dade
+105769,Non profit - Other,120,SOLARIS HEALTHCARE,22.0,4.0,3.0,4.0,5.0,6.0,35.0,1,24850.0,1,Columbia
+105770,Non profit - Other,81,,,5.0,4.0,4.0,5.0,3.0,14.0,0,0.0,0,Gilchrist
+105774,Non profit - Other,101,ELIYAHU MIRLIS,12.0,2.0,1.0,5.0,,5.0,278.5,1,267092.0,1,Sarasota
+105776,For profit - Corporation,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,5.0,5.0,1.0,5.0,0.0,0.0,0,0.0,0,Volusia
+105777,For profit - Corporation,60,ELIYAHU MIRLIS,12.0,4.0,3.0,3.0,5.0,7.0,48.0,1,8172.0,1,Polk
+105779,Non profit - Corporation,112,,,5.0,5.0,5.0,5.0,0.0,0.0,0,0.0,0,Lee
+105780,For profit - Corporation,104,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,2.0,3.0,1.0,4.0,6.0,33.0,0,0.0,0,Highlands
+105782,For profit - Limited Liability company,120,SOLARIS HEALTHCARE,22.0,5.0,5.0,4.0,4.0,0.0,1.0,0,0.0,0,Orange
+105783,For profit - Limited Liability company,110,SOLARIS HEALTHCARE,22.0,5.0,4.0,4.0,5.0,1.0,13.0,0,0.0,0,Orange
+105784,For profit - Limited Liability company,120,,,5.0,5.0,4.0,4.0,0.0,0.0,0,0.0,0,Okaloosa
+105785,Non profit - Corporation,40,,,5.0,5.0,5.0,5.0,0.0,4.0,1,16985.0,1,Orange
+105786,For profit - Corporation,120,BENJAMIN LANDA,58.0,4.0,3.0,3.0,5.0,4.0,28.0,0,0.0,0,Pasco
+105790,Non profit - Other,60,SOLARIS HEALTHCARE,22.0,3.0,2.0,5.0,4.0,10.0,56.0,2,16150.0,2,Collier
+105791,Non profit - Other,89,,,3.0,2.0,3.0,5.0,12.0,94.25,1,57818.0,1,Orange
+105792,For profit - Corporation,177,LIFE CARE CENTERS OF AMERICA,194.0,4.0,3.0,4.0,5.0,10.0,49.0,0,0.0,0,Polk
+105793,For profit - Corporation,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,4.0,4.0,4.0,2.0,14.0,0,0.0,0,Brevard
+105795,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,3.0,2.0,2.0,5.0,14.0,86.0,1,9770.0,1,Palm Beach
+105796,Non profit - Corporation,120,,,4.0,4.0,4.0,4.0,2.0,14.0,0,0.0,0,Lake
+105797,Non profit - Corporation,120,,,3.0,2.0,2.0,5.0,12.0,76.75,1,15737.0,1,Orange
+105801,Non profit - Corporation,230,,,5.0,5.0,5.0,5.0,0.0,0.0,0,0.0,0,Palm Beach
+105803,For profit - Corporation,276,ELEVATE CARE,12.0,3.0,3.0,4.0,4.0,9.0,35.0,0,0.0,0,Miami-Dade
+105804,For profit - Corporation,79,VIVO HEALTHCARE,11.0,3.0,3.0,4.0,4.0,8.0,40.0,0,0.0,0,St. Lucie
+105805,For profit - Limited Liability company,65,,,4.0,4.0,3.0,3.0,2.0,20.0,0,0.0,0,Putnam
+105807,For profit - Limited Liability company,60,"SUMMITT CARE II, INC.",9.0,5.0,5.0,3.0,3.0,0.0,2.0,0,0.0,0,Madison
+105808,For profit - Limited Liability company,92,THE PAVILION GROUP,6.0,5.0,4.0,4.0,5.0,3.0,16.0,2,13150.0,2,Putnam
+105809,Non profit - Other,161,,,5.0,4.0,5.0,3.0,3.0,13.0,0,0.0,0,Suwannee
+105810,Non profit - Corporation,120,,,2.0,2.0,4.0,3.0,19.0,85.0,1,66560.0,1,Leon
+105812,For profit - Limited Liability company,90,,,1.0,1.0,4.0,4.0,17.0,141.5,2,17342.0,2,Highlands
+105813,For profit - Limited Liability company,104,MAXIMUS HEALTHCARE GROUP,11.0,5.0,4.0,4.0,5.0,3.0,9.0,0,0.0,0,Duval
+105816,For profit - Limited Liability company,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,2.0,2.0,2.0,3.0,6.0,89.0,3,125355.0,3,St. Johns
+105817,Non profit - Corporation,56,,,5.0,4.0,5.0,4.0,4.0,18.0,0,0.0,0,Sarasota
+105819,For profit - Limited Liability company,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,2.0,1.0,4.0,5.0,8.0,135.5,0,0.0,0,St. Lucie
+105820,Non profit - Corporation,111,,,4.0,4.0,4.0,4.0,2.0,12.0,0,0.0,0,Duval
+105821,Non profit - Corporation,120,,,5.0,5.0,4.0,4.0,1.0,6.0,0,0.0,0,Duval
+105822,For profit - Limited Liability company,108,GOLD FL TRUST II,46.0,4.0,3.0,2.0,5.0,3.0,30.0,2,8512.0,2,Volusia
+105824,For profit - Limited Liability company,51,ELIYAHU MIRLIS,12.0,1.0,1.0,3.0,2.0,14.0,172.0,5,228688.0,5,Madison
+105825,For profit - Limited Liability company,60,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,5.0,4.0,4.0,5.0,2.0,13.0,0,0.0,0,Hamilton
+105826,For profit - Individual,60,THE PAVILION GROUP,6.0,5.0,4.0,3.0,5.0,3.0,25.0,0,0.0,0,Duval
+105827,Non profit - Other,45,,,5.0,4.0,5.0,5.0,3.0,21.0,1,9471.0,1,Palm Beach
+105828,For profit - Corporation,36,LIFE CARE SERVICES,21.0,5.0,5.0,5.0,5.0,1.0,6.0,0,0.0,0,Martin
+105831,For profit - Corporation,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,4.0,4.0,4.0,7.0,25.0,0,0.0,0,Martin
+105834,For profit - Limited Liability company,120,INFINITE CARE,20.0,5.0,4.0,4.0,5.0,5.0,25.0,0,0.0,0,Duval
+105835,For profit - Limited Liability company,52,ELIYAHU MIRLIS,12.0,2.0,1.0,3.0,5.0,19.0,102.0,2,16800.0,2,Palm Beach
+105837,For profit - Limited Liability company,168,SOVEREIGN HEALTHCARE HOLDINGS,43.0,3.0,3.0,4.0,4.0,11.0,44.0,0,0.0,0,Palm Beach
+105838,Government - County,120,,,5.0,5.0,5.0,5.0,1.0,3.0,0,0.0,0,Palm Beach
+105839,For profit - Limited Liability company,120,,,2.0,2.0,3.0,4.0,12.0,93.5,1,38724.0,1,Osceola
+105840,Government - State,120,FLORIDA DEPARTMENT OF VETERANS' AFFAIRS,8.0,3.0,3.0,4.0,2.0,5.0,27.0,1,9503.0,1,Volusia
+105842,For profit - Limited Liability company,140,,,2.0,1.0,2.0,5.0,7.0,181.0,1,26534.0,1,Sarasota
+105843,For profit - Limited Liability company,116,BENJAMIN LANDA,58.0,2.0,2.0,4.0,2.0,9.0,63.0,3,52603.0,3,Seminole
+105846,For profit - Corporation,90,ASTON HEALTH,30.0,2.0,3.0,1.0,4.0,4.0,28.0,1,157180.0,1,Columbia
+105849,For profit - Individual,60,KR MANAGEMENT,5.0,4.0,3.0,2.0,5.0,7.0,36.0,1,34333.0,1,Pinellas
+105851,For profit - Corporation,60,SUNRISE SENIOR LIVING,6.0,5.0,3.0,5.0,5.0,8.0,33.0,0,0.0,0,Palm Beach
+105852,For profit - Limited Liability company,120,EXCELSIOR CARE GROUP,33.0,2.0,2.0,2.0,4.0,14.0,71.0,1,31736.0,1,Palm Beach
+105854,Non profit - Corporation,120,WESTMINSTER COMMUNITIES OF FLORIDA,8.0,5.0,5.0,5.0,5.0,2.0,8.0,0,0.0,0,Leon
+105855,For profit - Limited Liability company,138,ASTON HEALTH,30.0,2.0,3.0,1.0,4.0,6.0,30.0,2,24889.0,2,Lake
+105856,For profit - Corporation,42,,,5.0,4.0,5.0,5.0,3.0,13.0,0,0.0,0,Collier
+105858,For profit - Limited Liability company,111,,,4.0,3.0,2.0,5.0,10.0,47.0,1,23989.0,1,Citrus
+105859,Non profit - Corporation,180,SOLARIS HEALTHCARE,22.0,4.0,3.0,3.0,5.0,6.0,31.0,0,0.0,0,Charlotte
+105860,For profit - Limited Liability company,88,INFINITE CARE,20.0,4.0,4.0,4.0,4.0,2.0,13.0,0,0.0,0,Escambia
+105861,For profit - Corporation,167,HARBORVIEW HEALTH SYSTEMS,18.0,1.0,1.0,4.0,4.0,19.0,94.0,5,22331.0,5,Brevard
+105864,For profit - Limited Liability company,180,JONATHAN BLEIER,18.0,2.0,1.0,5.0,4.0,13.0,219.0,2,195442.0,2,Lee
+105866,For profit - Limited Liability company,113,"HEALTHPEAK PROPERTIES, INC.",15.0,3.0,2.0,5.0,4.0,10.0,50.0,0,0.0,0,Hillsborough
+105868,For profit - Limited Liability company,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,3.0,3.0,2.0,4.0,6.0,38.0,0,0.0,0,Orange
+105870,For profit - Individual,120,LIFE CARE CENTERS OF AMERICA,194.0,2.0,1.0,3.0,5.0,3.0,116.25,1,125040.0,1,Citrus
+105872,For profit - Limited Liability company,98,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,4.0,3.0,4.0,1.0,13.0,3,16104.0,3,Seminole
+105875,For profit - Corporation,30,,,4.0,3.0,3.0,5.0,10.0,45.0,2,5395.0,2,Palm Beach
+105878,For profit - Corporation,60,SOVEREIGN HEALTHCARE HOLDINGS,43.0,2.0,1.0,4.0,5.0,7.0,103.25,1,290823.0,2,Pinellas
+105879,Non profit - Church related,80,WESTMINSTER COMMUNITIES OF FLORIDA,8.0,4.0,2.0,5.0,5.0,4.0,79.5,4,89924.0,4,Orange
+105881,For profit - Limited Liability company,132,INFINITE CARE,20.0,4.0,3.0,3.0,5.0,6.0,36.0,0,0.0,0,Hillsborough
+105882,Non profit - Corporation,120,FLORIDA INSTITUTE FOR LONG-TERM CARE,18.0,2.0,1.0,4.0,5.0,13.0,186.0,1,178937.0,1,Lee
+105884,For profit - Limited Liability company,120,GOLD FL TRUST II,46.0,5.0,4.0,2.0,5.0,5.0,24.0,0,0.0,0,Hillsborough
+105885,For profit - Individual,114,GOLD FL TRUST II,46.0,3.0,2.0,3.0,5.0,5.0,57.5,1,34948.0,1,Brevard
+105886,For profit - Individual,39,,,2.0,1.0,3.0,5.0,18.0,153.0,8,127239.0,8,Orange
+105888,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,2.0,1.0,2.0,5.0,6.0,108.5,8,165921.0,8,Osceola
+105891,For profit - Limited Liability company,80,INFINITE CARE,20.0,4.0,3.0,2.0,5.0,12.0,47.0,0,0.0,0,Hillsborough
+105892,For profit - Corporation,120,MAXIMUS HEALTHCARE GROUP,11.0,4.0,4.0,4.0,4.0,1.0,9.0,0,0.0,0,Madison
+105895,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,1.0,1.0,1.0,3.0,22.0,106.5,8,35944.0,8,Pinellas
+105901,Non profit - Corporation,60,WESTMINSTER COMMUNITIES OF FLORIDA,8.0,5.0,5.0,4.0,5.0,0.0,0.0,0,0.0,0,St. Johns
+105903,For profit - Limited Liability company,120,EXCELSIOR CARE GROUP,33.0,2.0,2.0,3.0,4.0,15.0,85.5,0,0.0,0,Miami-Dade
+105904,For profit - Corporation,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,4.0,3.0,4.0,2.0,16.0,0,0.0,0,Brevard
+105910,For profit - Limited Liability company,180,CARERITE CENTERS,34.0,3.0,2.0,3.0,5.0,5.0,53.75,1,10039.0,1,Miami-Dade
+105911,For profit - Limited Liability company,120,,,3.0,3.0,3.0,4.0,8.0,40.0,0,0.0,0,Palm Beach
+105915,Non profit - Corporation,73,SOLARIS HEALTHCARE,22.0,5.0,5.0,4.0,5.0,2.0,7.0,0,0.0,0,Volusia
+105917,For profit - Corporation,116,AVIATA HEALTH GROUP,52.0,3.0,3.0,2.0,3.0,6.0,32.0,1,4778.0,1,Duval
+105921,For profit - Corporation,120,LIFE CARE CENTERS OF AMERICA,194.0,5.0,5.0,5.0,5.0,2.0,7.0,0,0.0,0,Palm Beach
+105924,For profit - Limited Liability company,96,,,5.0,5.0,4.0,3.0,0.0,2.0,0,0.0,0,Calhoun
+105926,Non profit - Corporation,120,WESTMINSTER COMMUNITIES OF FLORIDA,8.0,4.0,4.0,4.0,4.0,6.0,26.0,0,0.0,0,Pinellas
+105927,For profit - Corporation,84,,,4.0,4.0,4.0,4.0,2.0,11.0,0,0.0,0,Duval
+105928,For profit - Corporation,180,LIFE CARE CENTERS OF AMERICA,194.0,5.0,4.0,3.0,5.0,3.0,10.0,0,0.0,0,Clay
+105930,For profit - Individual,120,GOLD FL TRUST II,46.0,5.0,4.0,3.0,5.0,2.0,13.0,0,0.0,0,Volusia
+105935,For profit - Individual,120,ASTON HEALTH,30.0,1.0,1.0,3.0,3.0,5.0,198.0,1,47013.0,1,Escambia
+105937,For profit - Limited Liability company,60,,,5.0,4.0,2.0,5.0,4.0,20.0,2,7456.0,2,Volusia
+105939,For profit - Corporation,95,CARERITE CENTERS,34.0,4.0,4.0,4.0,4.0,5.0,23.0,0,0.0,0,Miami-Dade
+105949,Non profit - Church related,68,WESTMINSTER COMMUNITIES OF FLORIDA,8.0,5.0,3.0,5.0,5.0,8.0,43.0,0,0.0,0,Polk
+105951,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,2.0,1.0,1.0,5.0,12.0,139.75,4,52972.0,5,Hillsborough
+105952,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,2.0,2.0,1.0,5.0,2.0,55.25,2,15646.0,2,Flagler
+105955,For profit - Corporation,45,ADVINIACARE,8.0,1.0,1.0,3.0,3.0,8.0,176.25,1,123415.0,2,Sarasota
+105959,For profit - Limited Liability company,52,KR MANAGEMENT,5.0,5.0,4.0,3.0,5.0,3.0,12.0,0,0.0,0,Pinellas
+105960,Non profit - Other,120,SOLARIS HEALTHCARE,22.0,5.0,5.0,4.0,5.0,1.0,6.0,0,0.0,0,Orange
+105961,Non profit - Corporation,56,,,5.0,5.0,5.0,5.0,0.0,0.0,0,0.0,0,Duval
+105962,For profit - Corporation,120,LIFE CARE CENTERS OF AMERICA,194.0,5.0,4.0,3.0,5.0,3.0,21.0,0,0.0,0,Clay
+105963,For profit - Limited Liability company,60,MAXIMUS HEALTHCARE GROUP,11.0,5.0,4.0,4.0,5.0,6.0,20.0,0,0.0,0,Lafayette
+105965,For profit - Corporation,129,,,1.0,1.0,2.0,4.0,4.0,185.0,2,296884.0,2,Sarasota
+105966,Non profit - Corporation,180,THE CHRISTIAN AND MISSIONARY ALLIANCE,2.0,2.0,2.0,4.0,2.0,4.0,39.0,2,60651.0,2,Lee
+105967,For profit - Limited Liability company,120,INFINITE CARE,20.0,2.0,1.0,3.0,5.0,5.0,129.5,1,74744.0,1,Orange
+105968,For profit - Partnership,60,VI LIVING,10.0,5.0,4.0,5.0,5.0,3.0,23.0,0,0.0,0,Palm Beach
+105970,For profit - Individual,120,BENJAMIN LANDA,58.0,4.0,4.0,4.0,3.0,3.0,14.0,0,0.0,0,Jackson
+105974,For profit - Corporation,132,LIFE CARE CENTERS OF AMERICA,194.0,3.0,3.0,,,6.0,31.0,0,0.0,0,Orange
+105975,For profit - Limited Liability company,120,,,4.0,4.0,3.0,3.0,4.0,19.0,0,0.0,0,Bay
+105978,For profit - Limited Liability company,120,GOLD FL TRUST II,46.0,3.0,3.0,2.0,4.0,5.0,33.0,0,0.0,0,Pinellas
+105979,For profit - Individual,120,SOLARIS HEALTHCARE,22.0,4.0,4.0,3.0,4.0,5.0,19.0,0,0.0,0,Broward
+105980,For profit - Limited Liability company,122,INFINITE CARE,20.0,5.0,4.0,2.0,5.0,3.0,12.0,0,0.0,0,Duval
+105982,For profit - Individual,120,EXCELSIOR CARE GROUP,33.0,4.0,3.0,2.0,5.0,6.0,29.0,0,0.0,0,Charlotte
+105983,For profit - Limited Liability company,81,BENJAMIN LANDA,58.0,2.0,2.0,3.0,3.0,6.0,42.0,1,67445.0,1,Sarasota
+105985,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,3.0,3.0,2.0,4.0,4.0,47.0,5,21693.0,5,Brevard
+105986,For profit - Limited Liability company,113,SOLARIS HEALTHCARE,22.0,5.0,4.0,3.0,5.0,3.0,23.0,0,0.0,0,Pasco
+105987,For profit - Limited Liability company,116,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,3.0,3.0,5.0,4.0,46.0,3,67191.0,3,Orange
+105995,For profit - Corporation,40,ADVINIACARE,8.0,1.0,1.0,4.0,4.0,9.0,301.75,3,231990.0,3,Collier
+105996,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,2.0,3.0,1.0,4.0,9.0,39.0,0,0.0,0,Hernando
+105998,For profit - Individual,120,VIVO HEALTHCARE,11.0,1.0,1.0,1.0,4.0,25.0,218.5,0,0.0,0,Polk
+105999,For profit - Individual,120,LIFE CARE CENTERS OF AMERICA,194.0,5.0,4.0,4.0,5.0,4.0,18.0,0,0.0,0,Marion
+106000,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,1.0,1.0,2.0,3.0,19.0,134.0,3,66084.0,4,Lee
+106002,For profit - Corporation,120,BEDROCK CARE,10.0,4.0,3.0,3.0,5.0,6.0,43.5,0,0.0,0,Polk
+106003,For profit - Limited Liability company,145,GOLD FL TRUST II,46.0,1.0,1.0,2.0,4.0,10.0,134.75,2,13970.0,2,Lake
+106005,For profit - Corporation,120,EXCELSIOR CARE GROUP,33.0,1.0,1.0,4.0,3.0,19.0,104.5,3,39841.0,3,Palm Beach
+106006,Government - State,120,FLORIDA DEPARTMENT OF VETERANS' AFFAIRS,8.0,5.0,5.0,4.0,3.0,0.0,2.0,0,0.0,0,Pasco
+106007,For profit - Limited Liability company,90,CONSULATE HEALTH CARE/INDEPENDENCE LIVING CENTERS/NSPIRE HEALTHCARE/RAYDIANT HEALTH CARE,44.0,5.0,4.0,4.0,5.0,4.0,13.0,4,13713.0,4,Miami-Dade
+106008,For profit - Limited Liability company,60,ASTON HEALTH,30.0,5.0,4.0,2.0,5.0,2.0,13.0,0,0.0,0,Sumter
+106009,For profit - Corporation,60,MAXIMUS HEALTHCARE GROUP,11.0,5.0,4.0,4.0,5.0,5.0,20.0,1,3250.0,1,Dixie
+106011,For profit - Limited Liability company,120,HARBORVIEW HEALTH SYSTEMS,18.0,3.0,2.0,5.0,3.0,13.0,88.5,2,329259.0,2,Osceola
+106012,For profit - Corporation,123,LIFE CARE CENTERS OF AMERICA,194.0,3.0,2.0,4.0,5.0,16.0,66.0,0,0.0,0,St. Lucie
+106013,For profit - Corporation,62,ERICKSON SENIOR LIVING,17.0,5.0,5.0,5.0,3.0,1.0,6.0,0,0.0,0,Palm Beach
+106015,For profit - Limited Liability company,45,PLAINVIEW HEALTHCARE PARTNERS,14.0,2.0,2.0,3.0,4.0,7.0,52.0,0,0.0,0,Hillsborough
+106017,For profit - Limited Liability company,105,AVIATA HEALTH GROUP,52.0,1.0,1.0,2.0,3.0,4.0,161.0,4,191561.0,4,Manatee
+106018,Non profit - Corporation,120,,,4.0,3.0,5.0,3.0,7.0,31.0,0,0.0,0,Palm Beach
+106019,Non profit - Corporation,64,,,5.0,4.0,5.0,5.0,5.0,21.0,0,0.0,0,Lee
+106020,For profit - Corporation,120,,,3.0,2.0,3.0,5.0,4.0,52.0,2,63886.0,2,Lee
+106021,For profit - Limited Liability company,147,ONYX HEALTH,8.0,5.0,4.0,4.0,5.0,3.0,12.0,0,0.0,0,Miami-Dade
+106022,For profit - Limited Liability company,60,BROOKDALE SENIOR LIVING,14.0,1.0,1.0,3.0,4.0,5.0,158.25,5,259701.0,6,Sarasota
+106024,For profit - Limited Liability company,108,SOLARIS HEALTHCARE,22.0,3.0,3.0,2.0,4.0,3.0,40.0,3,46804.0,3,Orange
+106025,For profit - Individual,120,LIFE CARE CENTERS OF AMERICA,194.0,4.0,3.0,3.0,5.0,8.0,33.0,0,0.0,0,Manatee
+106027,For profit - Corporation,118,AVANTE CENTERS,11.0,3.0,3.0,,,5.0,37.0,0,0.0,0,Orange
+106028,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,1.0,1.0,2.0,2.0,3.0,99.0,1,102080.0,1,Okaloosa
+106029,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,3.0,2.0,2.0,5.0,6.0,66.0,1,192413.0,1,Seminole
+106030,Non profit - Corporation,120,WESTMINSTER COMMUNITIES OF FLORIDA,8.0,4.0,3.0,4.0,5.0,7.0,36.0,0,0.0,0,Manatee
+106031,For profit - Corporation,264,,,5.0,4.0,5.0,5.0,6.0,22.0,0,0.0,0,Miami-Dade
+106032,For profit - Limited Liability company,120,AVIATA HEALTH GROUP,52.0,2.0,2.0,2.0,4.0,12.0,72.0,6,41885.0,6,Sarasota
+106033,For profit - Limited Liability company,96,VIVO HEALTHCARE,11.0,1.0,1.0,2.0,4.0,25.0,179.25,1,142574.0,1,Pinellas
+106034,For profit - Limited Liability company,120,ONYX HEALTH,8.0,5.0,4.0,4.0,5.0,6.0,22.0,0,0.0,0,Miami-Dade
+106035,For profit - Corporation,44,FREEDOM MANAGEMENT COMPANY,4.0,4.0,3.0,5.0,3.0,6.0,34.0,0,0.0,0,Sarasota
+106036,For profit - Limited Liability company,120,GOLD FL TRUST II,46.0,2.0,1.0,3.0,5.0,13.0,171.25,1,167954.0,1,Citrus
+106038,Government - State,120,FLORIDA DEPARTMENT OF VETERANS' AFFAIRS,8.0,2.0,2.0,5.0,1.0,15.0,72.0,1,38659.0,1,Broward
+106040,Non profit - Church related,30,WESTMINSTER COMMUNITIES OF FLORIDA,8.0,5.0,5.0,5.0,5.0,2.0,6.0,0,0.0,0,St. Johns
+106041,For profit - Limited Liability company,120,PLAINVIEW HEALTHCARE PARTNERS,14.0,1.0,1.0,1.0,3.0,25.0,266.25,7,65599.0,7,Pinellas
+106042,For profit - Corporation,116,"HEALTHPEAK PROPERTIES, INC.",15.0,4.0,4.0,4.0,3.0,5.0,25.0,0,0.0,0,Pinellas
+106043,For profit - Individual,120,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,5.0,5.0,3.0,4.0,1.0,5.0,0,0.0,0,Gadsden
+106045,For profit - Corporation,97,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,5.0,4.0,3.0,5.0,3.0,14.0,0,0.0,0,Jefferson
+106046,For profit - Limited Liability company,138,GOLD FL TRUST II,46.0,5.0,4.0,2.0,5.0,4.0,22.0,1,13674.0,1,Alachua
+106047,For profit - Limited Liability company,120,LIFE CARE CENTERS OF AMERICA,194.0,4.0,3.0,4.0,5.0,8.0,35.0,0,0.0,0,Broward
+106048,For profit - Corporation,120,PRUITTHEALTH,95.0,5.0,5.0,3.0,5.0,0.0,1.0,0,0.0,0,Santa Rosa
+106049,For profit - Corporation,113,LIFE CARE CENTERS OF AMERICA,194.0,3.0,2.0,4.0,5.0,11.0,50.0,0,0.0,0,Pasco
+106051,For profit - Partnership,210,,,4.0,4.0,4.0,3.0,7.0,25.0,0,0.0,0,Escambia
+106052,For profit - Limited Liability company,120,,,5.0,5.0,3.0,3.0,1.0,8.0,0,0.0,0,Escambia
+106053,Non profit - Church related,60,,,5.0,4.0,5.0,5.0,2.0,9.0,0,0.0,0,Sarasota
+106055,For profit - Corporation,34,,,4.0,5.0,1.0,4.0,1.0,5.0,0,0.0,0,Washington
+106056,Government - State,120,FLORIDA DEPARTMENT OF VETERANS' AFFAIRS,8.0,5.0,5.0,4.0,2.0,0.0,2.0,0,0.0,0,Bay
+106057,For profit - Corporation,155,LIFE CARE CENTERS OF AMERICA,194.0,5.0,3.0,5.0,5.0,5.0,29.0,2,8034.0,2,Lee
+106058,For profit - Corporation,120,GOLD FL TRUST II,46.0,5.0,5.0,4.0,5.0,0.0,3.0,0,0.0,0,Duval
+106059,Government - State,120,FLORIDA DEPARTMENT OF VETERANS' AFFAIRS,8.0,3.0,2.0,5.0,3.0,10.0,87.0,8,135938.0,10,Charlotte
+106060,For profit - Corporation,141,LIFE CARE CENTERS OF AMERICA,194.0,5.0,4.0,4.0,5.0,2.0,21.0,1,51600.0,1,Brevard
+106061,For profit - Limited Liability company,146,GOLD FL TRUST II,46.0,4.0,3.0,3.0,5.0,2.0,33.0,0,0.0,0,Volusia
+106062,For profit - Corporation,84,VI LIVING,10.0,3.0,2.0,5.0,4.0,15.0,86.0,0,0.0,0,Collier
+106063,Non profit - Corporation,61,,,5.0,5.0,5.0,5.0,0.0,0.0,0,0.0,0,Sarasota
+106064,For profit - Corporation,120,LIFE CARE CENTERS OF AMERICA,194.0,5.0,5.0,4.0,5.0,0.0,1.0,0,0.0,0,Duval
+106065,For profit - Limited Liability company,108,GOLD FL TRUST II,46.0,3.0,2.0,3.0,5.0,4.0,57.5,1,43664.0,1,Clay
+106066,Non profit - Corporation,73,,,5.0,3.0,5.0,5.0,7.0,39.0,0,0.0,0,Alachua
+106067,For profit - Individual,40,KISCO SENIOR LIVING,2.0,3.0,3.0,4.0,3.0,6.0,39.0,0,0.0,0,Palm Beach
+106068,Non profit - Corporation,40,,,3.0,2.0,5.0,4.0,7.0,50.0,1,6201.0,1,Lake
+106069,For profit - Corporation,100,AHAVA HEALTHCARE,15.0,1.0,1.0,2.0,3.0,18.0,134.0,0,0.0,0,Polk
+106070,For profit - Corporation,78,,,4.0,4.0,4.0,3.0,2.0,16.0,0,0.0,0,De Soto
+106072,For profit - Limited Liability company,104,GOLD FL TRUST II,46.0,1.0,1.0,3.0,4.0,12.0,236.5,1,291005.0,1,Charlotte
+106073,For profit - Limited Liability company,120,LIFE CARE CENTERS OF AMERICA,194.0,5.0,5.0,4.0,5.0,1.0,4.0,0,0.0,0,Escambia
+106074,For profit - Corporation,120,AVIATA HEALTH GROUP,52.0,3.0,2.0,3.0,5.0,12.0,82.5,2,13046.0,2,Osceola
+106075,For profit - Corporation,72,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,1.0,1.0,3.0,3.0,14.0,154.75,1,35265.0,1,Indian River
+106076,For profit - Corporation,40,VI LIVING,10.0,5.0,5.0,5.0,5.0,0.0,7.0,0,0.0,0,Miami-Dade
+106077,Non profit - Corporation,72,,,5.0,5.0,4.0,4.0,0.0,1.0,0,0.0,0,Clay
+106079,For profit - Corporation,120,,,2.0,2.0,3.0,4.0,9.0,62.0,0,0.0,0,Pasco
+106080,Non profit - Church related,27,,,5.0,4.0,5.0,5.0,2.0,11.0,0,0.0,0,Miami-Dade
+106081,For profit - Limited Liability company,74,ARABELLA HEALTHCARE MANAGEMENT,13.0,5.0,5.0,4.0,4.0,0.0,1.0,0,0.0,0,Franklin
+106083,For profit - Limited Liability company,72,"HEALTHPEAK PROPERTIES, INC.",15.0,3.0,3.0,4.0,3.0,6.0,29.0,0,0.0,0,Lake
+106084,For profit - Corporation,133,AVANTE CENTERS,11.0,3.0,3.0,2.0,4.0,9.0,32.0,0,0.0,0,Marion
+106085,Non profit - Corporation,95,,,2.0,3.0,1.0,4.0,5.0,34.0,0,0.0,0,Sarasota
+106086,For profit - Corporation,132,TLC MANAGEMENT,20.0,3.0,2.0,3.0,5.0,10.0,63.0,0,0.0,0,Polk
+106088,Government - State,120,FLORIDA DEPARTMENT OF VETERANS' AFFAIRS,8.0,4.0,5.0,4.0,1.0,1.0,3.0,0,0.0,0,St. Johns
+106089,For profit - Limited Liability company,120,,,1.0,1.0,4.0,2.0,11.0,171.5,3,195071.0,3,Monroe
+106090,For profit - Corporation,45,,,5.0,4.0,5.0,4.0,3.0,10.0,0,0.0,0,Sarasota
+106091,For profit - Corporation,120,,,2.0,2.0,3.0,4.0,8.0,67.0,1,58835.0,1,Palm Beach
+106092,For profit - Limited Liability company,120,,,2.0,2.0,4.0,2.0,5.0,60.0,1,6857.0,1,Monroe
+106093,For profit - Limited Liability company,120,,,1.0,2.0,1.0,4.0,13.0,82.5,1,50225.0,1,Hillsborough
+106094,For profit - Corporation,223,,,5.0,5.0,5.0,5.0,0.0,1.0,0,0.0,0,Miami-Dade
+106095,For profit - Limited Liability company,68,GOLD FL TRUST II,46.0,2.0,2.0,2.0,4.0,9.0,50.0,0,0.0,0,Sumter
+106096,Non profit - Corporation,50,,,5.0,5.0,5.0,5.0,1.0,5.0,0,0.0,0,Clay
+106097,For profit - Limited Liability company,24,KR MANAGEMENT,5.0,4.0,3.0,3.0,5.0,8.0,30.0,0,0.0,0,Indian River
+106098,For profit - Individual,120,INFINITE CARE,20.0,3.0,3.0,4.0,4.0,1.0,27.0,1,8512.0,1,Sarasota
+106099,For profit - Limited Liability company,120,GOLD FL TRUST II,46.0,3.0,3.0,2.0,4.0,9.0,33.0,0,0.0,0,Lake
+106100,For profit - Limited Liability company,148,ONYX HEALTH,8.0,4.0,3.0,4.0,5.0,7.0,37.0,0,0.0,0,Miami-Dade
+106102,For profit - Limited Liability company,120,SOVEREIGN HEALTHCARE HOLDINGS,43.0,4.0,3.0,3.0,5.0,4.0,34.0,1,8648.0,1,Sarasota
+106103,For profit - Limited Liability company,126,,,1.0,1.0,2.0,3.0,10.0,414.75,6,504025.0,6,Pinellas
+106104,Non profit - Corporation,40,,,3.0,4.0,1.0,4.0,2.0,17.0,0,0.0,0,Lee
+106105,For profit - Individual,30,,,5.0,4.0,5.0,5.0,3.0,12.0,0,0.0,0,Lake
+106106,For profit - Individual,120,,,5.0,5.0,4.0,5.0,1.0,4.0,0,0.0,0,Broward
+106108,For profit - Limited Liability company,44,LIFE CARE SERVICES,21.0,2.0,1.0,5.0,5.0,4.0,180.0,2,173963.0,2,Collier
+106109,For profit - Corporation,30,KINDRED HEALTHCARE,4.0,4.0,3.0,5.0,4.0,5.0,31.0,0,0.0,0,Broward
+106110,Non profit - Corporation,36,,,1.0,2.0,1.0,4.0,14.0,83.0,7,44175.0,7,Broward
+106111,Non profit - Corporation,60,,,5.0,5.0,5.0,4.0,0.0,3.0,0,0.0,0,Palm Beach
+106112,For profit - Limited Liability company,179,"SUMMITT CARE II, INC.",9.0,4.0,3.0,3.0,5.0,5.0,33.0,0,0.0,0,Hillsborough
+106113,Non profit - Corporation,18,,,4.0,5.0,1.0,4.0,0.0,0.0,0,0.0,0,Lee
+106114,For profit - Limited Liability company,120,KR MANAGEMENT,5.0,5.0,4.0,3.0,5.0,7.0,25.0,0,0.0,0,Sumter
+106115,For profit - Corporation,120,TLC MANAGEMENT,20.0,5.0,4.0,4.0,5.0,6.0,22.0,0,0.0,0,Marion
+106116,For profit - Limited Liability company,158,AVIATA HEALTH GROUP,52.0,1.0,1.0,1.0,3.0,21.0,279.5,3,20810.0,3,Pinellas
+106117,For profit - Limited Liability company,90,,,4.0,4.0,3.0,3.0,3.0,10.0,0,0.0,0,Escambia
+106118,Non profit - Church related,40,,,5.0,5.0,5.0,5.0,1.0,8.0,0,0.0,0,Orange
+106119,For profit - Corporation,120,SOLARIS HEALTHCARE,22.0,5.0,4.0,3.0,5.0,3.0,17.0,0,0.0,0,Lake
+106120,For profit - Corporation,120,"SUMMITT CARE II, INC.",9.0,2.0,1.0,3.0,5.0,12.0,311.0,4,27231.0,4,Polk
+106121,For profit - Individual,101,PRUITTHEALTH,95.0,4.0,4.0,4.0,3.0,6.0,18.0,0,0.0,0,Bay
+106122,Government - Hospital district,75,,,5.0,5.0,5.0,4.0,0.0,8.0,1,14521.0,1,Lee
+106123,For profit - Limited Liability company,131,ASTON HEALTH,30.0,2.0,1.0,1.0,5.0,9.0,134.0,3,133088.0,3,Brevard
+106124,For profit - Limited Liability company,97,PRUITTHEALTH,95.0,1.0,1.0,3.0,4.0,5.0,137.25,3,24850.0,3,Clay
+106126,For profit - Limited Liability company,113,EXCELSIOR CARE GROUP,33.0,2.0,2.0,2.0,4.0,14.0,53.0,0,0.0,0,Columbia
+106127,For profit - Limited Liability company,120,SOLARIS HEALTHCARE,22.0,3.0,2.0,4.0,5.0,12.0,65.0,0,0.0,0,Osceola
+106128,For profit - Limited Liability company,269,VENTURA SERVICES FLORIDA,10.0,3.0,3.0,4.0,4.0,7.0,43.0,0,0.0,0,Miami-Dade
+106129,For profit - Corporation,30,THE GOODMAN GROUP,10.0,5.0,4.0,4.0,5.0,1.0,9.0,2,10881.0,2,Collier
+106130,For profit - Corporation,10,,,5.0,5.0,1.0,5.0,0.0,2.0,0,0.0,0,Orange
+106131,For profit - Individual,180,VENTURA SERVICES FLORIDA,10.0,2.0,2.0,4.0,3.0,7.0,51.0,0,0.0,0,Miami-Dade
+106132,For profit - Corporation,180,VENTURA SERVICES FLORIDA,10.0,2.0,1.0,4.0,5.0,10.0,131.5,1,40271.0,1,Miami-Dade
+106133,For profit - Limited Liability company,245,VENTURA SERVICES FLORIDA,10.0,1.0,1.0,2.0,4.0,16.0,168.25,4,142068.0,4,Miami-Dade
+106134,For profit - Corporation,80,GOLD FL TRUST II,46.0,4.0,3.0,2.0,5.0,6.0,39.75,1,14335.0,1,Lake
+106135,For profit - Limited Liability company,146,,,3.0,3.0,3.0,4.0,9.0,47.0,0,0.0,0,Duval
+106136,For profit - Limited Liability company,90,,,5.0,5.0,3.0,3.0,1.0,0.0,0,0.0,0,Escambia
+106137,Non profit - Corporation,75,,,4.0,4.0,4.0,4.0,4.0,23.0,1,25155.0,1,Lee
+106138,For profit - Corporation,120,,,1.0,1.0,2.0,2.0,4.0,98.25,3,181400.0,3,Polk
+106139,For profit - Limited Liability company,120,,,5.0,4.0,3.0,5.0,5.0,16.0,0,0.0,0,Marion
+106140,For profit - Limited Liability company,101,PRUITTHEALTH,95.0,4.0,4.0,4.0,3.0,4.0,16.0,0,0.0,0,Leon
+106142,For profit - Corporation,116,,,5.0,4.0,3.0,5.0,3.0,15.0,0,0.0,0,Duval
+106143,For profit - Limited Liability company,120,BENJAMIN LANDA,58.0,5.0,5.0,3.0,5.0,0.0,4.0,0,0.0,0,Clay
+106144,Non profit - Corporation,180,,,3.0,3.0,2.0,4.0,10.0,43.0,0,0.0,0,Orange
+106145,For profit - Corporation,109,TLC MANAGEMENT,20.0,4.0,3.0,3.0,5.0,7.0,32.0,0,0.0,0,Hernando
+106146,For profit - Limited Liability company,120,GOLD FL TRUST II,46.0,2.0,3.0,1.0,4.0,2.0,48.0,0,0.0,0,Polk
+106147,For profit - Limited Liability company,141,TLC MANAGEMENT,20.0,4.0,3.0,3.0,5.0,3.0,36.0,1,10709.0,1,Pasco
+106148,For profit - Partnership,129,,,1.0,1.0,3.0,4.0,20.0,126.75,5,201434.0,6,Palm Beach
+106149,For profit - Limited Liability company,223,,,3.0,3.0,3.0,3.0,6.0,41.0,1,5678.0,1,Alachua
+106150,For profit - Limited Liability company,90,PRUITTHEALTH,95.0,1.0,2.0,1.0,4.0,16.0,78.0,4,9525.0,4,Hillsborough
+106151,Government - State,112,FLORIDA DEPARTMENT OF VETERANS' AFFAIRS,8.0,1.0,2.0,4.0,1.0,12.0,90.0,11,78071.0,11,Orange
+106152,For profit - Partnership,119,,,5.0,5.0,3.0,4.0,0.0,0.0,0,0.0,0,Okaloosa
+106153,Non profit - Corporation,48,,,2.0,2.0,4.0,3.0,10.0,88.0,0,0.0,0,Seminole
+106155,For profit - Partnership,120,EXCELSIOR CARE GROUP,33.0,,,,,,,0,0.0,0,Hillsborough
+106156,For profit - Corporation,120,PRUITTHEALTH,95.0,,,,,,,0,0.0,0,Escambia
+686123,For profit - Corporation,150,GOLD FL TRUST II,46.0,5.0,5.0,1.0,5.0,1.0,6.0,0,0.0,0,Miami-Dade
+686124,For profit - Corporation,203,BENJAMIN LANDA,58.0,5.0,4.0,3.0,5.0,3.0,12.0,0,0.0,0,Miami-Dade
+686125,For profit - Corporation,104,SIMCHA HYMAN & NAFTALI ZANZIPER,97.0,4.0,3.0,4.0,5.0,5.0,46.0,2,42946.0,2,Miami-Dade
+686128,Government - State,120,FLORIDA DEPARTMENT OF VETERANS' AFFAIRS,8.0,3.0,3.0,4.0,3.0,8.0,30.0,1,3145.0,1,St. Lucie

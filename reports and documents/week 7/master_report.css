@@ -1,0 +1,38 @@
+body {
+  max-width: 1180px;
+  margin: 2.5rem auto;
+  padding: 0 2rem;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.55;
+  color: #1f2933;
+}
+h1, h2, h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #17233c;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25rem auto 0.5rem auto;
+}
+table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1rem 0 1.35rem 0;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid #d7dde8;
+  padding: 0.45rem 0.55rem;
+  vertical-align: top;
+}
+th {
+  background: #eef3f8;
+  font-family: Arial, Helvetica, sans-serif;
+}
+em {
+  color: #3d4d63;
+}

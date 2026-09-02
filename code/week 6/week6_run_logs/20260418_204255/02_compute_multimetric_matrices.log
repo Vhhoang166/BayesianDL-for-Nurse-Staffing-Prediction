@@ -1,0 +1,280 @@
+Matplotlib is building the font cache; this may take a moment.
+Facilities used: 687
+
+Target: cna
+Computing dtw_z ...
+  dtw_z 10,000 / 235,641
+  dtw_z 20,000 / 235,641
+  dtw_z 30,000 / 235,641
+  dtw_z 40,000 / 235,641
+  dtw_z 50,000 / 235,641
+  dtw_z 60,000 / 235,641
+  dtw_z 70,000 / 235,641
+  dtw_z 80,000 / 235,641
+  dtw_z 90,000 / 235,641
+  dtw_z 100,000 / 235,641
+  dtw_z 110,000 / 235,641
+  dtw_z 120,000 / 235,641
+  dtw_z 130,000 / 235,641
+  dtw_z 140,000 / 235,641
+  dtw_z 150,000 / 235,641
+  dtw_z 160,000 / 235,641
+  dtw_z 170,000 / 235,641
+  dtw_z 180,000 / 235,641
+  dtw_z 190,000 / 235,641
+  dtw_z 200,000 / 235,641
+  dtw_z 210,000 / 235,641
+  dtw_z 220,000 / 235,641
+  dtw_z 230,000 / 235,641
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__dtw_z.npy
+Computing euclidean_z ...
+  euclidean_z 10,000 / 235,641
+  euclidean_z 20,000 / 235,641
+  euclidean_z 30,000 / 235,641
+  euclidean_z 40,000 / 235,641
+  euclidean_z 50,000 / 235,641
+  euclidean_z 60,000 / 235,641
+  euclidean_z 70,000 / 235,641
+  euclidean_z 80,000 / 235,641
+  euclidean_z 90,000 / 235,641
+  euclidean_z 100,000 / 235,641
+  euclidean_z 110,000 / 235,641
+  euclidean_z 120,000 / 235,641
+  euclidean_z 130,000 / 235,641
+  euclidean_z 140,000 / 235,641
+  euclidean_z 150,000 / 235,641
+  euclidean_z 160,000 / 235,641
+  euclidean_z 170,000 / 235,641
+  euclidean_z 180,000 / 235,641
+  euclidean_z 190,000 / 235,641
+  euclidean_z 200,000 / 235,641
+  euclidean_z 210,000 / 235,641
+  euclidean_z 220,000 / 235,641
+  euclidean_z 230,000 / 235,641
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__euclidean_z.npy
+Computing corr_z ...
+  corr_z 10,000 / 235,641
+  corr_z 20,000 / 235,641
+  corr_z 30,000 / 235,641
+  corr_z 40,000 / 235,641
+  corr_z 50,000 / 235,641
+  corr_z 60,000 / 235,641
+  corr_z 70,000 / 235,641
+  corr_z 80,000 / 235,641
+  corr_z 90,000 / 235,641
+  corr_z 100,000 / 235,641
+  corr_z 110,000 / 235,641
+  corr_z 120,000 / 235,641
+  corr_z 130,000 / 235,641
+  corr_z 140,000 / 235,641
+  corr_z 150,000 / 235,641
+  corr_z 160,000 / 235,641
+  corr_z 170,000 / 235,641
+  corr_z 180,000 / 235,641
+  corr_z 190,000 / 235,641
+  corr_z 200,000 / 235,641
+  corr_z 210,000 / 235,641
+  corr_z 220,000 / 235,641
+  corr_z 230,000 / 235,641
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__corr_z.npy
+Computing euclidean_raw ...
+  euclidean_raw 10,000 / 235,641
+  euclidean_raw 20,000 / 235,641
+  euclidean_raw 30,000 / 235,641
+  euclidean_raw 40,000 / 235,641
+  euclidean_raw 50,000 / 235,641
+  euclidean_raw 60,000 / 235,641
+  euclidean_raw 70,000 / 235,641
+  euclidean_raw 80,000 / 235,641
+  euclidean_raw 90,000 / 235,641
+  euclidean_raw 100,000 / 235,641
+  euclidean_raw 110,000 / 235,641
+  euclidean_raw 120,000 / 235,641
+  euclidean_raw 130,000 / 235,641
+  euclidean_raw 140,000 / 235,641
+  euclidean_raw 150,000 / 235,641
+  euclidean_raw 160,000 / 235,641
+  euclidean_raw 170,000 / 235,641
+  euclidean_raw 180,000 / 235,641
+  euclidean_raw 190,000 / 235,641
+  euclidean_raw 200,000 / 235,641
+  euclidean_raw 210,000 / 235,641
+  euclidean_raw 220,000 / 235,641
+  euclidean_raw 230,000 / 235,641
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__euclidean_raw.npy
+Computing level_diff ...
+  level_diff 10,000 / 235,641
+  level_diff 20,000 / 235,641
+  level_diff 30,000 / 235,641
+  level_diff 40,000 / 235,641
+  level_diff 50,000 / 235,641
+  level_diff 60,000 / 235,641
+  level_diff 70,000 / 235,641
+  level_diff 80,000 / 235,641
+  level_diff 90,000 / 235,641
+  level_diff 100,000 / 235,641
+  level_diff 110,000 / 235,641
+  level_diff 120,000 / 235,641
+  level_diff 130,000 / 235,641
+  level_diff 140,000 / 235,641
+  level_diff 150,000 / 235,641
+  level_diff 160,000 / 235,641
+  level_diff 170,000 / 235,641
+  level_diff 180,000 / 235,641
+  level_diff 190,000 / 235,641
+  level_diff 200,000 / 235,641
+  level_diff 210,000 / 235,641
+  level_diff 220,000 / 235,641
+  level_diff 230,000 / 235,641
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__level_diff.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__combo_shape_level.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__combo_dtw_corr.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__grid_dtwz20_corrz80.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__grid_dtwz40_corrz60.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__grid_dtwz60_corrz40.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__grid_dtwz80_corrz20.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__grid_dtwz20_euclideanraw20_leveldiff60.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__grid_dtwz20_euclideanraw40_leveldiff40.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__grid_dtwz20_euclideanraw60_leveldiff20.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__grid_dtwz40_euclideanraw20_leveldiff40.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__grid_dtwz40_euclideanraw40_leveldiff20.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/cna__grid_dtwz60_euclideanraw20_leveldiff20.npy
+
+Target: rn
+Computing dtw_z ...
+  dtw_z 10,000 / 235,641
+  dtw_z 20,000 / 235,641
+  dtw_z 30,000 / 235,641
+  dtw_z 40,000 / 235,641
+  dtw_z 50,000 / 235,641
+  dtw_z 60,000 / 235,641
+  dtw_z 70,000 / 235,641
+  dtw_z 80,000 / 235,641
+  dtw_z 90,000 / 235,641
+  dtw_z 100,000 / 235,641
+  dtw_z 110,000 / 235,641
+  dtw_z 120,000 / 235,641
+  dtw_z 130,000 / 235,641
+  dtw_z 140,000 / 235,641
+  dtw_z 150,000 / 235,641
+  dtw_z 160,000 / 235,641
+  dtw_z 170,000 / 235,641
+  dtw_z 180,000 / 235,641
+  dtw_z 190,000 / 235,641
+  dtw_z 200,000 / 235,641
+  dtw_z 210,000 / 235,641
+  dtw_z 220,000 / 235,641
+  dtw_z 230,000 / 235,641
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__dtw_z.npy
+Computing euclidean_z ...
+  euclidean_z 10,000 / 235,641
+  euclidean_z 20,000 / 235,641
+  euclidean_z 30,000 / 235,641
+  euclidean_z 40,000 / 235,641
+  euclidean_z 50,000 / 235,641
+  euclidean_z 60,000 / 235,641
+  euclidean_z 70,000 / 235,641
+  euclidean_z 80,000 / 235,641
+  euclidean_z 90,000 / 235,641
+  euclidean_z 100,000 / 235,641
+  euclidean_z 110,000 / 235,641
+  euclidean_z 120,000 / 235,641
+  euclidean_z 130,000 / 235,641
+  euclidean_z 140,000 / 235,641
+  euclidean_z 150,000 / 235,641
+  euclidean_z 160,000 / 235,641
+  euclidean_z 170,000 / 235,641
+  euclidean_z 180,000 / 235,641
+  euclidean_z 190,000 / 235,641
+  euclidean_z 200,000 / 235,641
+  euclidean_z 210,000 / 235,641
+  euclidean_z 220,000 / 235,641
+  euclidean_z 230,000 / 235,641
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__euclidean_z.npy
+Computing corr_z ...
+  corr_z 10,000 / 235,641
+  corr_z 20,000 / 235,641
+  corr_z 30,000 / 235,641
+  corr_z 40,000 / 235,641
+  corr_z 50,000 / 235,641
+  corr_z 60,000 / 235,641
+  corr_z 70,000 / 235,641
+  corr_z 80,000 / 235,641
+  corr_z 90,000 / 235,641
+  corr_z 100,000 / 235,641
+  corr_z 110,000 / 235,641
+  corr_z 120,000 / 235,641
+  corr_z 130,000 / 235,641
+  corr_z 140,000 / 235,641
+  corr_z 150,000 / 235,641
+  corr_z 160,000 / 235,641
+  corr_z 170,000 / 235,641
+  corr_z 180,000 / 235,641
+  corr_z 190,000 / 235,641
+  corr_z 200,000 / 235,641
+  corr_z 210,000 / 235,641
+  corr_z 220,000 / 235,641
+  corr_z 230,000 / 235,641
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__corr_z.npy
+Computing euclidean_raw ...
+  euclidean_raw 10,000 / 235,641
+  euclidean_raw 20,000 / 235,641
+  euclidean_raw 30,000 / 235,641
+  euclidean_raw 40,000 / 235,641
+  euclidean_raw 50,000 / 235,641
+  euclidean_raw 60,000 / 235,641
+  euclidean_raw 70,000 / 235,641
+  euclidean_raw 80,000 / 235,641
+  euclidean_raw 90,000 / 235,641
+  euclidean_raw 100,000 / 235,641
+  euclidean_raw 110,000 / 235,641
+  euclidean_raw 120,000 / 235,641
+  euclidean_raw 130,000 / 235,641
+  euclidean_raw 140,000 / 235,641
+  euclidean_raw 150,000 / 235,641
+  euclidean_raw 160,000 / 235,641
+  euclidean_raw 170,000 / 235,641
+  euclidean_raw 180,000 / 235,641
+  euclidean_raw 190,000 / 235,641
+  euclidean_raw 200,000 / 235,641
+  euclidean_raw 210,000 / 235,641
+  euclidean_raw 220,000 / 235,641
+  euclidean_raw 230,000 / 235,641
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__euclidean_raw.npy
+Computing level_diff ...
+  level_diff 10,000 / 235,641
+  level_diff 20,000 / 235,641
+  level_diff 30,000 / 235,641
+  level_diff 40,000 / 235,641
+  level_diff 50,000 / 235,641
+  level_diff 60,000 / 235,641
+  level_diff 70,000 / 235,641
+  level_diff 80,000 / 235,641
+  level_diff 90,000 / 235,641
+  level_diff 100,000 / 235,641
+  level_diff 110,000 / 235,641
+  level_diff 120,000 / 235,641
+  level_diff 130,000 / 235,641
+  level_diff 140,000 / 235,641
+  level_diff 150,000 / 235,641
+  level_diff 160,000 / 235,641
+  level_diff 170,000 / 235,641
+  level_diff 180,000 / 235,641
+  level_diff 190,000 / 235,641
+  level_diff 200,000 / 235,641
+  level_diff 210,000 / 235,641
+  level_diff 220,000 / 235,641
+  level_diff 230,000 / 235,641
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__level_diff.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__combo_shape_level.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__combo_dtw_corr.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__grid_dtwz20_corrz80.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__grid_dtwz40_corrz60.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__grid_dtwz60_corrz40.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__grid_dtwz80_corrz20.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__grid_dtwz20_euclideanraw20_leveldiff60.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__grid_dtwz20_euclideanraw40_leveldiff40.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__grid_dtwz20_euclideanraw60_leveldiff20.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__grid_dtwz40_euclideanraw20_leveldiff40.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__grid_dtwz40_euclideanraw40_leveldiff20.npy
+Saved: /Users/admin/Prof Mingyang Li/Payroll Based Journal Daily Nurse Staffing/visualizations/week6/matrices/rn__grid_dtwz60_euclideanraw20_leveldiff20.npy

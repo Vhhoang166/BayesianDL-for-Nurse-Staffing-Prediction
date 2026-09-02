@@ -1,0 +1,9 @@
+cluster,rating_1_count,rating_2_count,rating_3_count,rating_4_count,rating_5_count
+1,0,0,0,1,1
+2,100,138,130,145,161
+3,0,0,0,0,1
+4,0,1,0,0,0
+5,0,0,0,1,0
+6,1,0,0,0,0
+7,0,0,0,0,1
+8,0,0,0,0,1

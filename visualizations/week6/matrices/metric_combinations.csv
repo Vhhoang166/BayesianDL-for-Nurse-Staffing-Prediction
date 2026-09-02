@@ -1,0 +1,28 @@
+combo_metric,formula
+combo_shape_level,0.50*dtw_z + 0.30*euclidean_raw + 0.20*level_diff
+combo_dtw_corr,0.60*dtw_z + 0.40*corr_z
+combo_all_balanced,0.25*dtw_z + 0.20*corr_z + 0.20*euclidean_z + 0.20*euclidean_raw + 0.15*level_diff
+combo_all_balanced2,0.20*dtw_z + 0.20*corr_z + 0.20*euclidean_z + 0.20*euclidean_raw + 0.20*level_diff
+combo_all_balanced3,0.30*dtw_z + 0.15*corr_z + 0.20*euclidean_z + 0.20*euclidean_raw + 0.15*level_diff
+combo_all_levelaware,0.20*dtw_z + 0.15*corr_z + 0.15*euclidean_z + 0.25*euclidean_raw + 0.25*level_diff
+combo_all_levelaware2,0.15*dtw_z + 0.15*corr_z + 0.15*euclidean_z + 0.30*euclidean_raw + 0.25*level_diff
+combo_all_levelaware3,0.15*dtw_z + 0.10*corr_z + 0.15*euclidean_z + 0.30*euclidean_raw + 0.30*level_diff
+combo_all_levelaware4,0.20*dtw_z + 0.10*corr_z + 0.10*euclidean_z + 0.30*euclidean_raw + 0.30*level_diff
+combo_all_levelaware5,0.10*dtw_z + 0.10*corr_z + 0.20*euclidean_z + 0.30*euclidean_raw + 0.30*level_diff
+combo_all_shapelevel,0.30*dtw_z + 0.20*corr_z + 0.20*euclidean_z + 0.15*euclidean_raw + 0.15*level_diff
+combo_all_shapelevel2,0.35*dtw_z + 0.15*corr_z + 0.20*euclidean_z + 0.15*euclidean_raw + 0.15*level_diff
+combo_all_shapelevel3,0.30*dtw_z + 0.25*corr_z + 0.15*euclidean_z + 0.15*euclidean_raw + 0.15*level_diff
+combo_all_shapelevel4,0.40*dtw_z + 0.15*corr_z + 0.15*euclidean_z + 0.15*euclidean_raw + 0.15*level_diff
+combo_all_leveltight,0.10*dtw_z + 0.10*corr_z + 0.10*euclidean_z + 0.35*euclidean_raw + 0.35*level_diff
+combo_all_leveltight2,0.15*dtw_z + 0.05*corr_z + 0.10*euclidean_z + 0.35*euclidean_raw + 0.35*level_diff
+combo_all_leveltight3,0.05*dtw_z + 0.10*corr_z + 0.15*euclidean_z + 0.35*euclidean_raw + 0.35*level_diff
+grid_dtwz20_corrz80,0.20*dtw_z + 0.80*corr_z
+grid_dtwz40_corrz60,0.40*dtw_z + 0.60*corr_z
+grid_dtwz60_corrz40,0.60*dtw_z + 0.40*corr_z
+grid_dtwz80_corrz20,0.80*dtw_z + 0.20*corr_z
+grid_dtwz20_euclideanraw20_leveldiff60,0.20*dtw_z + 0.20*euclidean_raw + 0.60*level_diff
+grid_dtwz20_euclideanraw40_leveldiff40,0.20*dtw_z + 0.40*euclidean_raw + 0.40*level_diff
+grid_dtwz20_euclideanraw60_leveldiff20,0.20*dtw_z + 0.60*euclidean_raw + 0.20*level_diff
+grid_dtwz40_euclideanraw20_leveldiff40,0.40*dtw_z + 0.20*euclidean_raw + 0.40*level_diff
+grid_dtwz40_euclideanraw40_leveldiff20,0.40*dtw_z + 0.40*euclidean_raw + 0.20*level_diff
+grid_dtwz60_euclideanraw20_leveldiff20,0.60*dtw_z + 0.20*euclidean_raw + 0.20*level_diff

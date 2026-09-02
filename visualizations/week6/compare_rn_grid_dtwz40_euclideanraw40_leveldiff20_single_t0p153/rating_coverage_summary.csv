@@ -1,0 +1,2 @@
+scenario_name,facilities_total,facilities_with_rating,facilities_missing_rating,rating_coverage_fraction
+compare_rn_grid_dtwz40_euclideanraw40_leveldiff20_single_t0p153,687,682,5,0.992721979621543
