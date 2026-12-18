@@ -1,0 +1,505 @@
+method,horizon,group,homes,MAE,grouping
+LSTM | Global per-home scaling,1,101-120 beds,323,5.688054326765558,size_group
+LSTM | Global per-home scaling,1,<=100 beds,166,8.632287247846687,size_group
+LSTM | Global per-home scaling,1,>120 beds,187,5.143992254269771,size_group
+LSTM | Global per-home scaling,3,101-120 beds,323,6.124856579723816,size_group
+LSTM | Global per-home scaling,3,<=100 beds,166,9.404890215071923,size_group
+LSTM | Global per-home scaling,3,>120 beds,187,5.611398231165817,size_group
+LSTM | Global per-home scaling,7,101-120 beds,323,6.356647216526202,size_group
+LSTM | Global per-home scaling,7,<=100 beds,166,9.847401974748811,size_group
+LSTM | Global per-home scaling,7,>120 beds,187,5.834933434730861,size_group
+LSTM | Global shared scaling,1,101-120 beds,323,5.645154199896502,size_group
+LSTM | Global shared scaling,1,<=100 beds,166,8.54427030735861,size_group
+LSTM | Global shared scaling,1,>120 beds,187,5.089872797625373,size_group
+LSTM | Global shared scaling,3,101-120 beds,323,6.06927765953521,size_group
+LSTM | Global shared scaling,3,<=100 beds,166,9.239733962587843,size_group
+LSTM | Global shared scaling,3,>120 beds,187,5.512235306567947,size_group
+LSTM | Global shared scaling,7,101-120 beds,323,6.299886491632568,size_group
+LSTM | Global shared scaling,7,<=100 beds,166,9.597283013534224,size_group
+LSTM | Global shared scaling,7,>120 beds,187,5.744801686294104,size_group
+LSTM | Local,1,101-120 beds,323,6.268780868013805,size_group
+LSTM | Local,1,<=100 beds,166,9.430342144056269,size_group
+LSTM | Local,1,>120 beds,187,5.9608023644970345,size_group
+LSTM | Local,3,101-120 beds,323,6.772191641953031,size_group
+LSTM | Local,3,<=100 beds,166,10.228085922742164,size_group
+LSTM | Local,3,>120 beds,187,6.551724311509194,size_group
+LSTM | Local,7,101-120 beds,323,6.904596448039542,size_group
+LSTM | Local,7,<=100 beds,166,10.533460249176532,size_group
+LSTM | Local,7,>120 beds,187,6.625285004225433,size_group
+MLP | Global per-home scaling,1,101-120 beds,323,5.6971812515607825,size_group
+MLP | Global per-home scaling,1,<=100 beds,166,8.683842263627158,size_group
+MLP | Global per-home scaling,1,>120 beds,187,5.154700862780922,size_group
+MLP | Global per-home scaling,3,101-120 beds,323,6.122138646841568,size_group
+MLP | Global per-home scaling,3,<=100 beds,166,9.417640198968167,size_group
+MLP | Global per-home scaling,3,>120 beds,187,5.595501674670807,size_group
+MLP | Global per-home scaling,7,101-120 beds,323,6.350156487388291,size_group
+MLP | Global per-home scaling,7,<=100 beds,166,9.874114051526831,size_group
+MLP | Global per-home scaling,7,>120 beds,187,5.82394118480679,size_group
+MLP | Global shared scaling,1,101-120 beds,323,5.657199379159571,size_group
+MLP | Global shared scaling,1,<=100 beds,166,8.5877716467201,size_group
+MLP | Global shared scaling,1,>120 beds,187,5.121543974030837,size_group
+MLP | Global shared scaling,3,101-120 beds,323,6.094686755782899,size_group
+MLP | Global shared scaling,3,<=100 beds,166,9.33152431979381,size_group
+MLP | Global shared scaling,3,>120 beds,187,5.575248956992265,size_group
+MLP | Global shared scaling,7,101-120 beds,323,6.3348645421321255,size_group
+MLP | Global shared scaling,7,<=100 beds,166,9.730148447096546,size_group
+MLP | Global shared scaling,7,>120 beds,187,5.850523456532934,size_group
+MLP | Local,1,101-120 beds,323,5.912560365331237,size_group
+MLP | Local,1,<=100 beds,166,8.824854875548342,size_group
+MLP | Local,1,>120 beds,187,5.380022486294138,size_group
+MLP | Local,3,101-120 beds,323,6.33045748348957,size_group
+MLP | Local,3,<=100 beds,166,9.526908057723682,size_group
+MLP | Local,3,>120 beds,187,5.855255731668917,size_group
+MLP | Local,7,101-120 beds,323,6.513369221320968,size_group
+MLP | Local,7,<=100 beds,166,9.913011896364921,size_group
+MLP | Local,7,>120 beds,187,6.116695754089705,size_group
+Persistence,1,101-120 beds,323,7.07345755398504,size_group
+Persistence,1,<=100 beds,166,10.450920282751769,size_group
+Persistence,1,>120 beds,187,6.577466343088532,size_group
+Persistence,3,101-120 beds,323,8.530154137646047,size_group
+Persistence,3,<=100 beds,166,12.453671461669979,size_group
+Persistence,3,>120 beds,187,8.313270799740328,size_group
+Persistence,7,101-120 beds,323,7.6654744376372355,size_group
+Persistence,7,<=100 beds,166,11.592597573492156,size_group
+Persistence,7,>120 beds,187,6.8294234607987825,size_group
+RF | Global per-home scaling,1,101-120 beds,323,5.7018715809811,size_group
+RF | Global per-home scaling,1,<=100 beds,166,8.675602789556917,size_group
+RF | Global per-home scaling,1,>120 beds,187,5.190722167834948,size_group
+RF | Global per-home scaling,3,101-120 beds,323,6.114457104947904,size_group
+RF | Global per-home scaling,3,<=100 beds,166,9.404252520372056,size_group
+RF | Global per-home scaling,3,>120 beds,187,5.624938704782478,size_group
+RF | Global per-home scaling,7,101-120 beds,323,6.320504770538172,size_group
+RF | Global per-home scaling,7,<=100 beds,166,9.799943777772244,size_group
+RF | Global per-home scaling,7,>120 beds,187,5.808613211354298,size_group
+RF | Global shared scaling,1,101-120 beds,323,5.640099969659388,size_group
+RF | Global shared scaling,1,<=100 beds,166,8.491757602190997,size_group
+RF | Global shared scaling,1,>120 beds,187,5.097520650552265,size_group
+RF | Global shared scaling,3,101-120 beds,323,6.048829720680531,size_group
+RF | Global shared scaling,3,<=100 beds,166,9.157404348056085,size_group
+RF | Global shared scaling,3,>120 beds,187,5.5027101339842215,size_group
+RF | Global shared scaling,7,101-120 beds,323,6.256719845642308,size_group
+RF | Global shared scaling,7,<=100 beds,166,9.534492759449874,size_group
+RF | Global shared scaling,7,>120 beds,187,5.693323149443171,size_group
+RF | Local,1,101-120 beds,323,6.148608559939369,size_group
+RF | Local,1,<=100 beds,166,9.458817659497056,size_group
+RF | Local,1,>120 beds,187,5.717089689554546,size_group
+RF | Local,3,101-120 beds,323,6.4573834277207105,size_group
+RF | Local,3,<=100 beds,166,10.046236099292349,size_group
+RF | Local,3,>120 beds,187,6.063631352625785,size_group
+RF | Local,7,101-120 beds,323,6.633303401078881,size_group
+RF | Local,7,<=100 beds,166,10.339182044803177,size_group
+RF | Local,7,>120 beds,187,6.234752037628517,size_group
+Ridge | Global per-home scaling,1,101-120 beds,323,5.754528234061732,size_group
+Ridge | Global per-home scaling,1,<=100 beds,166,8.707555650209208,size_group
+Ridge | Global per-home scaling,1,>120 beds,187,5.195084515981403,size_group
+Ridge | Global per-home scaling,3,101-120 beds,323,6.219900635404972,size_group
+Ridge | Global per-home scaling,3,<=100 beds,166,9.483983763489597,size_group
+Ridge | Global per-home scaling,3,>120 beds,187,5.6360143480080644,size_group
+Ridge | Global per-home scaling,7,101-120 beds,323,6.485592305068278,size_group
+Ridge | Global per-home scaling,7,<=100 beds,166,9.989996630396387,size_group
+Ridge | Global per-home scaling,7,>120 beds,187,5.882841575794035,size_group
+Ridge | Global shared scaling,1,101-120 beds,323,5.694441669444823,size_group
+Ridge | Global shared scaling,1,<=100 beds,166,8.565857081622042,size_group
+Ridge | Global shared scaling,1,>120 beds,187,5.125300513958434,size_group
+Ridge | Global shared scaling,3,101-120 beds,323,6.082751115451378,size_group
+Ridge | Global shared scaling,3,<=100 beds,166,9.19451178956434,size_group
+Ridge | Global shared scaling,3,>120 beds,187,5.507994778546986,size_group
+Ridge | Global shared scaling,7,101-120 beds,323,6.317623164699411,size_group
+Ridge | Global shared scaling,7,<=100 beds,166,9.571068040756979,size_group
+Ridge | Global shared scaling,7,>120 beds,187,5.732653101791431,size_group
+Ridge | Local,1,101-120 beds,323,5.832309088750194,size_group
+Ridge | Local,1,<=100 beds,166,8.702096153339136,size_group
+Ridge | Local,1,>120 beds,187,5.301856512353357,size_group
+Ridge | Local,3,101-120 beds,323,6.269606992977874,size_group
+Ridge | Local,3,<=100 beds,166,9.423754897565088,size_group
+Ridge | Local,3,>120 beds,187,5.802433418430935,size_group
+Ridge | Local,7,101-120 beds,323,6.46519301536825,size_group
+Ridge | Local,7,<=100 beds,166,9.788642498920023,size_group
+Ridge | Local,7,>120 beds,187,6.038508887268714,size_group
+Seasonal naive,1,101-120 beds,323,7.6654744376372355,size_group
+Seasonal naive,1,<=100 beds,166,11.592597573492156,size_group
+Seasonal naive,1,>120 beds,187,6.8294234607987825,size_group
+Seasonal naive,3,101-120 beds,323,7.6654744376372355,size_group
+Seasonal naive,3,<=100 beds,166,11.592597573492156,size_group
+Seasonal naive,3,>120 beds,187,6.8294234607987825,size_group
+Seasonal naive,7,101-120 beds,323,7.6654744376372355,size_group
+Seasonal naive,7,<=100 beds,166,11.592597573492156,size_group
+Seasonal naive,7,>120 beds,187,6.8294234607987825,size_group
+LSTM | Global per-home scaling,1,For profit,535,5.9449130211901196,ownership
+LSTM | Global per-home scaling,1,Government,17,9.981553355969531,ownership
+LSTM | Global per-home scaling,1,Non profit,124,7.112200877807071,ownership
+LSTM | Global per-home scaling,3,For profit,535,6.439806228222401,ownership
+LSTM | Global per-home scaling,3,Government,17,10.654241732595025,ownership
+LSTM | Global per-home scaling,3,Non profit,124,7.761721601835803,ownership
+LSTM | Global per-home scaling,7,For profit,535,6.704443275596505,ownership
+LSTM | Global per-home scaling,7,Government,17,10.84176392453165,ownership
+LSTM | Global per-home scaling,7,Non profit,124,8.127509611933615,ownership
+LSTM | Global shared scaling,1,For profit,535,5.890504376675501,ownership
+LSTM | Global shared scaling,1,Government,17,9.696466749238727,ownership
+LSTM | Global shared scaling,1,Non profit,124,7.074839632948333,ownership
+LSTM | Global shared scaling,3,For profit,535,6.328426850888715,ownership
+LSTM | Global shared scaling,3,Government,17,10.608709430239093,ownership
+LSTM | Global shared scaling,3,Non profit,124,7.733097569420433,ownership
+LSTM | Global shared scaling,7,For profit,535,6.557047419479446,ownership
+LSTM | Global shared scaling,7,Government,17,10.911645478597299,ownership
+LSTM | Global shared scaling,7,Non profit,124,8.135257175994683,ownership
+LSTM | Local,1,For profit,535,6.654610106224227,ownership
+LSTM | Local,1,Government,17,11.334633277917796,ownership
+LSTM | Local,1,Non profit,124,7.677563595872429,ownership
+LSTM | Local,3,For profit,535,7.223366387487748,ownership
+LSTM | Local,3,Government,17,12.28155206310646,ownership
+LSTM | Local,3,Non profit,124,8.364235543544295,ownership
+LSTM | Local,7,For profit,535,7.345881224791839,ownership
+LSTM | Local,7,Government,17,12.01005161898535,ownership
+LSTM | Local,7,Non profit,124,8.737500137772964,ownership
+MLP | Global per-home scaling,1,For profit,535,5.951269611522106,ownership
+MLP | Global per-home scaling,1,Government,17,10.172557160925578,ownership
+MLP | Global per-home scaling,1,Non profit,124,7.167529898840422,ownership
+MLP | Global per-home scaling,3,For profit,535,6.4221352913980985,ownership
+MLP | Global per-home scaling,3,Government,17,10.90221690003162,ownership
+MLP | Global per-home scaling,3,Non profit,124,7.789982265511803,ownership
+MLP | Global per-home scaling,7,For profit,535,6.689785755024139,ownership
+MLP | Global per-home scaling,7,Government,17,11.065967975906082,ownership
+MLP | Global per-home scaling,7,Non profit,124,8.162287459761487,ownership
+MLP | Global shared scaling,1,For profit,535,5.892615659085105,ownership
+MLP | Global shared scaling,1,Government,17,10.05931731718761,ownership
+MLP | Global shared scaling,1,Non profit,124,7.15335841907358,ownership
+MLP | Global shared scaling,3,For profit,535,6.349092241747276,ownership
+MLP | Global shared scaling,3,Government,17,11.040057854036183,ownership
+MLP | Global shared scaling,3,Non profit,124,7.868895816998341,ownership
+MLP | Global shared scaling,7,For profit,535,6.590993319264675,ownership
+MLP | Global shared scaling,7,Government,17,11.484354084346561,ownership
+MLP | Global shared scaling,7,Non profit,124,8.338696213369909,ownership
+MLP | Local,1,For profit,535,6.142668792404164,ownership
+MLP | Local,1,Government,17,10.259152309627614,ownership
+MLP | Local,1,Non profit,124,7.4194654764525865,ownership
+MLP | Local,3,For profit,535,6.6014667403045975,ownership
+MLP | Local,3,Government,17,11.013825229097979,ownership
+MLP | Local,3,Non profit,124,8.081593480755846,ownership
+MLP | Local,7,For profit,535,6.82480242249619,ownership
+MLP | Local,7,Government,17,11.079812171899178,ownership
+MLP | Local,7,Non profit,124,8.496566422099008,ownership
+Persistence,1,For profit,535,7.41883675393011,ownership
+Persistence,1,Government,17,12.525768156809594,ownership
+Persistence,1,Non profit,124,8.609274524299561,ownership
+Persistence,3,For profit,535,8.988265880729275,ownership
+Persistence,3,Government,17,17.37903502664878,ownership
+Persistence,3,Non profit,124,10.265847153267256,ownership
+Persistence,7,For profit,535,7.935323081230221,ownership
+Persistence,7,Government,17,13.181301860627933,ownership
+Persistence,7,Non profit,124,9.741464900298826,ownership
+RF | Global per-home scaling,1,For profit,535,5.979303675893239,ownership
+RF | Global per-home scaling,1,Government,17,9.73416884290841,ownership
+RF | Global per-home scaling,1,Non profit,124,7.1621878401302705,ownership
+RF | Global per-home scaling,3,For profit,535,6.439066587844192,ownership
+RF | Global per-home scaling,3,Government,17,10.550688513224916,ownership
+RF | Global per-home scaling,3,Non profit,124,7.771586869780574,ownership
+RF | Global per-home scaling,7,For profit,535,6.668084739046136,ownership
+RF | Global per-home scaling,7,Government,17,10.865232879814053,ownership
+RF | Global per-home scaling,7,Non profit,124,8.083791001377051,ownership
+RF | Global shared scaling,1,For profit,535,5.874252070086559,ownership
+RF | Global shared scaling,1,Government,17,9.624090737916339,ownership
+RF | Global shared scaling,1,Non profit,124,7.082951724000602,ownership
+RF | Global shared scaling,3,For profit,535,6.316170883746583,ownership
+RF | Global shared scaling,3,Government,17,10.309194703552464,ownership
+RF | Global shared scaling,3,Non profit,124,7.649195031027071,ownership
+RF | Global shared scaling,7,For profit,535,6.527640477474995,ownership
+RF | Global shared scaling,7,Government,17,10.543892911953598,ownership
+RF | Global shared scaling,7,Non profit,124,8.038418566166804,ownership
+RF | Local,1,For profit,535,6.534440127782053,ownership
+RF | Local,1,Government,17,10.18672071009933,ownership
+RF | Local,1,Non profit,124,7.7109705471656484,ownership
+RF | Local,3,For profit,535,6.893075415988102,ownership
+RF | Local,3,Government,17,10.800777480841617,ownership
+RF | Local,3,Non profit,124,8.19274627297902,ownership
+RF | Local,7,For profit,535,7.082795144382988,ownership
+RF | Local,7,Government,17,10.877869995238854,ownership
+RF | Local,7,Non profit,124,8.47210207143854,ownership
+Ridge | Global per-home scaling,1,For profit,535,5.996941582068381,ownership
+Ridge | Global per-home scaling,1,Government,17,10.110549890947393,ownership
+Ridge | Global per-home scaling,1,Non profit,124,7.221004576391137,ownership
+Ridge | Global per-home scaling,3,For profit,535,6.4791102028170915,ownership
+Ridge | Global per-home scaling,3,Government,17,11.133602228206893,ownership
+Ridge | Global per-home scaling,3,Non profit,124,7.917005618273596,ownership
+Ridge | Global per-home scaling,7,For profit,535,6.761534178851324,ownership
+Ridge | Global per-home scaling,7,Government,17,11.57838294866034,ownership
+Ridge | Global per-home scaling,7,Non profit,124,8.379224468093984,ownership
+Ridge | Global shared scaling,1,For profit,535,5.929557157900392,ownership
+Ridge | Global shared scaling,1,Government,17,9.864849028296033,ownership
+Ridge | Global shared scaling,1,Non profit,124,7.093972725261466,ownership
+Ridge | Global shared scaling,3,For profit,535,6.335303264338308,ownership
+Ridge | Global shared scaling,3,Government,17,10.638554289513246,ownership
+Ridge | Global shared scaling,3,Non profit,124,7.667499367774531,ownership
+Ridge | Global shared scaling,7,For profit,535,6.5647238815347215,ownership
+Ridge | Global shared scaling,7,Government,17,10.954743542228954,ownership
+Ridge | Global shared scaling,7,Non profit,124,8.089014436770947,ownership
+Ridge | Local,1,For profit,535,6.081664377385219,ownership
+Ridge | Local,1,Government,17,9.963016689684848,ownership
+Ridge | Local,1,Non profit,124,7.23200999439478,ownership
+Ridge | Local,3,For profit,535,6.5672672378912615,ownership
+Ridge | Local,3,Government,17,10.818938895875956,ownership
+Ridge | Local,3,Non profit,124,7.879608769939726,ownership
+Ridge | Local,7,For profit,535,6.775333042881916,ownership
+Ridge | Local,7,Government,17,11.052616182194322,ownership
+Ridge | Local,7,Non profit,124,8.30383473923218,ownership
+Seasonal naive,1,For profit,535,7.935323081230221,ownership
+Seasonal naive,1,Government,17,13.181301860627931,ownership
+Seasonal naive,1,Non profit,124,9.741464900298826,ownership
+Seasonal naive,3,For profit,535,7.935323081230221,ownership
+Seasonal naive,3,Government,17,13.181301860627933,ownership
+Seasonal naive,3,Non profit,124,9.741464900298826,ownership
+Seasonal naive,7,For profit,535,7.935323081230221,ownership
+Seasonal naive,7,Government,17,13.181301860627933,ownership
+Seasonal naive,7,Non profit,124,9.741464900298826,ownership
+LSTM | Global per-home scaling,1,1 star,102,5.512321530342066,rating
+LSTM | Global per-home scaling,1,2 star,133,5.519858919986754,rating
+LSTM | Global per-home scaling,1,3 star,149,5.870002195324528,rating
+LSTM | Global per-home scaling,1,4 star,135,6.725059341808649,rating
+LSTM | Global per-home scaling,1,5 star,151,7.334556790009334,rating
+LSTM | Global per-home scaling,1,missing,6,7.616389374035338,rating
+LSTM | Global per-home scaling,3,1 star,102,5.956747092679517,rating
+LSTM | Global per-home scaling,3,2 star,133,5.939634660330299,rating
+LSTM | Global per-home scaling,3,3 star,149,6.330474385478512,rating
+LSTM | Global per-home scaling,3,4 star,135,7.309024183765853,rating
+LSTM | Global per-home scaling,3,5 star,151,8.018485750049129,rating
+LSTM | Global per-home scaling,3,missing,6,8.427001733565353,rating
+LSTM | Global per-home scaling,7,1 star,102,6.175341559613908,rating
+LSTM | Global per-home scaling,7,2 star,133,6.197895630758164,rating
+LSTM | Global per-home scaling,7,3 star,149,6.564692137175712,rating
+LSTM | Global per-home scaling,7,4 star,135,7.631546962969977,rating
+LSTM | Global per-home scaling,7,5 star,151,8.377053258141542,rating
+LSTM | Global per-home scaling,7,missing,6,8.576727108330227,rating
+LSTM | Global shared scaling,1,1 star,102,5.4890628547192195,rating
+LSTM | Global shared scaling,1,2 star,133,5.487602582025848,rating
+LSTM | Global shared scaling,1,3 star,149,5.874686974542836,rating
+LSTM | Global shared scaling,1,4 star,135,6.5533340518175285,rating
+LSTM | Global shared scaling,1,5 star,151,7.275882387623254,rating
+LSTM | Global shared scaling,1,missing,6,7.519606569981013,rating
+LSTM | Global shared scaling,3,1 star,102,5.916194474899668,rating
+LSTM | Global shared scaling,3,2 star,133,5.8819486960573775,rating
+LSTM | Global shared scaling,3,3 star,149,6.298776684542044,rating
+LSTM | Global shared scaling,3,4 star,135,7.018239634591249,rating
+LSTM | Global shared scaling,3,5 star,151,7.965659805501484,rating
+LSTM | Global shared scaling,3,missing,6,8.402467305826036,rating
+LSTM | Global shared scaling,7,1 star,102,6.126113863754135,rating
+LSTM | Global shared scaling,7,2 star,133,6.141850442036248,rating
+LSTM | Global shared scaling,7,3 star,149,6.498314551615043,rating
+LSTM | Global shared scaling,7,4 star,135,7.279020022501211,rating
+LSTM | Global shared scaling,7,5 star,151,8.331824979022846,rating
+LSTM | Global shared scaling,7,missing,6,8.589727737750142,rating
+LSTM | Local,1,1 star,102,6.051044081367696,rating
+LSTM | Local,1,2 star,133,6.0109097502713045,rating
+LSTM | Local,1,3 star,149,6.428113716639179,rating
+LSTM | Local,1,4 star,135,7.752699928974824,rating
+LSTM | Local,1,5 star,151,8.171261890454524,rating
+LSTM | Local,1,missing,6,8.333597617947364,rating
+LSTM | Local,3,1 star,102,6.629404752823651,rating
+LSTM | Local,3,2 star,133,6.560465664062854,rating
+LSTM | Local,3,3 star,149,6.861323038028794,rating
+LSTM | Local,3,4 star,135,8.335618628341035,rating
+LSTM | Local,3,5 star,151,8.985582910185759,rating
+LSTM | Local,3,missing,6,9.540454123249356,rating
+LSTM | Local,7,1 star,102,6.829835003311459,rating
+LSTM | Local,7,2 star,133,6.855227918124446,rating
+LSTM | Local,7,3 star,149,6.978939649101752,rating
+LSTM | Local,7,4 star,135,8.539391667130387,rating
+LSTM | Local,7,5 star,151,9.003142307814983,rating
+LSTM | Local,7,missing,6,9.520749193847807,rating
+MLP | Global per-home scaling,1,1 star,102,5.521555703771772,rating
+MLP | Global per-home scaling,1,2 star,133,5.536048480824558,rating
+MLP | Global per-home scaling,1,3 star,149,5.891535244300665,rating
+MLP | Global per-home scaling,1,4 star,135,6.747905769109899,rating
+MLP | Global per-home scaling,1,5 star,151,7.362173798132677,rating
+MLP | Global per-home scaling,1,missing,6,7.608169645536164,rating
+MLP | Global per-home scaling,3,1 star,102,5.947989069965962,rating
+MLP | Global per-home scaling,3,2 star,133,5.951290465755233,rating
+MLP | Global per-home scaling,3,3 star,149,6.336990176559466,rating
+MLP | Global per-home scaling,3,4 star,135,7.317442598035852,rating
+MLP | Global per-home scaling,3,5 star,151,7.988601793056434,rating
+MLP | Global per-home scaling,3,missing,6,8.429365707714561,rating
+MLP | Global per-home scaling,7,1 star,102,6.179649804521507,rating
+MLP | Global per-home scaling,7,2 star,133,6.21444086797988,rating
+MLP | Global per-home scaling,7,3 star,149,6.5673833461589215,rating
+MLP | Global per-home scaling,7,4 star,135,7.646964100932169,rating
+MLP | Global per-home scaling,7,5 star,151,8.341977441020724,rating
+MLP | Global per-home scaling,7,missing,6,8.652783039762085,rating
+MLP | Global shared scaling,1,1 star,102,5.4822327024458115,rating
+MLP | Global shared scaling,1,2 star,133,5.494310086976856,rating
+MLP | Global shared scaling,1,3 star,149,5.890870733310389,rating
+MLP | Global shared scaling,1,4 star,135,6.603380147165869,rating
+MLP | Global shared scaling,1,5 star,151,7.329358485785672,rating
+MLP | Global shared scaling,1,missing,6,7.4523413776954985,rating
+MLP | Global shared scaling,3,1 star,102,5.894682006415133,rating
+MLP | Global shared scaling,3,2 star,133,5.8891116490264634,rating
+MLP | Global shared scaling,3,3 star,149,6.323239421273628,rating
+MLP | Global shared scaling,3,4 star,135,7.09976162547639,rating
+MLP | Global shared scaling,3,5 star,151,8.10990364896922,rating
+MLP | Global shared scaling,3,missing,6,8.408842663817305,rating
+MLP | Global shared scaling,7,1 star,102,6.106614245351051,rating
+MLP | Global shared scaling,7,2 star,133,6.127409779415298,rating
+MLP | Global shared scaling,7,3 star,149,6.5596100194949205,rating
+MLP | Global shared scaling,7,4 star,135,7.356569931821315,rating
+MLP | Global shared scaling,7,5 star,151,8.577069043379229,rating
+MLP | Global shared scaling,7,missing,6,8.65622712657264,rating
+MLP | Local,1,1 star,102,5.638634921341212,rating
+MLP | Local,1,2 star,133,5.753630383823358,rating
+MLP | Local,1,3 star,149,6.12531142669995,rating
+MLP | Local,1,4 star,135,6.930339309915767,rating
+MLP | Local,1,5 star,151,7.585548573143468,rating
+MLP | Local,1,missing,6,7.781410882187226,rating
+MLP | Local,3,1 star,102,6.072432635365081,rating
+MLP | Local,3,2 star,133,6.240746508778032,rating
+MLP | Local,3,3 star,149,6.501755951591158,rating
+MLP | Local,3,4 star,135,7.426801996489792,rating
+MLP | Local,3,5 star,151,8.270502980903855,rating
+MLP | Local,3,missing,6,8.584009277824535,rating
+MLP | Local,7,1 star,102,6.32803915354737,rating
+MLP | Local,7,2 star,133,6.604894065919006,rating
+MLP | Local,7,3 star,149,6.668900177374577,rating
+MLP | Local,7,4 star,135,7.690659997824287,rating
+MLP | Local,7,5 star,151,8.514544375045034,rating
+MLP | Local,7,missing,6,8.614668017012308,rating
+Persistence,1,1 star,102,6.9380480653363055,rating
+Persistence,1,2 star,133,6.74856517256513,rating
+Persistence,1,3 star,149,7.474893979217393,rating
+Persistence,1,4 star,135,8.289191231410626,rating
+Persistence,1,5 star,151,8.985790699015704,rating
+Persistence,1,missing,6,9.111879620142352,rating
+Persistence,3,1 star,102,8.383384470748311,rating
+Persistence,3,2 star,133,7.98292511245264,rating
+Persistence,3,3 star,149,8.967324450208936,rating
+Persistence,3,4 star,135,10.270469218260377,rating
+Persistence,3,5 star,151,10.996240106411346,rating
+Persistence,3,missing,6,12.86994817690101,rating
+Persistence,7,1 star,102,7.4309772977735475,rating
+Persistence,7,2 star,133,7.458959264445994,rating
+Persistence,7,3 star,149,7.864534176572727,rating
+Persistence,7,4 star,135,8.860879240050409,rating
+Persistence,7,5 star,151,9.931038983210092,rating
+Persistence,7,missing,6,9.966530833468791,rating
+RF | Global per-home scaling,1,1 star,102,5.549623971739491,rating
+RF | Global per-home scaling,1,2 star,133,5.540056232807479,rating
+RF | Global per-home scaling,1,3 star,149,5.907377530860786,rating
+RF | Global per-home scaling,1,4 star,135,6.726241083098502,rating
+RF | Global per-home scaling,1,5 star,151,7.3877530654199175,rating
+RF | Global per-home scaling,1,missing,6,7.639665638782291,rating
+RF | Global per-home scaling,3,1 star,102,5.966658424612496,rating
+RF | Global per-home scaling,3,2 star,133,5.957291042791947,rating
+RF | Global per-home scaling,3,3 star,149,6.327254405018341,rating
+RF | Global per-home scaling,3,4 star,135,7.280161161783466,rating
+RF | Global per-home scaling,3,5 star,151,8.018786498162292,rating
+RF | Global per-home scaling,3,missing,6,8.433468110241224,rating
+RF | Global per-home scaling,7,1 star,102,6.1505148413911614,rating
+RF | Global per-home scaling,7,2 star,133,6.189194730359803,rating
+RF | Global per-home scaling,7,3 star,149,6.521661473032464,rating
+RF | Global per-home scaling,7,4 star,135,7.573859544225875,rating
+RF | Global per-home scaling,7,5 star,151,8.328084748041384,rating
+RF | Global per-home scaling,7,missing,6,8.711595108490693,rating
+RF | Global shared scaling,1,1 star,102,5.479716864061598,rating
+RF | Global shared scaling,1,2 star,133,5.470008088467163,rating
+RF | Global shared scaling,1,3 star,149,5.851865872248211,rating
+RF | Global shared scaling,1,4 star,135,6.534944906670673,rating
+RF | Global shared scaling,1,5 star,151,7.279868192172586,rating
+RF | Global shared scaling,1,missing,6,7.46209058882675,rating
+RF | Global shared scaling,3,1 star,102,5.913575548122154,rating
+RF | Global shared scaling,3,2 star,133,5.8722352861482126,rating
+RF | Global shared scaling,3,3 star,149,6.283808734856847,rating
+RF | Global shared scaling,3,4 star,135,6.975840308014623,rating
+RF | Global shared scaling,3,5 star,151,7.88560604096194,rating
+RF | Global shared scaling,3,missing,6,8.327243730850244,rating
+RF | Global shared scaling,7,1 star,102,6.102447670019423,rating
+RF | Global shared scaling,7,2 star,133,6.126230491403779,rating
+RF | Global shared scaling,7,3 star,149,6.467333809361222,rating
+RF | Global shared scaling,7,4 star,135,7.196543392989467,rating
+RF | Global shared scaling,7,5 star,151,8.24172549728041,rating
+RF | Global shared scaling,7,missing,6,8.565462286765333,rating
+RF | Local,1,1 star,102,5.930529524397563,rating
+RF | Local,1,2 star,133,6.001013950509827,rating
+RF | Local,1,3 star,149,6.306661996435188,rating
+RF | Local,1,4 star,135,7.503747619565253,rating
+RF | Local,1,5 star,151,8.081117967479491,rating
+RF | Local,1,missing,6,8.210637029618935,rating
+RF | Local,3,1 star,102,6.2552542292805535,rating
+RF | Local,3,2 star,133,6.367946124312826,rating
+RF | Local,3,3 star,149,6.622614625532894,rating
+RF | Local,3,4 star,135,7.855082865494743,rating
+RF | Local,3,5 star,151,8.624749199639746,rating
+RF | Local,3,missing,6,8.798906910887556,rating
+RF | Local,7,1 star,102,6.451604240589116,rating
+RF | Local,7,2 star,133,6.5762010265264355,rating
+RF | Local,7,3 star,149,6.807071981660867,rating
+RF | Local,7,4 star,135,8.037398836060614,rating
+RF | Local,7,5 star,151,8.86946094046487,rating
+RF | Local,7,missing,6,8.911718301397464,rating
+Ridge | Global per-home scaling,1,1 star,102,5.610531641950584,rating
+Ridge | Global per-home scaling,1,2 star,133,5.569849532954726,rating
+Ridge | Global per-home scaling,1,3 star,149,5.968413264145323,rating
+Ridge | Global per-home scaling,1,4 star,135,6.813406298476705,rating
+Ridge | Global per-home scaling,1,5 star,151,7.341036957887003,rating
+Ridge | Global per-home scaling,1,missing,6,7.497239895051079,rating
+Ridge | Global per-home scaling,3,1 star,102,6.076698089528531,rating
+Ridge | Global per-home scaling,3,2 star,133,6.029084747693256,rating
+Ridge | Global per-home scaling,3,3 star,149,6.390258098586007,rating
+Ridge | Global per-home scaling,3,4 star,135,7.42910890970218,rating
+Ridge | Global per-home scaling,3,5 star,151,8.013118766851058,rating
+Ridge | Global per-home scaling,3,missing,6,8.42555386397591,rating
+Ridge | Global per-home scaling,7,1 star,102,6.350184565292228,rating
+Ridge | Global per-home scaling,7,2 star,133,6.307519684695322,rating
+Ridge | Global per-home scaling,7,3 star,149,6.618304261036747,rating
+Ridge | Global per-home scaling,7,4 star,135,7.778678894733727,rating
+Ridge | Global per-home scaling,7,5 star,151,8.464372704199574,rating
+Ridge | Global per-home scaling,7,missing,6,8.714820352398174,rating
+Ridge | Global shared scaling,1,1 star,102,5.525785880657766,rating
+Ridge | Global shared scaling,1,2 star,133,5.512601940183535,rating
+Ridge | Global shared scaling,1,3 star,149,5.927434998194568,rating
+Ridge | Global shared scaling,1,4 star,135,6.638956715235565,rating
+Ridge | Global shared scaling,1,5 star,151,7.282060189488675,rating
+Ridge | Global shared scaling,1,missing,6,7.303975519679976,rating
+Ridge | Global shared scaling,3,1 star,102,5.907508216098422,rating
+Ridge | Global shared scaling,3,2 star,133,5.891847467454586,rating
+Ridge | Global shared scaling,3,3 star,149,6.29651527232998,rating
+Ridge | Global shared scaling,3,4 star,135,7.083901438752623,rating
+Ridge | Global shared scaling,3,5 star,151,7.884081253837182,rating
+Ridge | Global shared scaling,3,missing,6,8.304550099179524,rating
+Ridge | Global shared scaling,7,1 star,102,6.124159634604739,rating
+Ridge | Global shared scaling,7,2 star,133,6.166487013043576,rating
+Ridge | Global shared scaling,7,3 star,149,6.490474793335665,rating
+Ridge | Global shared scaling,7,4 star,135,7.330801891635057,rating
+Ridge | Global shared scaling,7,5 star,151,8.266180678909052,rating
+Ridge | Global shared scaling,7,missing,6,8.609394906845472,rating
+Ridge | Local,1,1 star,102,5.568531080982799,rating
+Ridge | Local,1,2 star,133,5.641439809416511,rating
+Ridge | Local,1,3 star,149,6.041892603367248,rating
+Ridge | Local,1,4 star,135,6.803070452383402,rating
+Ridge | Local,1,5 star,151,7.530223332563139,rating
+Ridge | Local,1,missing,6,7.634844637922118,rating
+Ridge | Local,3,1 star,102,6.031585763251829,rating
+Ridge | Local,3,2 star,133,6.142319989331423,rating
+Ridge | Local,3,3 star,149,6.442892170481931,rating
+Ridge | Local,3,4 star,135,7.339606914570106,rating
+Ridge | Local,3,5 star,151,8.213742096151657,rating
+Ridge | Local,3,missing,6,8.53636519230072,rating
+Ridge | Local,7,1 star,102,6.278016721214989,rating
+Ridge | Local,7,2 star,133,6.487657523606771,rating
+Ridge | Local,7,3 star,149,6.572988609851607,rating
+Ridge | Local,7,4 star,135,7.630282651953133,rating
+Ridge | Local,7,5 star,151,8.462424441108311,rating
+Ridge | Local,7,missing,6,8.644575501895275,rating
+Seasonal naive,1,1 star,102,7.4309772977735475,rating
+Seasonal naive,1,2 star,133,7.458959264445995,rating
+Seasonal naive,1,3 star,149,7.864534176572727,rating
+Seasonal naive,1,4 star,135,8.860879240050409,rating
+Seasonal naive,1,5 star,151,9.931038983210092,rating
+Seasonal naive,1,missing,6,9.966530833468791,rating
+Seasonal naive,3,1 star,102,7.4309772977735475,rating
+Seasonal naive,3,2 star,133,7.458959264445994,rating
+Seasonal naive,3,3 star,149,7.864534176572727,rating
+Seasonal naive,3,4 star,135,8.860879240050409,rating
+Seasonal naive,3,5 star,151,9.931038983210092,rating
+Seasonal naive,3,missing,6,9.966530833468791,rating
+Seasonal naive,7,1 star,102,7.4309772977735475,rating
+Seasonal naive,7,2 star,133,7.458959264445994,rating
+Seasonal naive,7,3 star,149,7.864534176572727,rating
+Seasonal naive,7,4 star,135,8.860879240050409,rating
+Seasonal naive,7,5 star,151,9.931038983210092,rating
+Seasonal naive,7,missing,6,9.966530833468791,rating

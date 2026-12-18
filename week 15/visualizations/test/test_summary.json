@@ -1,0 +1,24 @@
+{
+  "rank_correlation_validation_vs_test": {
+    "1": 0.9032967032967033,
+    "3": 0.9252747252747253,
+    "7": 0.9680270492198639
+  },
+  "best_single_method_on_test": [
+    {
+      "horizon": 1,
+      "method": "MLP | Global shared scaling",
+      "MAE": 6.218708614348355
+    },
+    {
+      "horizon": 3,
+      "method": "Ridge | Global shared scaling",
+      "MAE": 6.7580827984807215
+    },
+    {
+      "horizon": 7,
+      "method": "Ridge | Global shared scaling",
+      "MAE": 7.047723497629377
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+rule,horizon,MAE
+statewide,1,6.313188432928684
+by size group,1,6.2954383797636035
+per home,1,6.435791074746253
+oracle (best per home on test),1,5.916016409868628
+statewide,3,6.834287299965058
+by size group,3,6.834287299965058
+per home,3,7.109411683415266
+oracle (best per home on test),3,6.382594457098529
+statewide,7,7.082680697631997
+by size group,7,7.082680697631997
+per home,7,7.343028465578865
+oracle (best per home on test),7,6.632741626713183

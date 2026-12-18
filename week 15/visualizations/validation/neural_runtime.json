@@ -1,0 +1,8 @@
+{
+  "MLP | Local": 42.1,
+  "MLP | Global shared scaling": 23.7,
+  "MLP | Global per-home scaling": 20.6,
+  "LSTM | Local": 205.5,
+  "LSTM | Global shared scaling": 234.9,
+  "LSTM | Global per-home scaling": 230.9
+}

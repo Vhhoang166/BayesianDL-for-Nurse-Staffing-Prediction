@@ -1,0 +1,11 @@
+{
+  "written_utc": "2026-12-12T09:05:29+00:00",
+  "candidate": "Chronos-Bolt (zero-shot)",
+  "model_id": "amazon/chronos-bolt-small",
+  "revision": "772f3d25d38aec6d914c8949dab4462e2d46f5d8",
+  "family": "Foundation model",
+  "scope": "zero-shot",
+  "point_forecast": "median of quantile forecast",
+  "context": "all history up to the forecast day",
+  "note": "no training or tuning on our data"
+}

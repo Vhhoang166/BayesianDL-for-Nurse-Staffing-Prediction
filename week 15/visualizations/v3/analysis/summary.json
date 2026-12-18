@@ -1,0 +1,53 @@
+{
+  "candidates": 40,
+  "scored_pairs": {
+    "P1": [
+      56448,
+      56448,
+      56448
+    ],
+    "P2": [
+      57267,
+      57259,
+      57243
+    ]
+  },
+  "friedman_nemenyi": {
+    "P1 H1": {
+      "homes": 672,
+      "candidates": 40,
+      "friedman_p": 0.0,
+      "nemenyi_CD": 2.4793982267657158
+    },
+    "P1 H3": {
+      "homes": 672,
+      "candidates": 40,
+      "friedman_p": 0.0,
+      "nemenyi_CD": 2.4793982267657158
+    },
+    "P1 H7": {
+      "homes": 672,
+      "candidates": 40,
+      "friedman_p": 0.0,
+      "nemenyi_CD": 2.4793982267657158
+    },
+    "P2 H1": {
+      "homes": 675,
+      "candidates": 40,
+      "friedman_p": 0.0,
+      "nemenyi_CD": 2.473882317315241
+    },
+    "P2 H3": {
+      "homes": 675,
+      "candidates": 40,
+      "friedman_p": 0.0,
+      "nemenyi_CD": 2.473882317315241
+    },
+    "P2 H7": {
+      "homes": 675,
+      "candidates": 40,
+      "friedman_p": 0.0,
+      "nemenyi_CD": 2.473882317315241
+    }
+  }
+}

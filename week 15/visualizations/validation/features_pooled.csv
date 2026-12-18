@@ -1,0 +1,55 @@
+method,horizon,n,MAE,RMSE
+RF | Global per-home scaling | CNA lags,1,58136,6.2907095105155015,9.713936401132646
+RF | Global per-home scaling | CNA lags,3,58136,6.786892161352452,10.475305897524217
+RF | Global per-home scaling | CNA lags,7,58136,7.033320086564017,10.872913943973064
+RF | Global per-home scaling | CNA lags + census/RN/LPN lags,1,58136,6.340469753108476,9.802108099371223
+RF | Global per-home scaling | CNA lags + census/RN/LPN lags,3,58136,6.838161899103227,10.559285694439042
+RF | Global per-home scaling | CNA lags + census/RN/LPN lags,7,58136,7.087149672550993,10.94997987230917
+RF | Global per-home scaling | CNA lags + summaries,1,58136,6.302981807011412,9.716038012139379
+RF | Global per-home scaling | CNA lags + summaries,3,58136,6.780368661775874,10.46403504657354
+RF | Global per-home scaling | CNA lags + summaries,7,58136,7.031992014352867,10.884003168597168
+RF | Global shared scaling | CNA lags,1,58136,6.2007509292993515,9.545287021965613
+RF | Global shared scaling | CNA lags,3,58136,6.669266708813901,10.248083751988677
+RF | Global shared scaling | CNA lags,7,58136,6.9224262630738895,10.622672202459958
+RF | Global shared scaling | CNA lags + census/RN/LPN lags,1,58136,6.190266877586354,9.523917788253787
+RF | Global shared scaling | CNA lags + census/RN/LPN lags,3,58136,6.661106373539966,10.225065138852235
+RF | Global shared scaling | CNA lags + census/RN/LPN lags,7,58136,6.905765873560738,10.584047841534083
+RF | Global shared scaling | CNA lags + summaries,1,58136,6.2117915968412385,9.541332514962344
+RF | Global shared scaling | CNA lags + summaries,3,58136,6.672661585289212,10.264792332796258
+RF | Global shared scaling | CNA lags + summaries,7,58136,6.937914247582381,10.642314100574932
+RF | Local | CNA lags,1,58136,6.84210069272726,10.631617899041057
+RF | Local | CNA lags,3,58136,7.229747193161747,11.170323482792837
+RF | Local | CNA lags,7,58136,7.433076699737187,11.445117167447387
+RF | Local | CNA lags + census/RN/LPN lags,1,58136,7.073112852417746,10.973637279591536
+RF | Local | CNA lags + census/RN/LPN lags,3,58136,7.486405908497528,11.524332819456996
+RF | Local | CNA lags + census/RN/LPN lags,7,58136,7.7627693505532545,11.923184486486923
+RF | Local | CNA lags + summaries,1,58136,6.848040752033427,10.658048734981229
+RF | Local | CNA lags + summaries,3,58136,7.238093893947142,11.198166657065604
+RF | Local | CNA lags + summaries,7,58136,7.452048075046911,11.490131809525298
+Ridge | Global per-home scaling | CNA lags,1,58136,6.372044571709705,9.71357921200234
+Ridge | Global per-home scaling | CNA lags,3,58136,6.912388013432991,10.605058474103366
+Ridge | Global per-home scaling | CNA lags,7,58136,7.19537597197009,11.062092761857452
+Ridge | Global per-home scaling | CNA lags + census/RN/LPN lags,1,58136,6.3249225904196855,9.650002126302335
+Ridge | Global per-home scaling | CNA lags + census/RN/LPN lags,3,58136,6.859916979076281,10.52499078981707
+Ridge | Global per-home scaling | CNA lags + census/RN/LPN lags,7,58136,7.179404032243085,11.04044229601341
+Ridge | Global per-home scaling | CNA lags + summaries,1,58136,6.369087708820574,9.716959899208904
+Ridge | Global per-home scaling | CNA lags + summaries,3,58136,6.907026962440818,10.604993083367708
+Ridge | Global per-home scaling | CNA lags + summaries,7,58136,7.178132113707653,11.039119535894066
+Ridge | Global shared scaling | CNA lags,1,58136,6.280184478773064,9.553867796780356
+Ridge | Global shared scaling | CNA lags,3,58136,6.738826242050762,10.30665042136252
+Ridge | Global shared scaling | CNA lags,7,58136,6.976642045079409,10.670872073138877
+Ridge | Global shared scaling | CNA lags + census/RN/LPN lags,1,58136,6.242112606036733,9.49407232249993
+Ridge | Global shared scaling | CNA lags + census/RN/LPN lags,3,58136,6.68788844697852,10.23892724671853
+Ridge | Global shared scaling | CNA lags + census/RN/LPN lags,7,58136,6.954727396943516,10.645946042624175
+Ridge | Global shared scaling | CNA lags + summaries,1,58136,6.279573655912728,9.559438054639276
+Ridge | Global shared scaling | CNA lags + summaries,3,58136,6.7385862662092615,10.312391015661731
+Ridge | Global shared scaling | CNA lags + summaries,7,58136,6.976562082727825,10.671243708057384
+Ridge | Local | CNA lags,1,58136,6.390282492501017,9.720674464375705
+Ridge | Local | CNA lags,3,58136,6.914913344636453,10.541819889565867
+Ridge | Local | CNA lags,7,58136,7.163273906366744,10.945077497276541
+Ridge | Local | CNA lags + census/RN/LPN lags,1,58136,7.022860126341557,10.500637342864483
+Ridge | Local | CNA lags + census/RN/LPN lags,3,58136,7.743204588309218,11.584292765476501
+Ridge | Local | CNA lags + census/RN/LPN lags,7,58136,8.319055979671598,12.485586210016129
+Ridge | Local | CNA lags + summaries,1,58136,6.414546897662563,9.78292434753482
+Ridge | Local | CNA lags + summaries,3,58136,6.958093793901311,10.641029616373373
+Ridge | Local | CNA lags + summaries,7,58136,7.254598676372012,11.206182789131258

@@ -1,0 +1,41 @@
+{
+  "design_lock_sha256": "1aba2f0ebc3a7218df371d9016b8274c216e0b71aa83884d99606213febf3996",
+  "written_utc": "2026-12-11T09:09:10+00:00",
+  "calibration_data": {
+    "file": "dataset/pbj_fl_2026q1.csv",
+    "sha256": "16d6392c440ffd7c91ccba505a230737bbdbae78ea6e21a60616a693f0d9c69f",
+    "homes_with_any_valid_q1_2026_day": 672,
+    "homes_all_q1_2026_days_valid": 672,
+    "invalid_or_missing_home_days_q1_2026": 360
+  },
+  "calibration_scored_pairs_per_horizon": [
+    56448,
+    56448,
+    56448
+  ],
+  "calibration_forecasts_sha256": "f2832d6db81d9ad48ecdfe96bc2b2cd903bd3c0b6ab2fccd5d60d02bd872278c",
+  "interval_halfwidths_sha256": "2e6993ebbce42d23a2e69dfbb1ed616345c61d1869723df6c9f3c1505c3143b0",
+  "homes_with_90pct_interval_by_horizon": {
+    "1": 672,
+    "3": 672,
+    "7": 672
+  },
+  "refit_runtime_seconds": {
+    "Persistence": 0.0,
+    "Seasonal naive": 0.0,
+    "Ridge | Local": 2.0,
+    "Ridge | Global shared scaling": 0.6,
+    "Ridge | Global per-home scaling": 0.4,
+    "RF | Local": 10.8,
+    "RF | Global shared scaling": 180.9,
+    "RF | Global per-home scaling": 20.7,
+    "MLP | Local": 45.6,
+    "MLP | Global shared scaling": 30.2,
+    "MLP | Global per-home scaling": 29.1,
+    "LSTM | Local": 221.0,
+    "LSTM | Global shared scaling": 329.7,
+    "LSTM | Global per-home scaling": 330.3
+  },
+  "test_data_opened": false,
+  "status": "locked; Apr-Jun 2026 not downloaded or read"
+}

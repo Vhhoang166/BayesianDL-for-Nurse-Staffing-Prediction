@@ -1,0 +1,62 @@
+{
+  "rule": "lowest pooled validation MAE averaged over 1, 3, 7 days",
+  "linear": "All sets",
+  "trees": "All sets",
+  "scores": {
+    "linear (Ridge)": {
+      "F0 lags": 6.665833804653258,
+      "F0 + rolling stats": 6.625398011567614,
+      "F0 + calendar": 6.633918014234898,
+      "F0 + frequency": 6.577753502143078,
+      "F0 + residents/RN/LPN": 6.628905470925488,
+      "F0 + home characteristics": 6.664640196998577,
+      "All sets": 6.509179815533863
+    },
+    "trees (mean of RF, XGBoost)": {
+      "F0 lags": 6.6074181995467764,
+      "F0 + rolling stats": 6.591667469047459,
+      "F0 + calendar": 6.541272520511596,
+      "F0 + frequency": 6.550809764884784,
+      "F0 + residents/RN/LPN": 6.58758956946882,
+      "F0 + home characteristics": 6.59362599577279,
+      "All sets": 6.477774813408382
+    }
+  },
+  "importance": {
+    "scaled_MAE_increase_when_block_shuffled": {
+      "lags": 0.19868,
+      "roll": 0.31163,
+      "cal": 0.0074,
+      "freq": 0.00704,
+      "ops": 0.00254,
+      "static": -5e-05
+    },
+    "baseline_scaled_MAE": 0.23562
+  },
+  "runtime_seconds": {
+    "Ridge__pooled__alpha=100.0__direct__F0_+_rolling_stats": 0.6,
+    "Ridge__pooled__alpha=100.0__direct__F0_+_calendar": 0.4,
+    "Ridge__pooled__alpha=100.0__direct__F0_+_frequency": 0.6,
+    "Ridge__pooled__alpha=100.0__direct__F0_+_residents-RN-LPN": 1.5,
+    "Ridge__pooled__alpha=100.0__direct__F0_+_home_characteristics": 0.4,
+    "Ridge__pooled__alpha=100.0__direct__All_sets": 1.9,
+    "Ridge__pooled-home__alpha=100.0__direct__F0_lags": 0.4,
+    "Ridge__pooled-home__alpha=100.0__direct__All_sets": 1.8,
+    "RF__pooled__min_samples_leaf=20,max_features=0.33__direct__F0_+_rolling_stats": 45.4,
+    "RF__pooled__min_samples_leaf=20,max_features=0.33__direct__F0_+_calendar": 32.0,
+    "RF__pooled__min_samples_leaf=20,max_features=0.33__direct__F0_+_frequency": 38.0,
+    "RF__pooled__min_samples_leaf=20,max_features=0.33__direct__F0_+_residents-RN-LPN": 113.1,
+    "RF__pooled__min_samples_leaf=20,max_features=0.33__direct__F0_+_home_characteristics": 36.8,
+    "RF__pooled__min_samples_leaf=20,max_features=0.33__direct__All_sets": 154.4,
+    "RF__pooled-home__min_samples_leaf=20,max_features=0.33__direct__F0_lags": 31.3,
+    "RF__pooled-home__min_samples_leaf=20,max_features=0.33__direct__All_sets": 164.3,
+    "XGBoost__pooled__n_estimators=200,max_depth=6__direct__F0_+_rolling_stats": 3.5,
+    "XGBoost__pooled__n_estimators=200,max_depth=6__direct__F0_+_calendar": 2.9,
+    "XGBoost__pooled__n_estimators=200,max_depth=6__direct__F0_+_frequency": 3.5,
+    "XGBoost__pooled__n_estimators=200,max_depth=6__direct__F0_+_residents-RN-LPN": 6.8,
+    "XGBoost__pooled__n_estimators=200,max_depth=6__direct__F0_+_home_characteristics": 3.0,
+    "XGBoost__pooled__n_estimators=200,max_depth=6__direct__All_sets": 9.5,
+    "XGBoost__pooled-home__n_estimators=200,max_depth=6__direct__F0_lags": 3.1,
+    "XGBoost__pooled-home__n_estimators=200,max_depth=6__direct__All_sets": 10.2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "GRU|local": 181.9,
+  "GRU|pooled": 194.8,
+  "CNN|local": 53.3,
+  "CNN|pooled": 559.9,
+  "Transformer|local": 183.2,
+  "Transformer|pooled": 254.6
+}

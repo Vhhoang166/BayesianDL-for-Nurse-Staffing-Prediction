@@ -1,0 +1,167 @@
+{
+  "rule": "lower pooled validation MAE averaged over 3 and 7 days",
+  "choice": {
+    "OLS|local": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.0653,
+        "direct": 7.1632
+      }
+    },
+    "OLS|pooled": {
+      "strategy": "direct",
+      "mean_MAE_3_7": {
+        "recursive": 6.8928,
+        "direct": 6.8587
+      }
+    },
+    "Ridge|local": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.0541,
+        "direct": 7.1452
+      }
+    },
+    "Ridge|pooled": {
+      "strategy": "direct",
+      "mean_MAE_3_7": {
+        "recursive": 6.8923,
+        "direct": 6.8585
+      }
+    },
+    "Lasso|local": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.0424,
+        "direct": 7.1291
+      }
+    },
+    "Lasso|pooled": {
+      "strategy": "direct",
+      "mean_MAE_3_7": {
+        "recursive": 6.888,
+        "direct": 6.8579
+      }
+    },
+    "ElasticNet|local": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.0491,
+        "direct": 7.1402
+      }
+    },
+    "ElasticNet|pooled": {
+      "strategy": "direct",
+      "mean_MAE_3_7": {
+        "recursive": 6.8895,
+        "direct": 6.8578
+      }
+    },
+    "CART|local": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.8483,
+        "direct": 7.8641
+      }
+    },
+    "CART|pooled": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.2061,
+        "direct": 7.2569
+      }
+    },
+    "Bagging|local": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.3888,
+        "direct": 7.4405
+      }
+    },
+    "Bagging|pooled": {
+      "strategy": "direct",
+      "mean_MAE_3_7": {
+        "recursive": 6.8444,
+        "direct": 6.8322
+      }
+    },
+    "RF|local": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.3778,
+        "direct": 7.4338
+      }
+    },
+    "RF|pooled": {
+      "strategy": "direct",
+      "mean_MAE_3_7": {
+        "recursive": 6.8241,
+        "direct": 6.7975
+      }
+    },
+    "ExtraTrees|local": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.3066,
+        "direct": 7.3763
+      }
+    },
+    "ExtraTrees|pooled": {
+      "strategy": "direct",
+      "mean_MAE_3_7": {
+        "recursive": 6.8253,
+        "direct": 6.8004
+      }
+    },
+    "HGB|local": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.6875,
+        "direct": 7.7483
+      }
+    },
+    "HGB|pooled": {
+      "strategy": "direct",
+      "mean_MAE_3_7": {
+        "recursive": 6.8344,
+        "direct": 6.8221
+      }
+    },
+    "XGBoost|local": {
+      "strategy": "recursive",
+      "mean_MAE_3_7": {
+        "recursive": 7.7049,
+        "direct": 7.8594
+      }
+    },
+    "XGBoost|pooled": {
+      "strategy": "direct",
+      "mean_MAE_3_7": {
+        "recursive": 6.8301,
+        "direct": 6.815
+      }
+    }
+  },
+  "runtime_seconds": {
+    "OLS__local__default__direct__F0_lags": 2.4,
+    "OLS__pooled__default__direct__F0_lags": 0.5,
+    "Ridge__local__alpha=10.0__direct__F0_lags": 0.6,
+    "Ridge__pooled__alpha=100.0__direct__F0_lags": 0.4,
+    "Lasso__local__alpha=0.01__direct__F0_lags": 0.5,
+    "Lasso__pooled__alpha=0.001__direct__F0_lags": 1.3,
+    "ElasticNet__local__alpha=0.01__direct__F0_lags": 0.5,
+    "ElasticNet__pooled__alpha=0.001__direct__F0_lags": 1.5,
+    "CART__local__min_samples_leaf=50__direct__F0_lags": 0.7,
+    "CART__pooled__min_samples_leaf=50__direct__F0_lags": 8.3,
+    "Bagging__local__min_samples_leaf=20__direct__F0_lags": 24.2,
+    "Bagging__pooled__min_samples_leaf=20__direct__F0_lags": 64.6,
+    "RF__local__min_samples_leaf=8,max_features=1.0__direct__F0_lags": 37.6,
+    "RF__pooled__min_samples_leaf=20,max_features=0.33__direct__F0_lags": 30.0,
+    "ExtraTrees__local__min_samples_leaf=8,max_features=1.0__direct__F0_lags": 16.3,
+    "ExtraTrees__pooled__min_samples_leaf=8,max_features=1.0__direct__F0_lags": 11.7,
+    "HGB__local__max_iter=100__direct__F0_lags": 20.3,
+    "HGB__pooled__max_iter=300__direct__F0_lags": 8.5,
+    "XGBoost__local__n_estimators=200,max_depth=3__direct__F0_lags": 24.8,
+    "XGBoost__pooled__n_estimators=200,max_depth=6__direct__F0_lags": 2.8
+  }
+}

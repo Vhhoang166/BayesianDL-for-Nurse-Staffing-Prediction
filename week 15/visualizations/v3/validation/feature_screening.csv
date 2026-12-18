@@ -1,0 +1,82 @@
+feature,group,meaning,spearman_with_target,permutation_importance,importance_rank,redundant_with,selected
+roll_mean7,Rolling statistics,average of the last 7 days,0.8276059328227184,0.18767981581817136,1,,True
+cna_lag0,Lags,CNA minutes per resident-day on the forecast day,0.7909029068111095,0.10659613929771423,2,,True
+roll_mean14,Rolling statistics,average of the last 14 days,0.8260414484466148,0.017889876007004517,3,roll_mean7,False
+cna_lag13,Lags,CNA minutes per resident-day 13 days before the forecast day,0.7708100873501316,0.017332466216363234,4,,True
+roll_mean28,Rolling statistics,average of the last 28 days,0.8179158899485885,0.006921439123470707,5,roll_mean7,False
+cna_lag1,Lags,CNA minutes per resident-day 1 day before the forecast day,0.7294831890344334,0.00687692948118343,6,,True
+dow_sin,Calendar,day of week of the target day (sine),0.12380498312280643,0.005577906898278954,7,,True
+freq7_cos,Frequency,strength/phase of the 7-day cycle in the last 28 days (cosine part),0.13567594453549928,0.004039872970688474,8,,True
+cna_lag6,Lags,CNA minutes per resident-day 6 days before the forecast day,0.77305037551858,0.0015688130417384483,9,,True
+cna_lag2,Lags,CNA minutes per resident-day 2 days before the forecast day,0.7034453949404945,0.0012040868666658895,10,,True
+cna_lag5,Lags,CNA minutes per resident-day 5 days before the forecast day,0.7392285646163966,0.001203564474072864,11,,True
+freq3.5_cos,Frequency,strength/phase of the 3.5-day cycle in the last 28 days (cosine part),0.04701064499403278,0.0011589338799954385,12,,True
+roll_min7,Rolling statistics,lowest day in the last 7 days,0.7335348760872198,0.0010970760679561802,13,,True
+roll_sd28,Rolling statistics,day-to-day spread (SD) over the last 28 days,0.4370881566813983,0.0009669451543162048,14,,True
+cna_lag3,Lags,CNA minutes per resident-day 3 days before the forecast day,0.698059996482453,0.0009646206319945209,15,,True
+rn_lag0,Other staff / residents,RN hours on the forecast day,0.2962981543595069,0.0009496497857391095,16,,True
+cna_lag11,Lags,CNA minutes per resident-day 11 days before the forecast day,0.6847827640966838,0.0009214535616501873,17,,True
+census_lag0,Other staff / residents,residents on the forecast day,-0.14225183697408825,0.0008785351538252809,18,,True
+cna_lag12,Lags,CNA minutes per resident-day 12 days before the forecast day,0.7224794793158382,0.0008166822641792748,19,,True
+freq7_sin,Frequency,strength/phase of the 7-day cycle in the last 28 days (sine part),-0.030596982485761835,0.0007087953880260955,20,,True
+cna_lag8,Lags,CNA minutes per resident-day 8 days before the forecast day,0.6990681195323808,0.0005992922495764071,21,,True
+rn_lag6,Other staff / residents,RN hours 6 days before the forecast day,0.30301758173719673,0.0005828302742220959,22,,True
+lpn_lag0,Other staff / residents,LPN hours on the forecast day,0.122640582743521,0.0005199629204185504,23,,False
+roll_max7,Rolling statistics,highest day in the last 7 days,0.7890364833206108,0.0004470413838670954,24,,False
+cna_lag7,Lags,CNA minutes per resident-day 7 days before the forecast day,0.7318599342200417,0.0003572340998904226,25,,False
+cna_lag4,Lags,CNA minutes per resident-day 4 days before the forecast day,0.7126352833200863,0.0003251020477726592,26,,False
+lpn_lag1,Other staff / residents,LPN hours 1 day before the forecast day,0.10957960381941959,0.0002764383917522317,27,,False
+roll_sd7,Rolling statistics,day-to-day spread (SD) over the last 7 days,0.39446358364917444,0.0002583756635301526,28,,False
+cna_lag9,Lags,CNA minutes per resident-day 9 days before the forecast day,0.6768067462951796,0.00021914733946997353,29,,False
+dow_cos,Calendar,day of week of the target day (cosine),-0.009499456957447265,0.00020838603131221692,30,,False
+rn_lag7,Other staff / residents,RN hours 7 days before the forecast day,0.2940659363200059,0.0002012338392968586,31,,False
+census_lag6,Other staff / residents,residents 6 days before the forecast day,-0.13370126818132586,0.0001771553016115072,32,census_lag0,False
+rn_lag12,Other staff / residents,RN hours 12 days before the forecast day,0.292297512060906,0.00017627784189949702,33,,False
+rn_lag5,Other staff / residents,RN hours 5 days before the forecast day,0.29479669045034573,0.0001516208641014575,34,,False
+census_lag7,Other staff / residents,residents 7 days before the forecast day,-0.13416387364356766,0.00014095488394551733,35,census_lag0,False
+census_lag2,Other staff / residents,residents 2 days before the forecast day,-0.1390595903365181,0.00013859129436698722,36,census_lag0,False
+freq3.5_sin,Frequency,strength/phase of the 3.5-day cycle in the last 28 days (sine part),-0.021652736964468133,0.00013814560057634484,37,,False
+census_lag5,Other staff / residents,residents 5 days before the forecast day,-0.1338836712438217,0.0001120247231251222,38,census_lag0,False
+census_lag13,Other staff / residents,residents 13 days before the forecast day,-0.1308133924351547,0.0001059890480592703,39,census_lag0,False
+lpn_lag6,Other staff / residents,LPN hours 6 days before the forecast day,0.12106156876836936,0.00010155393607029033,40,,False
+lpn_lag9,Other staff / residents,LPN hours 9 days before the forecast day,0.09608641413668595,0.00010100328176447977,41,,False
+lpn_lag3,Other staff / residents,LPN hours 3 days before the forecast day,0.09927766015213928,9.42821351125241e-05,42,,False
+census_lag1,Other staff / residents,residents 1 day before the forecast day,-0.14066559006679424,9.177218063095387e-05,43,census_lag0,False
+lpn_lag4,Other staff / residents,LPN hours 4 days before the forecast day,0.10414857130890763,8.766532273623191e-05,44,,False
+lpn_lag11,Other staff / residents,LPN hours 11 days before the forecast day,0.10239792037720942,8.28938221692684e-05,45,,False
+census_lag11,Other staff / residents,residents 11 days before the forecast day,-0.13146043665971868,7.755630782988836e-05,46,census_lag0,False
+rn_lag11,Other staff / residents,RN hours 11 days before the forecast day,0.2838450848486937,6.763314938492322e-05,47,,False
+lpn_lag12,Other staff / residents,LPN hours 12 days before the forecast day,0.11239387615334041,6.408985253860318e-05,48,,False
+rn_lag8,Other staff / residents,RN hours 8 days before the forecast day,0.283028464933106,6.0538266064299094e-05,49,,False
+rn_lag2,Other staff / residents,RN hours 2 days before the forecast day,0.2826022344927537,5.665861264520881e-05,50,,False
+rn_lag4,Other staff / residents,RN hours 4 days before the forecast day,0.286513094040306,5.55100147531055e-05,51,,False
+rn_lag1,Other staff / residents,RN hours 1 day before the forecast day,0.28502396485551235,4.835726321199737e-05,52,,False
+lpn_lag13,Other staff / residents,LPN hours 13 days before the forecast day,0.11972591701638938,4.733759439512486e-05,53,,False
+census_lag12,Other staff / residents,residents 12 days before the forecast day,-0.13064482746828177,4.3652688444325204e-05,54,census_lag0,False
+lpn_lag2,Other staff / residents,LPN hours 2 days before the forecast day,0.10106034190532388,4.316717476086455e-05,55,,False
+lpn_lag5,Other staff / residents,LPN hours 5 days before the forecast day,0.11415570215816942,3.866845245121634e-05,56,,False
+rn_lag10,Other staff / residents,RN hours 10 days before the forecast day,0.27827745032467754,3.4321976146880116e-05,57,,False
+lpn_lag10,Other staff / residents,LPN hours 10 days before the forecast day,0.09720208033167982,3.236334909449227e-05,58,,False
+weekend,Calendar,target day is Saturday or Sunday,-0.12927646561763956,2.558079526967146e-05,59,,False
+census_lag3,Other staff / residents,residents 3 days before the forecast day,-0.1371052129768571,2.4305356490654056e-05,60,census_lag0,False
+lpn_lag8,Other staff / residents,LPN hours 8 days before the forecast day,0.10156823684576352,2.3139828456660478e-05,61,,False
+lpn_lag7,Other staff / residents,LPN hours 7 days before the forecast day,0.1132870764050274,2.1763865680859047e-05,62,,False
+own_For profit,Home characteristics,for-profit ownership,-0.20812637863484867,1.6647004178406883e-05,63,,False
+rn_lag13,Other staff / residents,RN hours 13 days before the forecast day,0.2995966251280774,1.5667732421092984e-05,64,,False
+rating_z,Home characteristics,overall star rating (standardized),0.2731431094716551,1.3194321008325183e-05,65,,False
+census_lag4,Other staff / residents,residents 4 days before the forecast day,-0.1351789711500978,1.2319234385604894e-05,66,census_lag0,False
+census_lag9,Other staff / residents,residents 9 days before the forecast day,-0.13407675953583414,1.1466357525654244e-05,67,census_lag0,False
+rn_lag9,Other staff / residents,RN hours 9 days before the forecast day,0.2793082065713809,9.679477056064497e-06,68,,False
+urban,Home characteristics,county is metropolitan (RUCC 1-3),-0.015615033712758066,7.2200136320699215e-06,69,,False
+region_Central,Home characteristics,Central Florida,-0.1285853657928232,5.5582395665313795e-06,70,,False
+region_North,Home characteristics,North Florida,-0.04386844338838968,4.971378006229932e-06,71,,False
+own_Non profit,Home characteristics,non-profit ownership,0.14485368129638115,7.959216201762024e-07,72,,False
+rating_missing,Home characteristics,no overall star rating,0.01880844165515147,4.1778838385149914e-07,73,,False
+month_sin,Calendar,month of the target day (sine),-0.03126736306161356,0.0,74,,False
+month_cos,Calendar,month of the target day (cosine),-0.034311911828122536,-2.169405611762709e-06,75,,False
+holiday,Calendar,target day is a US federal holiday,0.00927024365893089,-5.238190756234884e-06,76,,False
+census_lag8,Other staff / residents,residents 8 days before the forecast day,-0.13461167331446,-1.3631077326945832e-05,77,census_lag0,False
+census_lag10,Other staff / residents,residents 10 days before the forecast day,-0.13267295647176952,-1.4725101370173984e-05,78,census_lag0,False
+rn_lag3,Other staff / residents,RN hours 3 days before the forecast day,0.28155808655066333,-2.4862871236856304e-05,79,,False
+cna_lag10,Lags,CNA minutes per resident-day 10 days before the forecast day,0.6704516145267748,-3.353747476303459e-05,80,,False
+beds_z,Home characteristics,certified beds (standardized),-0.10907033253269477,-7.641338190690165e-05,81,,False

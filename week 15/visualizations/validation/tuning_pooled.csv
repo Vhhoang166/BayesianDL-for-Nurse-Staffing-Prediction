@@ -1,0 +1,97 @@
+method,horizon,n,MAE,RMSE
+Persistence,1,58136,7.765629822166093,11.820388355643043
+Persistence,3,58136,9.433625579410029,14.285047244379596
+Persistence,7,58136,8.398552695916237,12.85301336517975
+"RF | Global per-home scaling | min_samples_leaf=20,max_features=0.33",1,58136,6.308689454380308,9.751725558782166
+"RF | Global per-home scaling | min_samples_leaf=20,max_features=0.33",3,58136,6.7895496645539986,10.483956164100034
+"RF | Global per-home scaling | min_samples_leaf=20,max_features=0.33",7,58136,7.0297933667922505,10.8696157270251
+"RF | Global per-home scaling | min_samples_leaf=20,max_features=1.0",1,58136,6.313209281060897,9.742328892162712
+"RF | Global per-home scaling | min_samples_leaf=20,max_features=1.0",3,58136,6.816146507179119,10.51341384640272
+"RF | Global per-home scaling | min_samples_leaf=20,max_features=1.0",7,58136,7.053119764847578,10.875542536220287
+"RF | Global per-home scaling | min_samples_leaf=3,max_features=0.33",1,58136,6.3151782088465565,9.743769534526301
+"RF | Global per-home scaling | min_samples_leaf=3,max_features=0.33",3,58136,6.814729265957157,10.512211318851413
+"RF | Global per-home scaling | min_samples_leaf=3,max_features=0.33",7,58136,7.064832655782631,10.938730436844528
+"RF | Global per-home scaling | min_samples_leaf=3,max_features=1.0",1,58136,6.340456368783494,9.758587386643296
+"RF | Global per-home scaling | min_samples_leaf=3,max_features=1.0",3,58136,6.846114988526191,10.557364407048956
+"RF | Global per-home scaling | min_samples_leaf=3,max_features=1.0",7,58136,7.106621810124066,10.977143275320035
+"RF | Global per-home scaling | min_samples_leaf=8,max_features=0.33",1,58136,6.290709502715455,9.713936408709584
+"RF | Global per-home scaling | min_samples_leaf=8,max_features=0.33",3,58136,6.786892178118404,10.47530590912253
+"RF | Global per-home scaling | min_samples_leaf=8,max_features=0.33",7,58136,7.033320098927886,10.872913941155456
+"RF | Global per-home scaling | min_samples_leaf=8,max_features=1.0",1,58136,6.319614818826948,9.744035824824866
+"RF | Global per-home scaling | min_samples_leaf=8,max_features=1.0",3,58136,6.8309871940662985,10.531262302454289
+"RF | Global per-home scaling | min_samples_leaf=8,max_features=1.0",7,58136,7.07478471868761,10.922923773612446
+"RF | Global shared scaling | min_samples_leaf=20,max_features=0.33",1,58136,6.200750935886357,9.545287017257968
+"RF | Global shared scaling | min_samples_leaf=20,max_features=0.33",3,58136,6.687542727938281,10.281306702919144
+"RF | Global shared scaling | min_samples_leaf=20,max_features=0.33",7,58136,6.953094476575904,10.681030288662145
+"RF | Global shared scaling | min_samples_leaf=20,max_features=1.0",1,58136,6.222237764731591,9.572785824464328
+"RF | Global shared scaling | min_samples_leaf=20,max_features=1.0",3,58136,6.713581832028072,10.309674769951993
+"RF | Global shared scaling | min_samples_leaf=20,max_features=1.0",7,58136,6.967612494493708,10.696900214339221
+"RF | Global shared scaling | min_samples_leaf=3,max_features=0.33",1,58136,6.2270670753748725,9.564947975232469
+"RF | Global shared scaling | min_samples_leaf=3,max_features=0.33",3,58136,6.705334719368514,10.288804409644786
+"RF | Global shared scaling | min_samples_leaf=3,max_features=0.33",7,58136,6.971390062033483,10.691167115181395
+"RF | Global shared scaling | min_samples_leaf=3,max_features=1.0",1,58136,6.268515464022012,9.613690726324316
+"RF | Global shared scaling | min_samples_leaf=3,max_features=1.0",3,58136,6.7560604566861695,10.346739274102523
+"RF | Global shared scaling | min_samples_leaf=3,max_features=1.0",7,58136,6.993397513678764,10.728076374665376
+"RF | Global shared scaling | min_samples_leaf=8,max_features=0.33",1,58136,6.211339820182805,9.547106233827389
+"RF | Global shared scaling | min_samples_leaf=8,max_features=0.33",3,58136,6.690200883609708,10.270175384243933
+"RF | Global shared scaling | min_samples_leaf=8,max_features=0.33",7,58136,6.9567616092736095,10.681636111254583
+"RF | Global shared scaling | min_samples_leaf=8,max_features=1.0",1,58136,6.243915782838982,9.596192627506994
+"RF | Global shared scaling | min_samples_leaf=8,max_features=1.0",3,58136,6.730175277342361,10.321994916847169
+"RF | Global shared scaling | min_samples_leaf=8,max_features=1.0",7,58136,6.977359139293653,10.71067192513165
+"RF | Local | min_samples_leaf=20,max_features=0.33",1,58136,6.994460361215702,10.894050408209852
+"RF | Local | min_samples_leaf=20,max_features=0.33",3,58136,7.290545829884608,11.278153601469931
+"RF | Local | min_samples_leaf=20,max_features=0.33",7,58136,7.456948601941119,11.5175096124712
+"RF | Local | min_samples_leaf=20,max_features=1.0",1,58136,6.873131310770013,10.683731510031803
+"RF | Local | min_samples_leaf=20,max_features=1.0",3,58136,7.2751876065882835,11.242388420360154
+"RF | Local | min_samples_leaf=20,max_features=1.0",7,58136,7.470504235252179,11.507169048251436
+"RF | Local | min_samples_leaf=3,max_features=0.33",1,58136,6.8487709900515625,10.648208550042419
+"RF | Local | min_samples_leaf=3,max_features=0.33",3,58136,7.274375584976674,11.250946064739379
+"RF | Local | min_samples_leaf=3,max_features=0.33",7,58136,7.479234625979116,11.51427008085818
+"RF | Local | min_samples_leaf=3,max_features=1.0",1,58136,6.8603512291277875,10.637118166614078
+"RF | Local | min_samples_leaf=3,max_features=1.0",3,58136,7.338962145017462,11.319118755131477
+"RF | Local | min_samples_leaf=3,max_features=1.0",7,58136,7.559966700522529,11.606646081319859
+"RF | Local | min_samples_leaf=8,max_features=0.33",1,58136,6.842100673313103,10.63161786075695
+"RF | Local | min_samples_leaf=8,max_features=0.33",3,58136,7.229747194254434,11.170323465917816
+"RF | Local | min_samples_leaf=8,max_features=0.33",7,58136,7.433076686053514,11.445117163318493
+"RF | Local | min_samples_leaf=8,max_features=1.0",1,58136,6.790812863049738,10.52506715207775
+"RF | Local | min_samples_leaf=8,max_features=1.0",3,58136,7.252092375136257,11.18363674816473
+"RF | Local | min_samples_leaf=8,max_features=1.0",7,58136,7.474309748233475,11.492584701179668
+Ridge | Global per-home scaling | alpha=0.1,1,58136,6.372044553811279,9.713579159808281
+Ridge | Global per-home scaling | alpha=0.1,3,58136,6.912388020727362,10.605058470766219
+Ridge | Global per-home scaling | alpha=0.1,7,58136,7.1953759961869785,11.06209277193579
+Ridge | Global per-home scaling | alpha=1.0,1,58136,6.372046365562953,9.71358216077264
+Ridge | Global per-home scaling | alpha=1.0,3,58136,6.912389584279815,10.60506110011096
+Ridge | Global per-home scaling | alpha=1.0,7,58136,7.195377771665125,11.062095851283463
+Ridge | Global per-home scaling | alpha=10.0,1,58136,6.372064482408144,9.713612172693312
+Ridge | Global per-home scaling | alpha=10.0,3,58136,6.912405219523674,10.605087395237767
+Ridge | Global per-home scaling | alpha=10.0,7,58136,7.195395526084393,11.062126646076319
+Ridge | Global per-home scaling | alpha=100.0,1,58136,6.3722458474545505,9.713912519248444
+Ridge | Global per-home scaling | alpha=100.0,3,58136,6.912561653975467,10.605350514192615
+Ridge | Global per-home scaling | alpha=100.0,7,58136,7.195573119876225,11.062434725401713
+Ridge | Global shared scaling | alpha=0.1,1,58136,6.28044006014202,9.554273661017096
+Ridge | Global shared scaling | alpha=0.1,3,58136,6.770301846644365,10.35305830833815
+Ridge | Global shared scaling | alpha=0.1,7,58136,7.0137667567112985,10.727230442636607
+Ridge | Global shared scaling | alpha=1.0,1,58136,6.2804376965804,9.554269894793109
+Ridge | Global shared scaling | alpha=1.0,3,58136,6.770296281501582,10.353050082136232
+Ridge | Global shared scaling | alpha=1.0,7,58136,7.01376363826946,10.727224007542537
+Ridge | Global shared scaling | alpha=10.0,1,58136,6.2804141218200495,9.554232343200365
+Ridge | Global shared scaling | alpha=10.0,3,58136,6.770240671240183,10.352967921300689
+Ridge | Global shared scaling | alpha=10.0,7,58136,7.013732477311397,10.727159742969885
+Ridge | Global shared scaling | alpha=100.0,1,58136,6.280184475004582,9.55386780512291
+Ridge | Global shared scaling | alpha=100.0,3,58136,6.76969033604849,10.352156365737192
+Ridge | Global shared scaling | alpha=100.0,7,58136,7.013425715901951,10.726525673934546
+Ridge | Local | alpha=0.1,1,58136,6.4046941251198914,9.741339414229762
+Ridge | Local | alpha=0.1,3,58136,6.928606058954033,10.568454583949732
+Ridge | Local | alpha=0.1,7,58136,7.17005419001573,10.972436313532235
+Ridge | Local | alpha=1.0,1,58136,6.402662323344218,9.738383278421805
+Ridge | Local | alpha=1.0,3,58136,6.926899969107904,10.56483831829807
+Ridge | Local | alpha=1.0,7,58136,7.169114575952386,10.969103979380444
+Ridge | Local | alpha=10.0,1,58136,6.3902824630355655,9.72067445306239
+Ridge | Local | alpha=10.0,3,58136,6.914913363853647,10.541819886766342
+Ridge | Local | alpha=10.0,7,58136,7.163273911767928,10.945077504992478
+Ridge | Local | alpha=100.0,1,58136,6.450471166742978,9.819892893619183
+Ridge | Local | alpha=100.0,3,58136,6.942257489519255,10.578235151341845
+Ridge | Local | alpha=100.0,7,58136,7.204968028329195,10.980577161385911
+Seasonal naive,1,58136,8.398552695916237,12.85301336517975
+Seasonal naive,3,58136,8.398552695916237,12.85301336517975
+Seasonal naive,7,58136,8.398552695916237,12.85301336517975

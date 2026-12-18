@@ -1,0 +1,55 @@
+{
+  "rule": "lower pooled validation MAE averaged over H3 and H7",
+  "choice": {
+    "Ridge | Local": {
+      "strategy": "recursive",
+      "mean_MAE_H3_H7": {
+        "recursive": 7.0391,
+        "direct": 7.1152
+      }
+    },
+    "Ridge | Global shared scaling": {
+      "strategy": "direct",
+      "mean_MAE_H3_H7": {
+        "recursive": 6.8916,
+        "direct": 6.8577
+      }
+    },
+    "Ridge | Global per-home scaling": {
+      "strategy": "recursive",
+      "mean_MAE_H3_H7": {
+        "recursive": 7.0539,
+        "direct": 7.0851
+      }
+    },
+    "RF | Local": {
+      "strategy": "recursive",
+      "mean_MAE_H3_H7": {
+        "recursive": 7.3314,
+        "direct": 7.4114
+      }
+    },
+    "RF | Global shared scaling": {
+      "strategy": "direct",
+      "mean_MAE_H3_H7": {
+        "recursive": 6.8203,
+        "direct": 6.7958
+      }
+    },
+    "RF | Global per-home scaling": {
+      "strategy": "recursive",
+      "mean_MAE_H3_H7": {
+        "recursive": 6.9101,
+        "direct": 7.0339
+      }
+    }
+  },
+  "runtime_seconds": {
+    "Ridge | Local": 2.4,
+    "Ridge | Global shared scaling": 0.2,
+    "Ridge | Global per-home scaling": 0.1,
+    "RF | Local": 26.8,
+    "RF | Global shared scaling": 33.2,
+    "RF | Global per-home scaling": 37.1
+  }
+}

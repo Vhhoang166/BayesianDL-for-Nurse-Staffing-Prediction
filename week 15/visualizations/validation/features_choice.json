@@ -1,0 +1,78 @@
+{
+  "rule": "lowest pooled validation MAE averaged over H1, H3, H7",
+  "scored_pairs_per_horizon": [
+    58136,
+    58136,
+    58136
+  ],
+  "choice": {
+    "Ridge | Local": {
+      "features": "CNA lags",
+      "strategy": "recursive",
+      "mean_MAE": {
+        "CNA lags": 6.8228,
+        "CNA lags + summaries": 6.8757,
+        "CNA lags + census/RN/LPN lags": 7.695
+      }
+    },
+    "Ridge | Global shared scaling": {
+      "features": "CNA lags + census/RN/LPN lags",
+      "strategy": "direct",
+      "mean_MAE": {
+        "CNA lags": 6.6652,
+        "CNA lags + summaries": 6.6649,
+        "CNA lags + census/RN/LPN lags": 6.6282
+      }
+    },
+    "Ridge | Global per-home scaling": {
+      "features": "CNA lags + census/RN/LPN lags",
+      "strategy": "recursive",
+      "mean_MAE": {
+        "CNA lags": 6.8266,
+        "CNA lags + summaries": 6.8181,
+        "CNA lags + census/RN/LPN lags": 6.7881
+      }
+    },
+    "RF | Local": {
+      "features": "CNA lags",
+      "strategy": "recursive",
+      "mean_MAE": {
+        "CNA lags": 7.1683,
+        "CNA lags + summaries": 7.1794,
+        "CNA lags + census/RN/LPN lags": 7.4408
+      }
+    },
+    "RF | Global shared scaling": {
+      "features": "CNA lags + census/RN/LPN lags",
+      "strategy": "direct",
+      "mean_MAE": {
+        "CNA lags": 6.5975,
+        "CNA lags + summaries": 6.6075,
+        "CNA lags + census/RN/LPN lags": 6.5857
+      }
+    },
+    "RF | Global per-home scaling": {
+      "features": "CNA lags",
+      "strategy": "recursive",
+      "mean_MAE": {
+        "CNA lags": 6.7036,
+        "CNA lags + summaries": 6.7051,
+        "CNA lags + census/RN/LPN lags": 6.7553
+      }
+    }
+  },
+  "runtime_seconds": {
+    "Ridge | Local | CNA lags + summaries": 1.9,
+    "Ridge | Local | CNA lags + census/RN/LPN lags": 0.4,
+    "Ridge | Global shared scaling | CNA lags + summaries": 0.2,
+    "Ridge | Global shared scaling | CNA lags + census/RN/LPN lags": 0.5,
+    "Ridge | Global per-home scaling | CNA lags + summaries": 0.2,
+    "Ridge | Global per-home scaling | CNA lags + census/RN/LPN lags": 0.4,
+    "RF | Local | CNA lags + summaries": 12.1,
+    "RF | Local | CNA lags + census/RN/LPN lags": 17.3,
+    "RF | Global shared scaling | CNA lags + summaries": 45.1,
+    "RF | Global shared scaling | CNA lags + census/RN/LPN lags": 127.2,
+    "RF | Global per-home scaling | CNA lags + summaries": 24.2,
+    "RF | Global per-home scaling | CNA lags + census/RN/LPN lags": 57.3
+  }
+}

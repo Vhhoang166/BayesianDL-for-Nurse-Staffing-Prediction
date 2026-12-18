@@ -1,0 +1,394 @@
+{
+  "written_utc": "2026-12-12T06:57:36+00:00",
+  "cohort_sha256": "1dff3a8ad929de7ee3442e80c648b4981ce279f2b76d9e644d9494f19d9d3b00",
+  "validation_choice_files": {
+    "tuned.json": "6f4cbda1e9efe72f67d17f45132633b012bf5e9a5fc520eaa6a8055d382e59f1",
+    "strategy.json": "96cd3a6040776b8a741db37e50d5067b6bf9a9e41aa8a66c61899f794ff68266",
+    "features.json": "fa39a1223d3fe6ea45e8fd6eff91b0c1740395d1804106db6e895bb774d337d8"
+  },
+  "n_candidates": 39,
+  "candidates": {
+    "Persistence": {
+      "kind": "baseline",
+      "family": "Baseline",
+      "scope": "per home"
+    },
+    "Seasonal naive": {
+      "kind": "baseline",
+      "family": "Baseline",
+      "scope": "per home"
+    },
+    "Moving average (7 days)": {
+      "kind": "baseline",
+      "family": "Baseline",
+      "scope": "per home"
+    },
+    "ARIMA": {
+      "kind": "ts",
+      "family": "Statistical",
+      "scope": "local"
+    },
+    "SARIMA": {
+      "kind": "ts",
+      "family": "Statistical",
+      "scope": "local"
+    },
+    "ETS": {
+      "kind": "ts",
+      "family": "Statistical",
+      "scope": "local"
+    },
+    "OLS | local": {
+      "kind": "ml",
+      "family": "Linear",
+      "model": "OLS",
+      "scope": "local",
+      "params": {},
+      "strategy": "recursive",
+      "features": "F0 lags"
+    },
+    "OLS | pooled": {
+      "kind": "ml",
+      "family": "Linear",
+      "model": "OLS",
+      "scope": "pooled",
+      "params": {},
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "Ridge | local": {
+      "kind": "ml",
+      "family": "Linear",
+      "model": "Ridge",
+      "scope": "local",
+      "params": {
+        "alpha": 10.0
+      },
+      "strategy": "recursive",
+      "features": "F0 lags"
+    },
+    "Ridge | pooled": {
+      "kind": "ml",
+      "family": "Linear",
+      "model": "Ridge",
+      "scope": "pooled",
+      "params": {
+        "alpha": 100.0
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "Ridge | pooled, per-home scaling": {
+      "kind": "ml",
+      "family": "Linear",
+      "model": "Ridge",
+      "scope": "pooled-home",
+      "params": {
+        "alpha": 100.0
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "Lasso | local": {
+      "kind": "ml",
+      "family": "Linear",
+      "model": "Lasso",
+      "scope": "local",
+      "params": {
+        "alpha": 0.01
+      },
+      "strategy": "recursive",
+      "features": "F0 lags"
+    },
+    "Lasso | pooled": {
+      "kind": "ml",
+      "family": "Linear",
+      "model": "Lasso",
+      "scope": "pooled",
+      "params": {
+        "alpha": 0.001
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "ElasticNet | local": {
+      "kind": "ml",
+      "family": "Linear",
+      "model": "ElasticNet",
+      "scope": "local",
+      "params": {
+        "alpha": 0.01
+      },
+      "strategy": "recursive",
+      "features": "F0 lags"
+    },
+    "ElasticNet | pooled": {
+      "kind": "ml",
+      "family": "Linear",
+      "model": "ElasticNet",
+      "scope": "pooled",
+      "params": {
+        "alpha": 0.001
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "CART | local": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "CART",
+      "scope": "local",
+      "params": {
+        "min_samples_leaf": 50
+      },
+      "strategy": "recursive",
+      "features": "F0 lags"
+    },
+    "CART | pooled": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "CART",
+      "scope": "pooled",
+      "params": {
+        "min_samples_leaf": 50
+      },
+      "strategy": "recursive",
+      "features": "All sets"
+    },
+    "Bagging | local": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "Bagging",
+      "scope": "local",
+      "params": {
+        "min_samples_leaf": 20
+      },
+      "strategy": "recursive",
+      "features": "F0 lags"
+    },
+    "Bagging | pooled": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "Bagging",
+      "scope": "pooled",
+      "params": {
+        "min_samples_leaf": 20
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "RF | local": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "RF",
+      "scope": "local",
+      "params": {
+        "min_samples_leaf": 8,
+        "max_features": 1.0
+      },
+      "strategy": "recursive",
+      "features": "F0 lags"
+    },
+    "RF | pooled": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "RF",
+      "scope": "pooled",
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": 0.33
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "RF | pooled, per-home scaling": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "RF",
+      "scope": "pooled-home",
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": 0.33
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "ExtraTrees | local": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "ExtraTrees",
+      "scope": "local",
+      "params": {
+        "min_samples_leaf": 8,
+        "max_features": 1.0
+      },
+      "strategy": "recursive",
+      "features": "F0 lags"
+    },
+    "ExtraTrees | pooled": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "ExtraTrees",
+      "scope": "pooled",
+      "params": {
+        "min_samples_leaf": 8,
+        "max_features": 1.0
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "HGB | local": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "HGB",
+      "scope": "local",
+      "params": {
+        "max_iter": 100
+      },
+      "strategy": "recursive",
+      "features": "F0 lags"
+    },
+    "HGB | pooled": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "HGB",
+      "scope": "pooled",
+      "params": {
+        "max_iter": 300
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "XGBoost | local": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "XGBoost",
+      "scope": "local",
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 3
+      },
+      "strategy": "recursive",
+      "features": "F0 lags"
+    },
+    "XGBoost | pooled": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "XGBoost",
+      "scope": "pooled",
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 6
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "XGBoost | pooled, per-home scaling": {
+      "kind": "ml",
+      "family": "Tree/ensemble",
+      "model": "XGBoost",
+      "scope": "pooled-home",
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 6
+      },
+      "strategy": "direct",
+      "features": "All sets"
+    },
+    "MLP | local": {
+      "kind": "nn",
+      "family": "Neural network",
+      "model": "MLP",
+      "scope": "local",
+      "strategy": "recursive",
+      "features": "F0 lags (14-day window)"
+    },
+    "MLP | pooled": {
+      "kind": "nn",
+      "family": "Neural network",
+      "model": "MLP",
+      "scope": "pooled",
+      "strategy": "recursive",
+      "features": "F0 lags (14-day window)"
+    },
+    "LSTM | local": {
+      "kind": "nn",
+      "family": "Neural network",
+      "model": "LSTM",
+      "scope": "local",
+      "strategy": "recursive",
+      "features": "F0 lags (14-day window)"
+    },
+    "LSTM | pooled": {
+      "kind": "nn",
+      "family": "Neural network",
+      "model": "LSTM",
+      "scope": "pooled",
+      "strategy": "recursive",
+      "features": "F0 lags (14-day window)"
+    },
+    "GRU | local": {
+      "kind": "nn",
+      "family": "Neural network",
+      "model": "GRU",
+      "scope": "local",
+      "strategy": "recursive",
+      "features": "F0 lags (14-day window)"
+    },
+    "GRU | pooled": {
+      "kind": "nn",
+      "family": "Neural network",
+      "model": "GRU",
+      "scope": "pooled",
+      "strategy": "recursive",
+      "features": "F0 lags (14-day window)"
+    },
+    "CNN | local": {
+      "kind": "nn",
+      "family": "Neural network",
+      "model": "CNN",
+      "scope": "local",
+      "strategy": "recursive",
+      "features": "F0 lags (14-day window)"
+    },
+    "CNN | pooled": {
+      "kind": "nn",
+      "family": "Neural network",
+      "model": "CNN",
+      "scope": "pooled",
+      "strategy": "recursive",
+      "features": "F0 lags (14-day window)"
+    },
+    "Transformer | local": {
+      "kind": "nn",
+      "family": "Neural network",
+      "model": "Transformer",
+      "scope": "local",
+      "strategy": "recursive",
+      "features": "F0 lags (14-day window)"
+    },
+    "Transformer | pooled": {
+      "kind": "nn",
+      "family": "Neural network",
+      "model": "Transformer",
+      "scope": "pooled",
+      "strategy": "recursive",
+      "features": "F0 lags (14-day window)"
+    }
+  },
+  "fit_end": "2025-12-31",
+  "origins": [
+    "2025-12-31",
+    "2026-06-29"
+  ],
+  "period_1_targets": [
+    "2026-01-07",
+    "2026-03-31"
+  ],
+  "period_2_targets": [
+    "2026-04-07",
+    "2026-06-30"
+  ],
+  "intervals": "split conformal from period-1 absolute errors per home x horizon x candidate; levels 0.80/0.90/0.95; k = ceil((n+1) level); lower bound >= 0; at least 60 errors",
+  "note": "Apr-Jun 2026 was opened once before for 14 Week 15 models."
+}

@@ -1,0 +1,10 @@
+{
+  "lock_sha256": "0b9f6b35605e2c6d664168ae001f61881ae7d98cea86e7800f2af2c9fd5737e4",
+  "test_data_sha256": "daf8f87fea45b7a105256313c3814fc271c1d3cb288a19a27220ce33d6f523fd",
+  "scored_pairs_per_horizon": [
+    57323,
+    57315,
+    57299
+  ],
+  "homes_with_min_days": 675
+}

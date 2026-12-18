@@ -1,0 +1,80 @@
+{
+ "rule": "rank by permutation importance (pooled XGBoost, fit Jan-Jun 2025, hold-out Jul-Sep 2025); drop features with |Spearman| > 0.95 to a higher-ranked kept feature; smallest top-k within 0.5% of all-feature hold-out MAE",
+ "pool_size": 81,
+ "after_redundancy_filter": 66,
+ "k_selected": 20,
+ "holdout_scaled_MAE_by_k": {
+  "5": 0.24019,
+  "10": 0.23722,
+  "15": 0.237,
+  "20": 0.23643,
+  "30": 0.23605,
+  "40": 0.23599,
+  "66": 0.23599
+ },
+ "holdout_scaled_MAE_all": 0.23562,
+ "selected_features": [
+  "roll_mean7",
+  "cna_lag0",
+  "cna_lag13",
+  "cna_lag1",
+  "dow_sin",
+  "freq7_cos",
+  "cna_lag6",
+  "cna_lag2",
+  "cna_lag5",
+  "freq3.5_cos",
+  "roll_min7",
+  "roll_sd28",
+  "cna_lag3",
+  "rn_lag0",
+  "cna_lag11",
+  "census_lag0",
+  "cna_lag12",
+  "freq7_sin",
+  "cna_lag8",
+  "rn_lag6"
+ ],
+ "selected_by_group": {
+  "Rolling statistics": 3,
+  "Lags": 10,
+  "Calendar": 1,
+  "Frequency": 3,
+  "Other staff / residents": 3,
+  "Home characteristics": 0
+ },
+ "pool_by_group": {
+  "Rolling statistics": 7,
+  "Lags": 14,
+  "Calendar": 6,
+  "Frequency": 4,
+  "Other staff / residents": 42,
+  "Home characteristics": 8
+ },
+ "validation_MAE": {
+  "XGBoost pooled | All 81 features": {
+   "1": 6.077,
+   "3": 6.5202,
+   "7": 6.8188,
+   "mean": 6.472
+  },
+  "XGBoost pooled | Screened subset (20)": {
+   "1": 6.0889,
+   "3": 6.5348,
+   "7": 6.9481,
+   "mean": 6.524
+  },
+  "Ridge pooled | All 81 features": {
+   "1": 6.1367,
+   "3": 6.557,
+   "7": 6.8338,
+   "mean": 6.5092
+  },
+  "Ridge pooled | Screened subset (20)": {
+   "1": 6.1666,
+   "3": 6.6119,
+   "7": 7.0228,
+   "mean": 6.6004
+  }
+ }
+}

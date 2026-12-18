@@ -1,0 +1,77 @@
+grouping,group,homes,task,best,second,third,best value,gap 2nd,gap 3rd,best family,local best
+size_group,<=100 beds,165,1-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,8.321603483518706,0.17178094994105209,0.17445833076586048,Foundation model,ETS
+size_group,<=100 beds,165,7-day point (MAE),Chronos-Bolt (zero-shot),Ridge | pooled,OLS | pooled,9.719921923473944,0.020394155436447292,0.021479816915785932,Foundation model,ETS
+size_group,<=100 beds,163,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),Ridge | pooled,OLS | pooled,48.92292442347527,1.5980947121334594,1.6380318024208549,Foundation model,ETS
+size_group,<=100 beds,163,7-day 90% interval (Winkler),Ridge | pooled,OLS | pooled,ElasticNet | pooled,60.84532372376741,0.03533271396565141,0.09927941283483932,Linear,ETS
+size_group,101-120 beds,323,1-day point (MAE),Chronos-Bolt (zero-shot),HGB | pooled,XGBoost | pooled,5.466809779462394,0.022018847715413514,0.025291168523588148,Foundation model,ETS
+size_group,101-120 beds,323,7-day point (MAE),Chronos-Bolt (zero-shot),XGBoost | pooled,HGB | pooled,6.1158471200755,0.0025134552884704675,0.00945598446810969,Foundation model,ETS
+size_group,101-120 beds,321,1-day 90% interval (Winkler),HGB | pooled,XGBoost | pooled,RF | pooled,31.32280746628,0.03490475372743518,0.12606234398620586,Tree/ensemble,ETS
+size_group,101-120 beds,321,7-day 90% interval (Winkler),OLS | pooled,Ridge | pooled,HGB | pooled,35.958917654306006,0.0049006283817476515,0.1336170221019799,Linear,ETS
+size_group,>120 beds,187,1-day point (MAE),Chronos-Bolt (zero-shot),Ridge | pooled,OLS | pooled,4.85743076742384,0.19686749189559372,0.1981473308774735,Foundation model,ETS
+size_group,>120 beds,187,7-day point (MAE),Chronos-Bolt (zero-shot),ETS,OLS | pooled,5.657735180658087,0.21796988769576586,0.22145886617762045,Foundation model,ETS
+size_group,>120 beds,187,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),GRU | pooled,ETS,28.099591475945974,1.7356205483463256,2.0315575148607117,Foundation model,ETS
+size_group,>120 beds,187,7-day 90% interval (Winkler),Chronos-Bolt (zero-shot),ETS,GRU | pooled,35.64122469496665,1.3423473273980946,1.9141367264024822,Foundation model,ETS
+ownership,For profit,535,1-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,5.711437109109985,0.0803492593744144,0.08241420561063162,Foundation model,ETS
+ownership,For profit,535,7-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,6.440953497192839,0.007439264371322807,0.010664732990664838,Foundation model,ETS
+ownership,For profit,531,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,33.33881999002133,0.3727048371805495,0.4123322166321657,Foundation model,ETS
+ownership,For profit,531,7-day 90% interval (Winkler),Ridge | pooled,OLS | pooled,ElasticNet | pooled,38.999142676054596,0.0016406472810430728,0.09544924141092537,Linear,ETS
+ownership,Non profit,123,1-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,6.724914942922931,0.18540402005443646,0.18587285455546976,Foundation model,ETS
+ownership,Non profit,123,7-day point (MAE),Chronos-Bolt (zero-shot),ElasticNet | pooled,OLS | pooled,7.914057781969476,0.17746871136468112,0.18048341145765345,Foundation model,ETS
+ownership,Non profit,123,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),ETS,ElasticNet | pooled,37.969095918203536,1.016713931458682,1.3295874404307568,Foundation model,ETS
+ownership,Non profit,123,7-day 90% interval (Winkler),Chronos-Bolt (zero-shot),ETS,Ridge | pooled,46.56807545200894,1.3696351131450442,2.2126499349441175,Foundation model,ETS
+ownership,Government,17,1-day point (MAE),Chronos-Bolt (zero-shot),GRU | pooled,ETS,9.562448504635533,1.0000655426374045,1.0963963361226945,Foundation model,ETS
+ownership,Government,17,7-day point (MAE),Chronos-Bolt (zero-shot),ETS,GRU | pooled,12.655611291585583,0.5371201626050244,0.688768000822078,Foundation model,ETS
+ownership,Government,17,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),GRU | pooled,Transformer | pooled,59.537758455263194,6.328512588177354,11.29643231538521,Foundation model,ETS
+ownership,Government,17,7-day 90% interval (Winkler),Chronos-Bolt (zero-shot),GRU | pooled,ETS,98.29396790499834,3.1418467579445206,7.039320945725294,Foundation model,ETS
+quality,Low (1-2 stars),234,1-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,5.354198032465602,0.1031468598578531,0.10326973960159513,Foundation model,ETS
+quality,Low (1-2 stars),234,7-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,6.050445803495274,0.05877565070820445,0.06041713223088685,Foundation model,ETS
+quality,Low (1-2 stars),232,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),Ridge | pooled,OLS | pooled,31.267852925511512,0.5573011581499756,0.5584741506167248,Foundation model,ETS
+quality,Low (1-2 stars),232,7-day 90% interval (Winkler),Chronos-Bolt (zero-shot),ETS,Ridge | pooled,37.32177566181766,0.6977200680428624,0.7808917340781392,Foundation model,ETS
+quality,Medium (3 stars),149,1-day point (MAE),Chronos-Bolt (zero-shot),Bagging | pooled,XGBoost | pooled,5.620106736476988,0.02814994748582933,0.03180777580992622,Foundation model,ETS
+quality,Medium (3 stars),149,7-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,6.351760038755616,0.007963519656015272,0.010668095638192376,Foundation model,ETS
+quality,Medium (3 stars),149,1-day 90% interval (Winkler),OLS | pooled,Ridge | pooled,ElasticNet | pooled,32.77494703179443,0.013435316575304057,0.06739632996772826,Linear,ETS
+quality,Medium (3 stars),149,7-day 90% interval (Winkler),Ridge | pooled,OLS | pooled,ElasticNet | pooled,36.98190196185322,0.024020270501985408,0.17974478953508566,Linear,ETS
+quality,High (4-5 stars),286,1-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,6.6947534848077455,0.2071024010523992,0.2107503718639343,Foundation model,ETS
+quality,High (4-5 stars),286,7-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,7.7865021336737215,0.13788045339614996,0.1410210531936409,Foundation model,ETS
+quality,High (4-5 stars),284,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),Ridge | pooled,OLS | pooled,38.77517241744185,2.0586654455960627,2.082295693353231,Foundation model,ETS
+quality,High (4-5 stars),284,7-day 90% interval (Winkler),Chronos-Bolt (zero-shot),Ridge | pooled,GRU | pooled,48.59025728224286,1.2596843647646452,1.2738032903183338,Foundation model,ETS
+quality,No rating,6,1-day point (MAE),OLS | pooled,Ridge | pooled,XGBoost | pooled,6.476566490606014,0.026304897654459758,0.07502092448513764,Linear,Transformer | local
+quality,No rating,6,7-day point (MAE),XGBoost | pooled,ElasticNet | pooled,OLS | pooled,7.337797369679847,0.007817437996155086,0.015627997225419854,Tree/ensemble,CNN | local
+quality,No rating,6,1-day 90% interval (Winkler),Ridge | pooled,OLS | pooled,"Ridge | pooled, per-home scaling",35.14996133570469,0.0043217809869275925,0.12176120963806625,Linear,SARIMA
+quality,No rating,6,7-day 90% interval (Winkler),XGBoost | pooled,ExtraTrees | pooled,HGB | pooled,39.7452715241129,0.012261025463025987,0.22597522379351886,Tree/ensemble,CNN | local
+staffing_quality,Low (1-2 stars),132,1-day point (MAE),XGBoost | pooled,HGB | pooled,RF | pooled,5.576330341202305,0.01257991993191343,0.019027510753876875,Tree/ensemble,ElasticNet | local
+staffing_quality,Low (1-2 stars),132,7-day point (MAE),OLS | pooled,XGBoost | pooled,Ridge | pooled,6.08676416651938,0.0031223341258819204,0.003436101297324079,Linear,ETS
+staffing_quality,Low (1-2 stars),132,1-day 90% interval (Winkler),XGBoost | pooled,OLS | pooled,"Ridge | pooled, per-home scaling",32.20140923541414,0.011156262729578259,0.01984729456721368,Tree/ensemble,ETS
+staffing_quality,Low (1-2 stars),132,7-day 90% interval (Winkler),OLS | pooled,Ridge | pooled,ElasticNet | pooled,35.788621214248984,0.08395838715924242,0.2584147659123417,Linear,ETS
+staffing_quality,Medium (3 stars),234,1-day point (MAE),HGB | pooled,XGBoost | pooled,Chronos-Bolt (zero-shot),5.26402905458475,0.0005226805354059394,0.007842418418452013,Tree/ensemble,ETS
+staffing_quality,Medium (3 stars),234,7-day point (MAE),XGBoost | pooled,RF | pooled,ExtraTrees | pooled,5.818642208582255,0.0031635252220674204,0.004548063439663075,Tree/ensemble,ETS
+staffing_quality,Medium (3 stars),232,1-day 90% interval (Winkler),HGB | pooled,XGBoost | pooled,ExtraTrees | pooled,29.700706572172088,0.009456574760257297,0.15538190586940814,Tree/ensemble,ETS
+staffing_quality,Medium (3 stars),232,7-day 90% interval (Winkler),Ridge | pooled,OLS | pooled,ElasticNet | pooled,33.54902992814691,0.024259441955273076,0.029805928591663644,Linear,ETS
+staffing_quality,High (4-5 stars),303,1-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,6.708069918585444,0.2424831594961514,0.2481317764648745,Foundation model,ETS
+staffing_quality,High (4-5 stars),303,7-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,7.976029421247366,0.18579589220784776,0.18836291541784256,Foundation model,ETS
+staffing_quality,High (4-5 stars),301,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),ETS,Ridge | pooled,39.27631743181841,2.5555031192403703,2.6321759185585307,Foundation model,ETS
+staffing_quality,High (4-5 stars),301,7-day 90% interval (Winkler),Chronos-Bolt (zero-shot),ETS,GRU | pooled,50.860670895717774,1.0904481972611606,2.2062856442203653,Foundation model,ETS
+staffing_quality,No rating,6,1-day point (MAE),OLS | pooled,Ridge | pooled,XGBoost | pooled,6.476566490606014,0.026304897654459758,0.07502092448513764,Linear,Transformer | local
+staffing_quality,No rating,6,7-day point (MAE),XGBoost | pooled,ElasticNet | pooled,OLS | pooled,7.337797369679847,0.007817437996155086,0.015627997225419854,Tree/ensemble,CNN | local
+staffing_quality,No rating,6,1-day 90% interval (Winkler),Ridge | pooled,OLS | pooled,"Ridge | pooled, per-home scaling",35.14996133570469,0.0043217809869275925,0.12176120963806625,Linear,SARIMA
+staffing_quality,No rating,6,7-day 90% interval (Winkler),XGBoost | pooled,ExtraTrees | pooled,HGB | pooled,39.7452715241129,0.012261025463025987,0.22597522379351886,Tree/ensemble,CNN | local
+region,North,219,1-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,6.726294837227505,0.07632427288352872,0.08025192518045454,Foundation model,ETS
+region,North,219,7-day point (MAE),OLS | pooled,Ridge | pooled,Chronos-Bolt (zero-shot),7.559532741879099,0.005738005369536836,0.017874477411769618,Linear,ETS
+region,North,217,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,38.82499057451588,1.0274099742576865,1.0891975649773755,Foundation model,ETS
+region,North,217,7-day 90% interval (Winkler),Ridge | pooled,OLS | pooled,ElasticNet | pooled,46.68721597494539,0.0050176547251794545,0.07443838664789837,Linear,ETS
+region,Central,221,1-day point (MAE),Chronos-Bolt (zero-shot),ExtraTrees | pooled,Ridge | pooled,5.448639738684961,0.13449038379209455,0.13801225739818346,Foundation model,ETS
+region,Central,221,7-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,6.221112424508398,0.10087295556664078,0.10126186680259064,Foundation model,ETS
+region,Central,220,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),Ridge | pooled,OLS | pooled,31.69253694314572,0.7618987859584507,0.7937082848225714,Foundation model,ETS
+region,Central,220,7-day 90% interval (Winkler),Chronos-Bolt (zero-shot),Ridge | pooled,OLS | pooled,37.64979965227547,0.9310990722885464,0.9407030005697337,Foundation model,ETS
+region,South,235,1-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,5.82494703573883,0.17897140389039734,0.18170797582596876,Foundation model,ETS
+region,South,235,7-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,6.813757891668397,0.14359281101190202,0.14510351491973505,Foundation model,ETS
+region,South,234,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),GRU | pooled,Ridge | pooled,34.14172601660159,0.9401232176393748,1.221707161134951,Foundation model,ETS
+region,South,234,7-day 90% interval (Winkler),Chronos-Bolt (zero-shot),GRU | pooled,ETS,41.72445551166358,1.005637806156038,1.2188705023433144,Foundation model,ETS
+urbanicity,Metro,640,1-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,5.953094689001314,0.13863983968892946,0.1399820912795482,Foundation model,ETS
+urbanicity,Metro,640,7-day point (MAE),Chronos-Bolt (zero-shot),OLS | pooled,Ridge | pooled,6.841234950583143,0.08251007237345398,0.08444577297459244,Foundation model,ETS
+urbanicity,Metro,636,1-day 90% interval (Winkler),Chronos-Bolt (zero-shot),Ridge | pooled,OLS | pooled,34.64956765736056,1.082958390045306,1.0894956890847283,Foundation model,ETS
+urbanicity,Metro,636,7-day 90% interval (Winkler),Chronos-Bolt (zero-shot),Ridge | pooled,OLS | pooled,42.18001145006292,0.6825218091330356,0.6978782446203056,Foundation model,ETS
+urbanicity,Non-metro,35,1-day point (MAE),HGB | pooled,XGBoost | pooled,RF | pooled,6.672974177486736,0.01308323993099414,0.023319618376957507,Tree/ensemble,ETS
+urbanicity,Non-metro,35,7-day point (MAE),HGB | pooled,XGBoost | pooled,RF | pooled,7.278259719598712,0.006096832062079116,0.037641710717988275,Tree/ensemble,ETS
+urbanicity,Non-metro,35,1-day 90% interval (Winkler),XGBoost | pooled,RF | pooled,HGB | pooled,37.77845784224576,0.20490650348295958,0.3005245685181208,Tree/ensemble,ETS
+urbanicity,Non-metro,35,7-day 90% interval (Winkler),HGB | pooled,XGBoost | pooled,RF | pooled,41.78828782517126,0.06462463973819155,0.07743418201138041,Tree/ensemble,ETS
