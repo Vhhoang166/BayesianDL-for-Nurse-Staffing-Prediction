@@ -33,9 +33,9 @@ Steps 4, 6 and 7 need PyTorch: use `week 15/.venv/bin/python` (a venv with syste
 `common.py` holds the shared data loading, scaling, forecasting and scoring.
 It reproduces the Week 14 validation MAE exactly.
 
-## Benchmark v3 (after the Week 14 meeting: comprehensiveness)
+## Benchmark v3 (comprehensive comparison)
 
-Dr. Li asked for a comprehensive comparison on four axes (models, metrics, data strategy, features), plus model rankings by type of home and task. Benchmark v3 extends Week 15 to:
+Benchmark v3 widens the comparison on four axes (models, metrics, data strategy, features) and ranks models by type of home and task. It extends Week 15 to:
 
 - 39 configurations of 24 algorithms, plus Chronos-Bolt (zero-shot foundation model);
 - six feature groups;

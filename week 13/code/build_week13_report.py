@@ -300,7 +300,7 @@ def build(root,week):
     r.p('The distance components are normalized. A negative rho would mean lower distance tends to go with higher gain. This is descriptive, not a test of causation.')
     r.p(f'The composite association is near zero ({rho["composite"]:+.2f}). The level component points in the hypothesized direction ({rho["level"]:+.2f}), but DTW points the other way. These results do not give a consistent “closer is better” pattern.')
     r.page('Peer distances and interpretation')
-    r.fig(figs/'06_week12_peer_histories.png','Observed CNA for the requested gain and loss cases and their selected peers. Both panels use Jan–Jun and the same display scale.')
+    r.fig(figs/'06_week12_peer_histories.png','Observed CNA for the gain and loss cases and their selected peers. Both panels use Jan–Jun and the same display scale.')
     subset=pairs.loc[pairs.target.isin(['106055','105149'])]
     r.table(['Target','Peer','Composite','Level','DTW','Correlation'],[(p.target,p.peer,*(f'{getattr(p,k):.4f}' for k in ['composite','level','dtw','correlation'])) for p in subset.itertuples()])
     r.p('The component columns are normalized and unweighted; the composite applies the stated weights. Exact distances for all selected peer pairs and all 15 target means are saved with the results. The two cases were selected for their Week 12 gain and loss, not as a controlled test of distance.')

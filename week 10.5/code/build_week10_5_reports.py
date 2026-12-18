@@ -247,7 +247,7 @@ The patterns suggest questions about overfitting, staffing changes and feature r
 
 This is a retrospective study that assumes daily staffing is available at each forecast origin. A real-time system would need timely access to that information.
 
-**Questions for the meeting:** Which facility cases should guide the next comparison? Should we compare lags alone with lags plus summaries first? Which separate period should we reserve for interval calibration and later evaluation?
+**Open questions:** Which facility cases should guide the next comparison? Should we compare lags alone with lags plus summaries first? Which separate period should we reserve for interval calibration and later evaluation?
 
 ## 8. Supporting details
 

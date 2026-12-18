@@ -369,7 +369,7 @@ SARIMAX standardizes inputs and projects onto the training-design nonzero singul
 
 There were {len(candidates)} candidate entries and {failed} rejections. Cache reuse means entry counts are not counts of distinct fitted objects. Nonconverged SARIMAX candidates are rejected. Final selected SARIMAX refits must converge within 500 iterations; there is no silent substitute model. Screening-forest importance can favor variable/correlated inputs, and mutual-information screening can be noisy with 168 training days. These are selection heuristics, not inferential feature importance.
 
-The original main report examples were chosen after evaluation: the largest H1 improvement, largest H1 deterioration, and largest RF improvement. The diagnostics revision adds the requested expanded ARX-MLP comparisons for 105250 and 105631. The interval-band example is the lowest observed H1 90% coverage among expanded RF/MLP facility results. These are descriptive illustrations and never feed back into selection or fitting. All 15 facilities remain available in the appendix.
+The original main report examples were chosen after evaluation: the largest H1 improvement, largest H1 deterioration, and largest RF improvement. The diagnostics revision adds expanded ARX-MLP comparisons for 105250 and 105631. The interval-band example is the lowest observed H1 90% coverage among expanded RF/MLP facility results. These are descriptive illustrations and never feed back into selection or fitting. All 15 facilities remain available in the appendix.
 
 ## Reporting-only diagnostics revision
 

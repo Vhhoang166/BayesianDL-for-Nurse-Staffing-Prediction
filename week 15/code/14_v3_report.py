@@ -280,9 +280,9 @@ Chronos reads all past data, while the other models see the last 14 or 28 days (
                    else 'only ' + ', '.join(uniform).lower() + ' was never worse')
     md = f"""# Week 15 (v3): Comparing {len(cands)} forecasting models
 
-## What changed since the Week 14 meeting
+## What changed since Week 14
 
-Dr. Li asked for a wider comparison on four things (models, error measures, how data are shared, and features), and for advice on which models work for which homes and tasks. This version adds the following.
+This version widens the comparison on four things (models, error measures, how data are shared, and features) and looks at which models work for which homes and tasks. It adds the following.
 
 | Topic | Week 15 | This version (v3) |
 | --- | --- | --- |
@@ -378,7 +378,7 @@ Seven pooled models (OLS, Lasso, Elastic Net, CART, bagging, extra trees, gradie
 
 These rankings describe one quarter; the rule test above is the fairer check of whether choosing by type of home helps. Chronos-Bolt came first in {n_chron} of {len(rec)} group-and-task cells, and in {n_tie} cells the top two were within 1% of each other. By CMS staffing rating, Chronos-Bolt's lead came from homes with 4–5 stars (1-day MAE {sg['High (4-5 stars)'][1].iloc[0]:.2f} vs {sg['High (4-5 stars)'][1].iloc[1]:.2f}); in homes with 1–2 or 3 stars, pooled {low_mid_best} came first, depending on the task. Rural homes favored pooled gradient boosting or XGBoost, but there are only {int(hp.loc[('urbanicity', 'Non-metro')])} of them and the gaps were small (as little as {rural_gaps.min():.3f}).
 
-Each cell shows the model that came first and how far ahead it was of the second. "Near tie" means the gap was under 1% of the best value. These rankings come from one quarter. They are not tested recommendations, and small groups or near ties should not decide a model choice. Home counts are shown separately for point forecasts and intervals (statewide {homes_pt} / {homes_iv}), because a home needs at least 60 Jan–Mar errors to get an interval. MAE and the 90% interval (Winkler) score are in minutes. Star-rating tiers follow Dr. Li's split (1–2, 3, 4–5 stars) and are shown for both the CMS staffing rating and the overall rating (Provider Info, Sep 2025). We added the staffing-rating groups on Dec 12, after seeing the 2026 results; they only regroup the same forecasts and do not change any model. Urban or rural uses the USDA 2023 rural–urban codes of each home's county. For example, the {n_tampa} homes in the Tampa Bay area (Hillsborough, Pinellas, Pasco, Hernando) are all in the metro group.
+Each cell shows the model that came first and how far ahead it was of the second. "Near tie" means the gap was under 1% of the best value. These rankings come from one quarter. They are not tested recommendations, and small groups or near ties should not decide a model choice. Home counts are shown separately for point forecasts and intervals (statewide {homes_pt} / {homes_iv}), because a home needs at least 60 Jan–Mar errors to get an interval. MAE and the 90% interval (Winkler) score are in minutes. Star ratings are grouped into 1–2, 3 and 4–5 stars and are shown for both the CMS staffing rating and the overall rating (Provider Info, Sep 2025). We added the staffing-rating groups on Dec 12, after seeing the 2026 results; they only regroup the same forecasts and do not change any model. Urban or rural uses the USDA 2023 rural–urban codes of each home's county. For example, the {n_tampa} homes in the Tampa Bay area (Hillsborough, Pinellas, Pasco, Hernando) are all in the metro group.
 
 {markdown(rt)}
 
@@ -436,7 +436,7 @@ The {scr['k_selected']} selected features do as well as the full set at 1 day bu
 
 ## AI use and open items
 
-- Feature list. We drafted the list of {scr['pool_size']} candidate features with help from a generative AI tool, checked it ourselves, and then tested the features with the statistics above. This follows Dr. Li's idea that AI can suggest features and statistics can pick them. We have not shown that AI-suggested features are better than ones an expert would choose. A fully automatic version, where an LLM suggests features from a data description, can be added if we decide to.
+- Feature list. We drafted the list of {scr['pool_size']} candidate features with help from a generative AI tool, checked it ourselves, and then tested the features with the statistics above. The idea is that AI suggests features and statistics pick them. We have not shown that AI-suggested features are better than ones an expert would choose. A fully automatic version, where an LLM suggests features from a data description, can be added if we decide to.
 - Pretrained model. Chronos-Bolt (small, from Amazon; Hugging Face version {add['revision'][:10]}) was added after lock v3 and used as is, with no training or tuning on our data. Its point forecast is the median of its forecast range, and its intervals use the same conformal method as every other model.
 - A fair test of Chronos-Bolt would give strong rivals (pooled Ridge or OLS, and XGBoost) an equally long CNA history, with the comparison fixed in advance and run on the same days and homes. This has not been done.
 - Early warning of low-staffing periods has not been tested yet.

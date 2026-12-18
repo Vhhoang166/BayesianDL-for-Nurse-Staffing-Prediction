@@ -1,6 +1,6 @@
 # Benchmark v3: design (written before any v3 model is fitted)
 
-Goal (from the Week 14 meeting): show that the comparison is **comprehensive** on four axes:
+Goal: show that the comparison is **comprehensive** on four axes:
 models, metrics, data strategy and features. Then turn the results into **recommendations**
 by type of home and by task. Everything below is fixed before fitting.
 

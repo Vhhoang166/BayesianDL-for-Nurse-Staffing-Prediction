@@ -310,7 +310,7 @@ def main() -> None:
 
 ## 1. Progress and three findings
 
-**Changes since our meeting:** I focused Week 10 on a simpler question: can we forecast a nursing home's certified nursing assistant (CNA) staffing using only its own past staffing? I used 15 facilities and forecasts from one to ten days ahead (H1-H10).
+**Changes since Week 9:** I focused Week 10 on a simpler question: can we forecast a nursing home's certified nursing assistant (CNA) staffing using only its own past staffing? I used 15 facilities and forecasts from one to ten days ahead (H1-H10).
 
 **Completed:** I compared 11 models, added plots of how they fit the training data, and plotted ten-day forecast paths so we can see how errors carry forward.
 
@@ -509,7 +509,7 @@ For seeds, file hashes, model settings, and audit checks, see the [technical rep
     settings.model = settings.model.map(display_model)
     technical = f"""# Week 10 — technical notes
 
-The professor-facing starting point is [the main HTML report](week10_main_report.html). These notes keep the checks and implementation details out of the main story.
+Start with [the main report](week10_main_report.html). These notes keep the checks and implementation details out of the main story.
 
 ## What stayed the same
 

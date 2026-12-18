@@ -34,7 +34,7 @@ One scoring fix was made after the lock but before the test data were opened: th
 - Jan–Mar 2026: 672 of 676 homes present, all days valid; 56,448 calibration pairs per horizon; all 672 homes have ranges.
 - Apr–Jun 2026 (`dataset/pbj_fl_2026q2.csv`) was downloaded only by the test script, after the reproduction check.
 
-## Benchmark v3 (after the Week 14 meeting; updated Dec 12, 2026)
+## Benchmark v3 (updated Dec 12, 2026)
 
 **Status: done.** 40 configurations (22 methods) were compared on validation, locked (lock v3; Chronos added in an addendum), refit on 2025, and scored on Jan–Mar and Apr–Jun 2026.
 

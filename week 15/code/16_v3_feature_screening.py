@@ -1,6 +1,6 @@
 """Benchmark v3, step 16: screen the feature pool one feature at a time and pick a final subset.
 
-Follows Dr. Li's suggestion: a feature pool (drafted with a generative-AI assistant, reviewed by us) is
+A feature pool (drafted with a generative-AI assistant, reviewed by us) is
 ranked with statistics, and a final subset is chosen. Everything is decided on 2025 data only:
 
 1. Pool: the 81 features of the "All sets" configuration, each with a name, group and plain meaning.
