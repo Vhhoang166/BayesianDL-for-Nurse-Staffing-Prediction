@@ -36,3 +36,7 @@ bayesian_staffing_model/
 # Logs
 *.log
 analysis_results.txt
+
+# Archives, backups and files over the GitHub 100 MB limit
+*.zip
+week 9.5/visualizations/daily_risk_predictions.csv.gz
