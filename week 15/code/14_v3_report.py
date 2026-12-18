@@ -296,7 +296,7 @@ Dr. Li asked for a wider comparison on four things (models, error measures, how 
 
 ![Pipeline](../visualizations/figures/v3_00_pipeline.png)
 
-How we used the two 2026 quarters. We chose the settings of the 39 main models on Oct–Dec 2025 data and saved them (lock v3) before making any 2026 forecasts. Then we refit the models on all of 2025.
+How we used the two 2026 quarters. Before making any 2026 forecasts, we fixed the v3 setup of the 39 main models and saved it (lock v3). For the linear and tree models, the settings, features and forecasting strategy were chosen on Oct–Dec 2025 (validation). ARIMA, SARIMA and ETS choose their orders for each home by AIC on the training data. The neural networks use fixed settings carried over from Week 13. The baselines have no settings. Then we refit the models on all of 2025. These are the choices for v3; Apr–Jun 2026 had already been seen in the earlier round (below).
 
 - Jan–Mar 2026: we did not choose anything on it, so its point errors are a fair test. We also used its errors to set the width of the prediction intervals, so we do not judge intervals on it.
 - Apr–Jun 2026: used to score both point forecasts and intervals. We had already looked at it once, for the 14 Week 15 models, so it is not a fully fresh test.
@@ -329,7 +329,7 @@ Bold marks the lowest value in each column.
 
 ![Ranking](../visualizations/figures/v3_01_rank_all_models.png)
 
-The table sorts models by MAE over all home-days. The figure sorts them by their average rank across homes, so each home counts the same. The two orders differ near the top. Among the trained models, pooled linear models have the lowest MAE over all home-days and a lower RMSE than the tree models, which means fewer large misses. Pooled tree models have a better average rank, which means they come first in more single homes.
+The table sorts models by MAE over all home-days. The figure sorts them by their average rank across homes, so each home counts the same. The two orders differ near the top. Among the trained models, pooled linear models have the lowest MAE over all home-days and a lower RMSE than the tree models. Pooled tree models ranked better on average across individual homes.
 
 The Friedman test shows that the models are not all equal (p < 0.001 at every horizon). By the Nemenyi test, these models are not clearly different from the best one:
 - 1 day ahead: {'; '.join(map(disp, tied1))}.
