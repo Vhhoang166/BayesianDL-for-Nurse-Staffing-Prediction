@@ -1,0 +1,13 @@
+factor,outcome,facilities,spearman_rho,p_value_exploratory
+training_best_training_only_stop_mse_z,peer_minus_standard_rmse,64,0.02032967032967033,0.8733156537203671
+training_epochs_run,peer_minus_standard_rmse,64,0.10121627737959324,0.426137896264276
+training_peer_count,peer_minus_standard_rmse,64,,
+peer_window_mean_cna,peer_minus_standard_rmse,64,0.17733516483516482,0.16095739253663674
+peer_window_std_cna,peer_minus_standard_rmse,64,0.14349816849816846,0.25796007535544446
+overall_rating_prevalidation,peer_minus_standard_rmse,62,-0.05929851990483041,0.6470831926377554
+mean_selected_peer_distance,peer_minus_standard_rmse,64,0.12957875457875456,0.307487020123598
+cluster_compactness,peer_minus_standard_rmse,64,-0.04518771171665679,0.7229207560038636
+distance_to_cluster_medoid,peer_minus_standard_rmse,64,-0.1988117995986435,0.11527640177291691
+peer_variability_ratio,peer_minus_standard_rmse,64,0.5213827838827839,9.982569589886001e-06
+standard_variability_ratio,peer_minus_standard_rmse,64,-0.010256410256410255,0.9358903353305518
+peer_level_bias,peer_minus_standard_rmse,64,0.21231684981684978,0.09211969248357368

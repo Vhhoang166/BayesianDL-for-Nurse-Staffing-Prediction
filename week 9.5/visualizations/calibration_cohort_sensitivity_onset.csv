@@ -1,0 +1,3 @@
+model,calibration_cohort,observations,events,event_prevalence,brier_score,log_loss,auroc,auprc,expected_calibration_error_10bin
+Direct 7-day logistic onset classifier,64 stratified Q4 facilities (primary),32290,8546,0.2646639826571694,0.12475406098699553,0.38778529231958425,0.8695828284287411,0.7056730370642674,0.012744033898197098
+Direct 7-day logistic onset classifier,all 673 eligible Q4 facilities (sensitivity),32290,8546,0.2646639826571694,0.12482596516808905,0.386543459670308,0.8695828284287411,0.7056730370642674,0.008460474220201998

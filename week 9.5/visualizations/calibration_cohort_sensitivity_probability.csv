@@ -1,0 +1,3 @@
+model,evaluation_period,calibration_cohort,observations,events,event_prevalence,brier_score,log_loss,auroc,auprc,expected_calibration_error_10bin
+All-facility Bayesian Ridge,Apr-May 2025 frozen retrospective,64 stratified Q4 facilities (primary),256795,30989,0.1206760256235518,0.0738428156893881,0.2433471373725824,0.8887580999485837,0.566661627153905,0.0102953920188084
+All-facility Bayesian Ridge,Apr-May 2025 frozen retrospective,all 673 eligible Q4 facilities (sensitivity),256795,30989,0.12067602562355186,0.07419575894839503,0.24403244201346874,0.8887691573228466,0.5667009748449089,0.013178074001616476

@@ -1,0 +1,15 @@
+{
+  "evidence_period": "Q4 2024 only",
+  "uses_2025_outcomes": false,
+  "facilities": 64,
+  "peer_mlp_mean_rmse": 19.12607632186139,
+  "standard_mlp_mean_rmse": 15.04087951182225,
+  "random_forest_mean_rmse": 13.159982818909919,
+  "peer_minus_standard_mean_rmse": 4.08519681003914,
+  "peer_minus_random_forest_mean_rmse": 5.966093502951473,
+  "peer_beats_standard_facilities": 19,
+  "peer_beats_random_forest_facilities": 11,
+  "median_peer_variability_ratio": 0.6197182034408608,
+  "median_standard_variability_ratio": 0.42387064661352086,
+  "interpretation": "The frozen peer-informed MLP underperforms broadly; diagnostics are descriptive and do not authorize 2025-driven redesign."
+}

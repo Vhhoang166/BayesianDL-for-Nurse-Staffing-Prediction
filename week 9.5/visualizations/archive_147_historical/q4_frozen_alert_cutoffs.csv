@@ -1,0 +1,49 @@
+method,horizon,selection_period,criterion,alert_probability_cutoff,q4_youden_j,must_not_change_from_2025_results,target
+Facility-only Bayesian Ridge,1,Q4 2024,maximum Youden J,0.79,0.6739952300967622,1,h1
+Facility-only Bayesian Ridge,2,Q4 2024,maximum Youden J,0.76,0.6109801670144193,1,h2
+Facility-only Bayesian Ridge,3,Q4 2024,maximum Youden J,0.73,0.5769166467637927,1,h3
+Facility-only Bayesian Ridge,4,Q4 2024,maximum Youden J,0.74,0.5616613260624232,1,h4
+Facility-only Bayesian Ridge,5,Q4 2024,maximum Youden J,0.73,0.5426922523300588,1,h5
+Facility-only Bayesian Ridge,6,Q4 2024,maximum Youden J,0.7200000000000001,0.5341101068083776,1,h6
+Facility-only Bayesian Ridge,7,Q4 2024,maximum Youden J,0.7200000000000001,0.5299596294245679,1,h7
+All-facility Bayesian Ridge,1,Q4 2024,maximum Youden J,0.76,0.7093892838957241,1,h1
+All-facility Bayesian Ridge,2,Q4 2024,maximum Youden J,0.68,0.6706082154075821,1,h2
+All-facility Bayesian Ridge,3,Q4 2024,maximum Youden J,0.73,0.6631448531167901,1,h3
+All-facility Bayesian Ridge,4,Q4 2024,maximum Youden J,0.7000000000000001,0.6607569304917673,1,h4
+All-facility Bayesian Ridge,5,Q4 2024,maximum Youden J,0.7000000000000001,0.6509200283085634,1,h5
+All-facility Bayesian Ridge,6,Q4 2024,maximum Youden J,0.6900000000000001,0.6432297035206376,1,h6
+All-facility Bayesian Ridge,7,Q4 2024,maximum Youden J,0.6900000000000001,0.6373548493631342,1,h7
+kNN-10 Bayesian Ridge,1,Q4 2024,maximum Youden J,0.7100000000000001,0.7030847064138723,1,h1
+kNN-10 Bayesian Ridge,2,Q4 2024,maximum Youden J,0.73,0.6709358809406143,1,h2
+kNN-10 Bayesian Ridge,3,Q4 2024,maximum Youden J,0.7200000000000001,0.6626462861237163,1,h3
+kNN-10 Bayesian Ridge,4,Q4 2024,maximum Youden J,0.7200000000000001,0.6572533992527898,1,h4
+kNN-10 Bayesian Ridge,5,Q4 2024,maximum Youden J,0.74,0.6442657166504733,1,h5
+kNN-10 Bayesian Ridge,6,Q4 2024,maximum Youden J,0.74,0.6323720573121041,1,h6
+kNN-10 Bayesian Ridge,7,Q4 2024,maximum Youden J,0.74,0.6258571181999342,1,h7
+Bayesian last-layer MLP,1,Q4 2024,maximum Youden J,0.6900000000000001,0.7140727056116816,1,h1
+Bayesian last-layer MLP,2,Q4 2024,maximum Youden J,0.7000000000000001,0.6774755932022161,1,h2
+Bayesian last-layer MLP,3,Q4 2024,maximum Youden J,0.68,0.659995223310246,1,h3
+Bayesian last-layer MLP,4,Q4 2024,maximum Youden J,0.7000000000000001,0.6464773354441138,1,h4
+Bayesian last-layer MLP,5,Q4 2024,maximum Youden J,0.6900000000000001,0.6394841484040448,1,h5
+Bayesian last-layer MLP,6,Q4 2024,maximum Youden J,0.7200000000000001,0.6320666608976524,1,h6
+Bayesian last-layer MLP,7,Q4 2024,maximum Youden J,0.73,0.6253658419951118,1,h7
+Pooled logistic event classifier,1,Q4 2024,maximum Youden J,0.68,0.6968174054499761,1,h1
+Pooled logistic event classifier,2,Q4 2024,maximum Youden J,0.7100000000000001,0.6706616776065477,1,h2
+Pooled logistic event classifier,3,Q4 2024,maximum Youden J,0.74,0.6737580606639599,1,h3
+Pooled logistic event classifier,4,Q4 2024,maximum Youden J,0.7200000000000001,0.6656151454993271,1,h4
+Pooled logistic event classifier,5,Q4 2024,maximum Youden J,0.74,0.6579251982199192,1,h5
+Pooled logistic event classifier,6,Q4 2024,maximum Youden J,0.77,0.6505982797995598,1,h6
+Pooled logistic event classifier,7,Q4 2024,maximum Youden J,0.7200000000000001,0.6419724720943907,1,h7
+Pooled RF event classifier,1,Q4 2024,maximum Youden J,0.73,0.6813461594376315,1,h1
+Pooled RF event classifier,2,Q4 2024,maximum Youden J,0.7200000000000001,0.6689130725135559,1,h2
+Pooled RF event classifier,3,Q4 2024,maximum Youden J,0.6900000000000001,0.6615536183424888,1,h3
+Pooled RF event classifier,4,Q4 2024,maximum Youden J,0.7100000000000001,0.6593430869566195,1,h4
+Pooled RF event classifier,5,Q4 2024,maximum Youden J,0.7200000000000001,0.654707498170739,1,h5
+Pooled RF event classifier,6,Q4 2024,maximum Youden J,0.78,0.6497355442737893,1,h6
+Pooled RF event classifier,7,Q4 2024,maximum Youden J,0.77,0.6517505497436771,1,h7
+All-facility Bayesian Ridge,0,Q4 2024,maximum Youden J,0.8300000000000001,0.8648548548708006,1,any_below_threshold_next_7_days
+Bayesian last-layer MLP,0,Q4 2024,maximum Youden J,0.8500000000000001,0.8746509364381738,1,any_below_threshold_next_7_days
+Facility-only Bayesian Ridge,0,Q4 2024,maximum Youden J,0.89,0.7022497773798846,1,any_below_threshold_next_7_days
+Pooled RF event classifier,0,Q4 2024,maximum Youden J,0.9500000000000001,0.81802338825426,1,any_below_threshold_next_7_days
+Pooled logistic event classifier,0,Q4 2024,maximum Youden J,0.8300000000000001,0.8594498455597841,1,any_below_threshold_next_7_days
+kNN-10 Bayesian Ridge,0,Q4 2024,maximum Youden J,0.89,0.8536091539479826,1,any_below_threshold_next_7_days

@@ -1,0 +1,7 @@
+check,passed
+train_ends_before_peer_window,1
+peer_window_ends_before_validation,1
+portfolio_uses_no_validation_outcomes,1
+no_april_may_2025_tuning,1
+all_targets_have_validation_scores,1
+finite_selected_metrics,1

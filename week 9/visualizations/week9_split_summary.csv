@@ -1,0 +1,7 @@
+period,start_date,end_date,expected_days,facilities_with_any_data,facilities_with_95pct_date_coverage,role
+development_train,2024-01-01,2024-06-30,182,696,690,fit candidate models and preprocessing for the 2024 validation experiment
+development_peer_selection,2024-07-01,2024-09-30,92,690,690,construct candidate clusters and neighbors for the 2024 validation experiment
+development_validation,2024-10-01,2024-12-31,92,688,688,chronological model and hyperparameter selection
+final_peer_selection,2025-01-01,2025-03-31,90,686,686,freeze Q1 2025 clusters and neighbors; final refit may use data through this date
+primary_test,2025-04-01,2025-05-31,61,687,687,retrospective rolling-origin and fixed-origin evaluation; already inspected in Week 8 and not confirmatory
+q2_robustness_extension,2025-06-01,2025-06-30,30,687,687,June robustness extension; not pristine because earlier Week 7 work inspected full Q2

@@ -1,0 +1,97 @@
+{
+  "status": "development_validation_not_test",
+  "research_task": "facility-only model selection before information sharing",
+  "forecast_design": "fixed-origin recursive Q4 2024 validation stress test",
+  "future_primary_design": "rolling-origin 7-day forecast; not implemented in this runner",
+  "config": {
+    "outcome": "CNA minutes per resident-day",
+    "model_train_start": "2024-01-01",
+    "model_train_end": "2024-06-30",
+    "peer_start": "2024-07-01",
+    "peer_end": "2024-09-30",
+    "validation_start": "2024-10-01",
+    "validation_end": "2024-12-31",
+    "portfolio_size": 64,
+    "seed": 42,
+    "minimum_date_coverage": 0.95,
+    "minimum_positive_census_fraction": 0.99,
+    "maximum_cna_zero_fraction": 0.01,
+    "ridge_alpha": 4.0,
+    "random_forest_estimators": 200,
+    "random_forest_max_depth": 8,
+    "early_stop_days": 28,
+    "early_stop_patience": 12,
+    "maximum_mlp_epochs": 120
+  },
+  "feature_names": [
+    "lag1",
+    "lag2",
+    "lag7",
+    "lag14",
+    "rolling7_mean",
+    "rolling14_mean",
+    "rolling7_std",
+    "is_weekend",
+    "dow_sin",
+    "dow_cos",
+    "trend"
+  ],
+  "mlp_candidates": [
+    {
+      "candidate": "mlp_16_8_l2_1e-4",
+      "hidden_layers": [
+        16,
+        8
+      ],
+      "alpha": 0.0001,
+      "learning_rate_init": 0.001
+    },
+    {
+      "candidate": "mlp_32_16_l2_1e-4",
+      "hidden_layers": [
+        32,
+        16
+      ],
+      "alpha": 0.0001,
+      "learning_rate_init": 0.001
+    },
+    {
+      "candidate": "mlp_32_16_l2_1e-3",
+      "hidden_layers": [
+        32,
+        16
+      ],
+      "alpha": 0.001,
+      "learning_rate_init": 0.001
+    }
+  ],
+  "selected_mlp_candidate": {
+    "candidate": "mlp_32_16_l2_1e-3",
+    "hidden_layers": [
+      32,
+      16
+    ],
+    "alpha": 0.001,
+    "learning_rate_init": 0.001
+  },
+  "selection_metric": "mean facility-level Q4 2024 RMSE",
+  "facility_seed_formula": "42 + 1000 * one_based_portfolio_order; shared across MLP candidates",
+  "april_may_2025_used_for_tuning": false,
+  "portfolio_selection_uses_q4_2024_outcomes": false,
+  "eligible_development_facilities": 673,
+  "portfolio_targets": 64,
+  "python": "3.13.2",
+  "numpy": "2.3.4",
+  "pandas": "2.3.3",
+  "scikit_learn": "1.7.2",
+  "git": {
+    "commit": "7698b9706a0278d0292951957bc0f42d7759af0a",
+    "dirty_worktree": true
+  },
+  "input_sha256": {
+    "pbj_data_florida_with_rating_q1_2024.csv": "255eef4147389c22aa3451edd19c81402b6e22d585cc637a787156342d4b0bca",
+    "pbj_data_florida_with_rating_q2_2024.csv": "1a1ada1702761e132520c61ceebf487d84f6433a5fb3b00313b371896735d6df",
+    "pbj_data_florida_with_rating_q3_2024.csv": "373ea8147dc0dd8674ac196aca5c4eb5add544dd4cfbf03fdc0ec671b9042987",
+    "pbj_data_florida_with_rating_q4_2024.csv": "fd8310d47f4d90f9d587ce75553697eed1c143fcfa509eefbbf7323f4298a74e"
+  }
+}

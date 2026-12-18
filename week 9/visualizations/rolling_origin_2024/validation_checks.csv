@@ -1,0 +1,11 @@
+check,passed
+train_before_similarity,1
+similarity_before_validation,1
+no_2025_selection,1
+similarity_symmetric,1
+similarity_zero_diagonal,1
+random_draws_per_target,1
+random_exact_cluster_peer_count,1
+target_never_own_peer,1
+all_horizons_present,1
+finite_core_metrics,1

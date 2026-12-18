@@ -1,0 +1,23 @@
+analysis,model,n_predictions,mae,rmse
+primary_all_common_target_rows,AutoReg,11100,9.313069175650362,15.705338814825092
+primary_all_common_target_rows,Decision Tree,11100,10.124954279643518,16.90613495284876
+primary_all_common_target_rows,Gradient Boosting,11100,10.060281078378424,16.80090539798303
+primary_all_common_target_rows,Lasso,11100,9.743935989521148,16.10989208664617
+primary_all_common_target_rows,MLP,11100,10.476238627654103,18.268016851576757
+primary_all_common_target_rows,Persistence,11100,13.02028369350963,24.512123893870747
+primary_all_common_target_rows,Random Forest,11100,9.762968126510255,16.2909985207005
+primary_all_common_target_rows,Ridge,11100,9.652620086360887,16.11816648798418
+primary_all_common_target_rows,SARIMA,11100,9.908874691138918,16.3522481065421
+primary_all_common_target_rows,SVR,11100,9.7438940806041,16.62991850314526
+primary_all_common_target_rows,Seasonal naive (7-day),11100,12.784919375742284,24.991208217731486
+sensitivity_excluding_actual_0_or_gt300,AutoReg,11090,9.072466693148797,13.266940676855565
+sensitivity_excluding_actual_0_or_gt300,Decision Tree,11090,9.874603997885028,14.539815951322277
+sensitivity_excluding_actual_0_or_gt300,Gradient Boosting,11090,9.806408378935457,14.346619147245002
+sensitivity_excluding_actual_0_or_gt300,Lasso,11090,9.50153384866721,13.70971128039241
+sensitivity_excluding_actual_0_or_gt300,MLP,11090,10.225183694383006,16.059625344591808
+sensitivity_excluding_actual_0_or_gt300,Persistence,11090,12.807114266936228,23.257863165694665
+sensitivity_excluding_actual_0_or_gt300,Random Forest,11090,9.509677642387961,13.763545317474424
+sensitivity_excluding_actual_0_or_gt300,Ridge,11090,9.41101699978148,13.735263787937754
+sensitivity_excluding_actual_0_or_gt300,SARIMA,11090,9.668339727619129,14.019652855081684
+sensitivity_excluding_actual_0_or_gt300,SVR,11090,9.48301692959966,14.005536429165446
+sensitivity_excluding_actual_0_or_gt300,Seasonal naive (7-day),11090,12.54695150589071,23.579215135039572

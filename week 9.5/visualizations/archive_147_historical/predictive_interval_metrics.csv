@@ -1,0 +1,337 @@
+period,method,horizon,interval_version,interval_level,observations,coverage,mean_width,interval_score
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,1,raw_gaussian,0.8,36685,0.810303938939621,23.836450749620134,32.813246692995115
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,1,q4_standardized_residual_conformal,0.8,36685,0.8237154150197629,24.7155235222242,33.013298994344076
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,1,raw_gaussian,0.9,36685,0.894125664440507,30.588051946623235,40.47975770247474
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,1,q4_standardized_residual_conformal,0.9,36685,0.9251465176502658,34.57030133289472,41.621139313960406
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,1,raw_gaussian,0.95,36685,0.9357230475671255,36.43116306776626,48.50752529252292
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,1,q4_standardized_residual_conformal,0.95,36685,0.9669619735586752,44.44620219805378,50.767592442272054
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,2,raw_gaussian,0.8,36685,0.7834537276816137,23.83637784904737,34.92028231803103
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,2,q4_standardized_residual_conformal,0.8,36685,0.8282949434373722,26.662123702067685,35.3876581825708
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,2,raw_gaussian,0.9,36685,0.8751533324246967,30.589624276997313,43.169055121964206
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,2,q4_standardized_residual_conformal,0.9,36685,0.926318658852392,37.20859743570781,44.606924485750305
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,2,raw_gaussian,0.95,36685,0.9219026850211258,36.43844158456351,52.16239612643634
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,2,q4_standardized_residual_conformal,0.95,36685,0.9708872836309118,48.555849289182504,54.959650328583535
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,3,raw_gaussian,0.8,36685,0.7747035573122529,23.836308571565922,35.775196992437444
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,3,q4_standardized_residual_conformal,0.8,36685,0.8216982417881968,26.888794090280854,36.169230016498794
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,3,raw_gaussian,0.9,36685,0.8665394575439553,30.591239389133698,44.263488836864845
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,3,q4_standardized_residual_conformal,0.9,36685,0.9245468175003407,37.673540764439984,45.438990903697736
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,3,raw_gaussian,0.95,36685,0.9163418290854572,36.44087949141166,53.54057242700732
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,3,q4_standardized_residual_conformal,0.95,36685,0.9702875834809868,49.394077885960215,56.09246096695771
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,4,raw_gaussian,0.8,36685,0.7689246285947935,23.836314493197293,36.365628882817134
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,4,q4_standardized_residual_conformal,0.8,36685,0.821262096224615,27.276099369049366,36.755552523792915
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,4,raw_gaussian,0.9,36685,0.8613602289764208,30.592416499492558,45.076644715271634
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,4,q4_standardized_residual_conformal,0.9,36685,0.9272727272727272,38.58974516177994,46.299318552594364
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,4,raw_gaussian,0.95,36685,0.9132615510426605,36.44285757226921,54.59646773281821
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,4,q4_standardized_residual_conformal,0.95,36685,0.9716232792694561,51.16560898584141,57.53926188412275
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,5,raw_gaussian,0.8,36685,0.7635545863431921,23.836316071140295,36.92479512108338
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,5,q4_standardized_residual_conformal,0.8,36685,0.819844623142974,27.57029279655029,37.28926220473867
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,5,raw_gaussian,0.9,36685,0.8572441052201172,30.59319433919898,45.85285848170646
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,5,q4_standardized_residual_conformal,0.9,36685,0.9274362818590705,39.10031807172487,46.92484994221355
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,5,raw_gaussian,0.95,36685,0.9091726863840807,36.44460867676888,55.572657565819895
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,5,q4_standardized_residual_conformal,0.95,36685,0.9708055063377402,51.66748523098949,58.2338285021556
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,6,raw_gaussian,0.8,36685,0.7603652719094998,23.836333973415098,37.480306869857074
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,6,q4_standardized_residual_conformal,0.8,36685,0.8216982417881968,27.988407262824204,37.85952825794559
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,6,raw_gaussian,0.9,36685,0.8518740629685158,30.593587896589696,46.680726447278424
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,6,q4_standardized_residual_conformal,0.9,36685,0.9260188087774295,39.42915119819721,47.513331355841764
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,6,raw_gaussian,0.95,36685,0.9056290036799782,36.44697629303923,56.74783013249469
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,6,q4_standardized_residual_conformal,0.95,36685,0.9697969197219573,51.692086223676675,58.63799864168599
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,7,raw_gaussian,0.8,36685,0.7543137522148017,23.836362548173394,38.05843860786205
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,7,q4_standardized_residual_conformal,0.8,36685,0.8207169142701377,28.24110698949076,38.38346660285828
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,7,raw_gaussian,0.9,36685,0.8485484530462042,30.59364011937509,47.512073886074525
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,7,q4_standardized_residual_conformal,0.9,36685,0.9244105220117214,39.72144856209626,48.128104040240984
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,7,raw_gaussian,0.95,36685,0.9029303530053155,36.44797417075811,57.99206739549836
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,7,q4_standardized_residual_conformal,0.95,36685,0.969633365135614,52.308592581912805,59.45745474455228
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,1,raw_gaussian,0.8,36685,0.563554586343192,23.49496161701149,50.42461341774562
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,1,q4_standardized_residual_conformal,0.8,36685,0.6711735041570124,28.05302326014971,46.275202784336855
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,1,raw_gaussian,0.9,36685,0.7168324928444868,30.155456768065594,60.43452945574039
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,1,q4_standardized_residual_conformal,0.9,36685,0.82186179637454,36.31916373212126,53.57768902197882
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,1,raw_gaussian,0.95,36685,0.8169824178819681,35.9324430054632,71.72179709012487
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,1,q4_standardized_residual_conformal,0.95,36685,0.9188496660760529,45.219152716383235,60.19097566894957
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,2,raw_gaussian,0.8,36685,0.480768706555813,23.496859840001267,63.03290748739341
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,2,q4_standardized_residual_conformal,0.8,36685,0.6425514515469538,31.027179839307784,53.700785399284456
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,2,raw_gaussian,0.9,36685,0.6249420744173367,30.15789311089677,78.73519360671128
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,2,q4_standardized_residual_conformal,0.9,36685,0.8061605560855936,40.14653889287833,61.37529832026471
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,2,raw_gaussian,0.95,36685,0.7385307346326837,35.935346087004824,96.63570188038588
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,2,q4_standardized_residual_conformal,0.95,36685,0.9099086820226251,49.7551900414069,68.02861798217059
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,3,raw_gaussian,0.8,36685,0.4150470219435737,23.4963098110928,75.52681905050646
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,3,q4_standardized_residual_conformal,0.8,36685,0.611148970969061,33.20489192237097,60.87115188039111
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,3,raw_gaussian,0.9,36685,0.5525964290581982,30.15718715643552,98.70987543358804
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,3,q4_standardized_residual_conformal,0.9,36685,0.7676434510017719,42.028653288727604,69.68587482624737
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,3,raw_gaussian,0.95,36685,0.6620689655172414,35.93450489038033,126.1122824201059
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,3,q4_standardized_residual_conformal,0.95,36685,0.8856753441461087,51.5958757199615,76.21358036895288
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,4,raw_gaussian,0.8,36685,0.3868065967016492,23.496789558099596,81.35129536237545
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,4,q4_standardized_residual_conformal,0.8,36685,0.6082322475126073,34.58334623032229,63.730823647087874
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,4,raw_gaussian,0.9,36685,0.5225841624642225,30.157802905052552,108.3990904900845
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,4,q4_standardized_residual_conformal,0.9,36685,0.7585661714597247,43.27925231726346,73.64772601311563
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,4,raw_gaussian,0.95,36685,0.6323020308027805,35.93523860011179,141.88045730521137
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,4,q4_standardized_residual_conformal,0.95,36685,0.8766253237017855,52.984491361365,80.70337041266635
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,5,raw_gaussian,0.8,36685,0.3655445004770342,23.497171383108,84.72071100297327
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,5,q4_standardized_residual_conformal,0.8,36685,0.6109854163827177,35.79133228568962,64.67968581267404
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,5,raw_gaussian,0.9,36685,0.5016764345100178,30.158292972145297,113.74731584140355
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,5,q4_standardized_residual_conformal,0.9,36685,0.7649448003271092,44.57669409937911,74.8962707562472
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,5,raw_gaussian,0.95,36685,0.6135477715687611,35.93582255107013,150.32980601808623
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,5,q4_standardized_residual_conformal,0.95,36685,0.8798964154286493,54.44751646247272,82.57193361895804
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,6,raw_gaussian,0.8,36685,0.3438735177865613,23.49782909033349,87.63890794126256
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,6,q4_standardized_residual_conformal,0.8,36685,0.6071418836036527,36.50488825506812,65.61215242820145
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,6,raw_gaussian,0.9,36685,0.4803053018945073,30.15913713023024,118.20010803600739
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,6,q4_standardized_residual_conformal,0.9,36685,0.7651628731089001,45.35847334951993,76.02555832392478
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,6,raw_gaussian,0.95,36685,0.5962927627095543,35.936828427469486,157.03471199772773
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,6,q4_standardized_residual_conformal,0.95,36685,0.8751260733269729,54.730458616175135,84.94741851207598
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,7,raw_gaussian,0.8,36685,0.3159329426195993,23.499079491966675,93.18640546044583
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,7,q4_standardized_residual_conformal,0.8,36685,0.5959383944391441,37.558974262811695,67.89397647066541
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,7,raw_gaussian,0.9,36685,0.4491481531961292,30.16074200335185,127.21166311843311
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,7,q4_standardized_residual_conformal,0.9,36685,0.7565762573258825,46.42363201235531,78.52890147642734
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,7,raw_gaussian,0.95,36685,0.5647812457407659,35.938740751743545,171.33489390694723
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,7,q4_standardized_residual_conformal,0.95,36685,0.870655581300259,55.81651819943675,87.72888423618149
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,1,raw_gaussian,0.8,36685,0.6836309118168189,25.890731426800155,47.880988010804415
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,1,q4_standardized_residual_conformal,0.8,36685,0.7521875425923402,29.957224057608826,46.152720524353576
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,1,raw_gaussian,0.9,36685,0.8022625051110808,33.22862514989698,58.26010416024195
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,1,q4_standardized_residual_conformal,0.9,36685,0.8713643178410795,39.30125665689249,54.44083191325051
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,1,raw_gaussian,0.95,36685,0.8741447458089138,39.59153876261599,69.1268645228613
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,1,q4_standardized_residual_conformal,0.95,36685,0.9375766662123484,48.40941842358287,61.8798845293038
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,2,raw_gaussian,0.8,36685,0.6162736813411476,25.787312904452012,58.79730452192411
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,2,q4_standardized_residual_conformal,0.8,36685,0.7381763663622735,33.25107536057528,53.92913326230042
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,2,raw_gaussian,0.9,36685,0.735641270273954,33.0956233196447,74.87625979011727
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,2,q4_standardized_residual_conformal,0.9,36685,0.8635409567943301,44.14756539911565,63.46425333914927
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,2,raw_gaussian,0.95,36685,0.8172277497614829,39.4331693816263,93.77925370989065
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,2,q4_standardized_residual_conformal,0.95,36685,0.9350960883194767,54.82842956011573,71.59584716278471
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,3,raw_gaussian,0.8,36685,0.5829085457271365,25.68880513769955,66.07575159546998
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,3,q4_standardized_residual_conformal,0.8,36685,0.7374676298214529,35.57643397800778,58.68171106494843
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,3,raw_gaussian,0.9,36685,0.7000954068420335,32.96964392988649,86.83615002846318
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,3,q4_standardized_residual_conformal,0.9,36685,0.861332969878697,47.07804071739093,69.57517554521883
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,3,raw_gaussian,0.95,36685,0.7842987597110536,39.283289608607305,113.16170484821131
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,3,q4_standardized_residual_conformal,0.95,36685,0.9292081232111217,57.7026768785031,79.55571443803473
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,4,raw_gaussian,0.8,36685,0.5645904320566989,25.639132113232222,71.16294077828844
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,4,q4_standardized_residual_conformal,0.8,36685,0.7347962382445141,36.803647406041726,62.170423429684234
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,4,raw_gaussian,0.9,36685,0.6802235246013357,32.905890280592,95.60527236515917
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,4,q4_standardized_residual_conformal,0.9,36685,0.8553904865748944,48.45046731617443,74.35190736340532
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,4,raw_gaussian,0.95,36685,0.7649993185225569,39.20729962591561,127.99011757763508
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,4,q4_standardized_residual_conformal,0.95,36685,0.9283630911816819,60.28333206775113,85.27956943822453
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,5,raw_gaussian,0.8,36685,0.5474172004906638,25.58432887569986,75.89523226347227
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,5,q4_standardized_residual_conformal,0.8,36685,0.7295079732860842,37.778467578099516,65.41690028596706
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,5,raw_gaussian,0.9,36685,0.6615510426604879,32.835712609396275,103.86911602250939
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,5,q4_standardized_residual_conformal,0.9,36685,0.8514651765026577,49.95573591632147,78.53492467066495
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,5,raw_gaussian,0.95,36685,0.7458906910181273,39.123786509712595,142.21650083563577
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,5,q4_standardized_residual_conformal,0.95,36685,0.9310344827586207,63.38322895105104,89.93078693950629
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,6,raw_gaussian,0.8,36685,0.5319885511789559,25.53210503899572,80.22975962979277
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,6,q4_standardized_residual_conformal,0.8,36685,0.7207578029167234,38.38233024502368,68.46009266696885
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,6,raw_gaussian,0.9,36685,0.6466403162055336,32.768730066287425,111.50228259835237
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,6,q4_standardized_residual_conformal,0.9,36685,0.8460406160556085,50.99064449623746,82.57056305180159
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,6,raw_gaussian,0.95,36685,0.729562491481532,39.04425536267843,155.51062053509327
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,6,q4_standardized_residual_conformal,0.95,36685,0.9267548044159738,65.05213517486042,94.68647164400146
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,7,raw_gaussian,0.8,36685,0.5209213575030667,25.491969449737347,84.25739528570472
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,7,q4_standardized_residual_conformal,0.8,36685,0.7201308436690745,39.519659481359035,71.03001549430287
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,7,raw_gaussian,0.9,36685,0.6328199536595339,32.717170709047885,118.70496212206979
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,7,q4_standardized_residual_conformal,0.9,36685,0.8448957339512062,52.42781382088639,85.92223128344708
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,7,raw_gaussian,0.95,36685,0.7142973967561673,38.983066450649304,168.23541429878048
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,7,q4_standardized_residual_conformal,0.95,36685,0.9245740765980646,66.69174626230595,98.97892880680128
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,1,raw_gaussian,0.8,36685,0.7784107946026987,23.042856041133874,34.58856835549916
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,1,q4_standardized_residual_conformal,0.8,36685,0.8140929535232384,25.15314087210524,34.742052085432746
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,1,raw_gaussian,0.9,36685,0.8711735041570124,29.57385186183133,42.55138960586169
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,1,q4_standardized_residual_conformal,0.9,36685,0.9131525146517651,34.35861815068715,42.8916233667795
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,1,raw_gaussian,0.95,36685,0.9188496660760529,35.23672185764528,51.03464383484068
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,1,q4_standardized_residual_conformal,0.95,36685,0.963145699877334,44.38378273491393,51.65910707161982
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,2,raw_gaussian,0.8,36685,0.7385034755349598,23.037212031400472,38.335746742219484
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,2,q4_standardized_residual_conformal,0.8,36685,0.8082595066103312,27.259782998566195,38.14106160060076
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,2,raw_gaussian,0.9,36685,0.8387624369633365,29.567763784270483,47.586312902813944
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,2,q4_standardized_residual_conformal,0.9,36685,0.9160147199127708,37.90272876347089,47.11792756907154
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,2,raw_gaussian,0.95,36685,0.8972332015810277,35.22987132572437,58.032892857217675
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,2,q4_standardized_residual_conformal,0.95,36685,0.9639907319067739,48.913387126032134,56.67563334146742
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,3,raw_gaussian,0.8,36685,0.7204852119394848,23.031633836254098,40.22943012073254
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,3,q4_standardized_residual_conformal,0.8,36685,0.8043887147335423,28.03426598519135,39.67368347560723
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,3,raw_gaussian,0.9,36685,0.8245877061469266,29.560781999499167,50.188891941842506
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,3,q4_standardized_residual_conformal,0.9,36685,0.9081640997682977,38.15214128282312,48.68610671231477
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,3,raw_gaussian,0.95,36685,0.8853482349734224,35.22301804329088,61.64432669591881
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,3,q4_standardized_residual_conformal,0.95,36685,0.9610467493525964,49.73935454805533,58.49495939183767
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,4,raw_gaussian,0.8,36685,0.7085457271364318,23.030518919123935,41.6877516127308
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,4,q4_standardized_residual_conformal,0.8,36685,0.7922584162464222,27.96189887846433,40.786255264150974
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,4,raw_gaussian,0.9,36685,0.8152650947253646,29.5593510188546,52.25051501639204
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,4,q4_standardized_residual_conformal,0.9,36685,0.9075371405206488,39.04742278023728,50.00459984136004
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,4,raw_gaussian,0.95,36685,0.8764345100177184,35.22212997491529,64.61796902097228
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,4,q4_standardized_residual_conformal,0.95,36685,0.9596292762709554,50.740611697547415,59.99309134559864
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,5,raw_gaussian,0.8,36685,0.6973149788741992,23.029177089445486,43.10295488280085
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,5,q4_standardized_residual_conformal,0.8,36685,0.7934032983508246,28.606507937609972,41.872341899318165
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,5,raw_gaussian,0.9,36685,0.8061060378901458,29.557628799107317,54.263821702475354
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,5,q4_standardized_residual_conformal,0.9,36685,0.9093362409704239,40.322999740239176,51.31630720078969
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,5,raw_gaussian,0.95,36685,0.8691290718277225,35.220087043260904,67.57675908599397
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,5,q4_standardized_residual_conformal,0.95,36685,0.9591931307073736,51.87931054927669,61.39180481402348
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,6,raw_gaussian,0.8,36685,0.6868202262505111,23.02893576186014,44.5969940572294
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,6,q4_standardized_residual_conformal,0.8,36685,0.7899413929398937,29.10646226886053,42.99257444557251
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,6,raw_gaussian,0.9,36685,0.7961019490254873,29.557319058504827,56.42824902340231
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,6,q4_standardized_residual_conformal,0.9,36685,0.9012948071418836,40.162015277448724,52.46968482676735
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,6,raw_gaussian,0.95,36685,0.8617963745400027,35.21971796456873,70.73741005049936
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,6,q4_standardized_residual_conformal,0.95,36685,0.9567943301076735,52.35439865862398,62.648312039629026
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,7,raw_gaussian,0.8,36685,0.6764072509199945,23.029904397894644,46.177509512645685
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,7,q4_standardized_residual_conformal,0.8,36685,0.7868065967016492,29.536262140603988,44.18417458830115
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,7,raw_gaussian,0.9,36685,0.7870246694834401,29.55856228939571,58.80816450563559
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,7,q4_standardized_residual_conformal,0.9,36685,0.8979419381218482,40.72496484168547,53.8756770721033
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,7,raw_gaussian,0.95,36685,0.853645904320567,35.221199365546106,74.27946361102299
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,7,q4_standardized_residual_conformal,0.95,36685,0.9556494480032711,53.25997849381977,64.14447797866573
+Q4 2024 development,All-facility Bayesian Ridge,1,raw_gaussian,0.8,5504,0.7850654069767442,23.45109050451317,40.435163300045026
+Q4 2024 development,All-facility Bayesian Ridge,1,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,24.31595144236567,40.496471940271626
+Q4 2024 development,All-facility Bayesian Ridge,1,raw_gaussian,0.9,5504,0.8666424418604651,30.099148804772213,53.98864307791859
+Q4 2024 development,All-facility Bayesian Ridge,1,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,34.02665546563542,53.938193676513535
+Q4 2024 development,All-facility Bayesian Ridge,1,raw_gaussian,0.95,5504,0.912609011627907,35.86534792886214,72.66300825618644
+Q4 2024 development,All-facility Bayesian Ridge,1,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,43.81761628609723,71.21071844805971
+Q4 2024 development,All-facility Bayesian Ridge,2,raw_gaussian,0.8,5504,0.7614462209302325,23.450844255881496,44.12344718938067
+Q4 2024 development,All-facility Bayesian Ridge,2,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,26.230886019170242,44.177201646403226
+Q4 2024 development,All-facility Bayesian Ridge,2,raw_gaussian,0.9,5504,0.8444767441860465,30.098832748075132,59.849576169842614
+Q4 2024 development,All-facility Bayesian Ridge,2,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,36.6255206385737,59.14166800983295
+Q4 2024 development,All-facility Bayesian Ridge,2,raw_gaussian,0.95,5504,0.8948037790697675,35.86497132407907,82.26257226975252
+Q4 2024 development,All-facility Bayesian Ridge,2,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,47.87691006070179,78.56049704759928
+Q4 2024 development,All-facility Bayesian Ridge,3,raw_gaussian,0.8,5504,0.7498183139534884,23.450616111500384,45.32644720701979
+Q4 2024 development,All-facility Bayesian Ridge,3,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,26.45370972687202,45.28026481878872
+Q4 2024 development,All-facility Bayesian Ridge,3,raw_gaussian,0.9,5504,0.8395712209302325,30.098539927932084,61.87321855882098
+Q4 2024 development,All-facility Bayesian Ridge,3,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,37.0813654696971,60.827820896958094
+Q4 2024 development,All-facility Bayesian Ridge,3,raw_gaussian,0.95,5504,0.8900799418604651,35.864622407357906,85.61234539571048
+Q4 2024 development,All-facility Bayesian Ridge,3,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,48.69677110670762,81.25057780391074
+Q4 2024 development,All-facility Bayesian Ridge,4,raw_gaussian,0.8,5504,0.7496366279069767,23.4505227578896,46.20085551348631
+Q4 2024 development,All-facility Bayesian Ridge,4,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,26.834634573348097,46.11854597331353
+Q4 2024 development,All-facility Bayesian Ridge,4,raw_gaussian,0.9,5504,0.8372093023255814,30.09842010986982,63.35197938486902
+Q4 2024 development,All-facility Bayesian Ridge,4,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,37.982815433237455,62.193298848711876
+Q4 2024 development,All-facility Bayesian Ridge,4,raw_gaussian,0.95,5504,0.8869912790697675,35.864479635330724,88.25666128240097
+Q4 2024 development,All-facility Bayesian Ridge,4,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,50.44683999548287,83.36213645358852
+Q4 2024 development,All-facility Bayesian Ridge,5,raw_gaussian,0.8,5504,0.7423691860465116,23.4504253367463,46.874948524057515
+Q4 2024 development,All-facility Bayesian Ridge,5,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,27.12395199023754,46.687584785637135
+Q4 2024 development,All-facility Bayesian Ridge,5,raw_gaussian,0.9,5504,0.8366642441860465,30.09829507118608,64.33694026673271
+Q4 2024 development,All-facility Bayesian Ridge,5,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,38.483662357654616,62.775896321743495
+Q4 2024 development,All-facility Bayesian Ridge,5,raw_gaussian,0.95,5504,0.8802688953488372,35.86433064254936,89.67026356444305
+Q4 2024 development,All-facility Bayesian Ridge,5,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,50.93688661151589,84.03349283687558
+Q4 2024 development,All-facility Bayesian Ridge,6,raw_gaussian,0.8,5504,0.7398255813953488,23.45035346757945,47.18998360789435
+Q4 2024 development,All-facility Bayesian Ridge,6,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,27.53519245198594,46.9917444246358
+Q4 2024 development,All-facility Bayesian Ridge,6,raw_gaussian,0.9,5504,0.8332122093023255,30.098202828109056,64.74649629661063
+Q4 2024 development,All-facility Bayesian Ridge,6,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,38.80468860134203,63.09432011533997
+Q4 2024 development,All-facility Bayesian Ridge,6,raw_gaussian,0.95,5504,0.8804505813953488,35.864220728143714,90.28071641914688
+Q4 2024 development,All-facility Bayesian Ridge,6,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,50.95336258775056,84.19102152309834
+Q4 2024 development,All-facility Bayesian Ridge,7,raw_gaussian,0.8,5504,0.7331031976744186,23.4503116652064,47.790754624269326
+Q4 2024 development,All-facility Bayesian Ridge,7,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,27.7837173912572,47.454045230883565
+Q4 2024 development,All-facility Bayesian Ridge,7,raw_gaussian,0.9,5504,0.8293968023255814,30.0981491753441,65.50410153774881
+Q4 2024 development,All-facility Bayesian Ridge,7,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,39.09127649973964,63.56614965289007
+Q4 2024 development,All-facility Bayesian Ridge,7,raw_gaussian,0.95,5504,0.8795421511627907,35.86415679693108,91.35121194540278
+Q4 2024 development,All-facility Bayesian Ridge,7,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,51.55955921844272,84.48346771238184
+Q4 2024 development,Bayesian last-layer MLP,1,raw_gaussian,0.8,5504,0.7198401162790697,23.10716001055604,42.05131728684636
+Q4 2024 development,Bayesian last-layer MLP,1,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,27.589987496842003,41.71441209414107
+Q4 2024 development,Bayesian last-layer MLP,1,raw_gaussian,0.9,5504,0.831031976744186,29.657718794763838,54.515128696979396
+Q4 2024 development,Bayesian last-layer MLP,1,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,35.719689246057946,53.474978603367035
+Q4 2024 development,Bayesian last-layer MLP,1,raw_gaussian,0.95,5504,0.8962572674418605,35.33935162917006,71.53636035469839
+Q4 2024 development,Bayesian last-layer MLP,1,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,44.47710797220646,68.60817806587727
+Q4 2024 development,Bayesian last-layer MLP,2,raw_gaussian,0.8,5504,0.6569767441860465,23.10687093853231,47.66159919011554
+Q4 2024 development,Bayesian last-layer MLP,2,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,30.512206525273207,45.82374961171642
+Q4 2024 development,Bayesian last-layer MLP,2,raw_gaussian,0.9,5504,0.7877906976744186,29.657347774838094,61.89256502832175
+Q4 2024 development,Bayesian last-layer MLP,2,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,39.4802071061108,58.34335768735062
+Q4 2024 development,Bayesian last-layer MLP,2,raw_gaussian,0.95,5504,0.8615552325581395,35.33890953166054,81.8618448078977
+Q4 2024 development,Bayesian last-layer MLP,2,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,48.929746711701185,74.68000795916488
+Q4 2024 development,Bayesian last-layer MLP,3,raw_gaussian,0.8,5504,0.6037427325581395,23.106227067459006,51.72957689153146
+Q4 2024 development,Bayesian last-layer MLP,3,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,32.65362853474629,48.01195447887948
+Q4 2024 development,Bayesian last-layer MLP,3,raw_gaussian,0.9,5504,0.7467296511627907,29.65652137526223,66.72121683052119
+Q4 2024 development,Bayesian last-layer MLP,3,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,41.33089893845254,60.72842187743349
+Q4 2024 development,Bayesian last-layer MLP,3,raw_gaussian,0.95,5504,0.8382994186046512,35.33792481582991,87.8884934101008
+Q4 2024 development,Bayesian last-layer MLP,3,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,50.73928756110393,77.64945790498325
+Q4 2024 development,Bayesian last-layer MLP,4,raw_gaussian,0.8,5504,0.571765988372093,23.10618755802247,55.137510254211364
+Q4 2024 development,Bayesian last-layer MLP,4,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,34.00844538382485,49.80386994338988
+Q4 2024 development,Bayesian last-layer MLP,4,raw_gaussian,0.9,5504,0.7180232558139535,29.656470665449433,71.283216594248
+Q4 2024 development,Bayesian last-layer MLP,4,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,42.559793921674334,62.60999000251717
+Q4 2024 development,Bayesian last-layer MLP,4,raw_gaussian,0.95,5504,0.8183139534883721,35.337864391361045,93.75034224735064
+Q4 2024 development,Bayesian last-layer MLP,4,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,52.10369663629652,79.71161474032
+Q4 2024 development,Bayesian last-layer MLP,5,raw_gaussian,0.8,5504,0.5474200581395349,23.106273718177246,57.67618008281324
+Q4 2024 development,Bayesian last-layer MLP,5,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,35.19590962876102,50.89008792625449
+Q4 2024 development,Bayesian last-layer MLP,5,raw_gaussian,0.9,5504,0.6993095930232558,29.65658125081087,74.52417551734203
+Q4 2024 development,Bayesian last-layer MLP,5,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,43.8351186412239,63.64165395558774
+Q4 2024 development,Bayesian last-layer MLP,5,raw_gaussian,0.95,5504,0.8025072674418605,35.33799616194664,97.5746595804964
+Q4 2024 development,Bayesian last-layer MLP,5,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,53.54173054043787,80.41044146902885
+Q4 2024 development,Bayesian last-layer MLP,6,raw_gaussian,0.8,5504,0.5247093023255814,23.106438209496524,59.681104528107085
+Q4 2024 development,Bayesian last-layer MLP,6,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,35.896845685940576,51.53547351229115
+Q4 2024 development,Bayesian last-layer MLP,6,raw_gaussian,0.9,5504,0.6795058139534884,29.656792373133534,76.88027310727695
+Q4 2024 development,Bayesian last-layer MLP,6,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,44.602961307558935,63.919669270311
+Q4 2024 development,Bayesian last-layer MLP,6,raw_gaussian,0.95,5504,0.7872456395348837,35.33824772971047,100.12388537507849
+Q4 2024 development,Bayesian last-layer MLP,6,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,53.81884238456299,80.31134429838542
+Q4 2024 development,Bayesian last-layer MLP,7,raw_gaussian,0.8,5504,0.504905523255814,23.10676150709703,62.40310905066571
+Q4 2024 development,Bayesian last-layer MLP,7,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,36.93192582452736,52.63219621194035
+Q4 2024 development,Bayesian last-layer MLP,7,raw_gaussian,0.9,5504,0.659156976744186,29.657207321111485,80.53885371436125
+Q4 2024 development,Bayesian last-layer MLP,7,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,45.64858779125536,64.85287860564331
+Q4 2024 development,Bayesian last-layer MLP,7,raw_gaussian,0.95,5504,0.7707122093023255,35.338742170722675,104.91386027824254
+Q4 2024 development,Bayesian last-layer MLP,7,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,54.88465940258775,81.11179409560806
+Q4 2024 development,Facility-only Bayesian Ridge,1,raw_gaussian,0.8,5504,0.7354651162790697,22.814192351775784,43.40876790684702
+Q4 2024 development,Facility-only Bayesian Ridge,1,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,26.398113625058084,42.70015730699059
+Q4 2024 development,Facility-only Bayesian Ridge,1,raw_gaussian,0.9,5504,0.8395712209302325,29.281698875565805,56.439326019476034
+Q4 2024 development,Facility-only Bayesian Ridge,1,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,34.63533201389079,54.453417793792056
+Q4 2024 development,Facility-only Bayesian Ridge,1,raw_gaussian,0.95,5504,0.9022529069767442,34.89129625997365,73.97981119856424
+Q4 2024 development,Facility-only Bayesian Ridge,1,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,42.669449441652745,69.25997433536759
+Q4 2024 development,Facility-only Bayesian Ridge,2,raw_gaussian,0.8,5504,0.6827761627906976,22.68096275258904,49.32226240416009
+Q4 2024 development,Facility-only Bayesian Ridge,2,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,29.24747899391571,47.204909124951
+Q4 2024 development,Facility-only Bayesian Ridge,2,raw_gaussian,0.9,5504,0.7977834302325582,29.11070053626256,65.31243212687664
+Q4 2024 development,Facility-only Bayesian Ridge,2,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,38.837499545446434,60.02827580217101
+Q4 2024 development,Facility-only Bayesian Ridge,2,raw_gaussian,0.95,5504,0.8635537790697675,34.687539171221815,87.4312908046239
+Q4 2024 development,Facility-only Bayesian Ridge,2,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,48.24508635252853,76.3610439941786
+Q4 2024 development,Facility-only Bayesian Ridge,3,raw_gaussian,0.8,5504,0.6575218023255814,22.554713611817345,52.99650682279558
+Q4 2024 development,Facility-only Bayesian Ridge,3,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,31.23827119574029,49.732813991918036
+Q4 2024 development,Facility-only Bayesian Ridge,3,raw_gaussian,0.9,5504,0.7639898255813954,28.948661518340106,71.06892956819847
+Q4 2024 development,Facility-only Bayesian Ridge,3,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,41.346124868061935,63.0349984166895
+Q4 2024 development,Facility-only Bayesian Ridge,3,raw_gaussian,0.95,5504,0.8375726744186046,34.49445777235786,96.29722217509605
+Q4 2024 development,Facility-only Bayesian Ridge,3,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,50.69074506345848,79.99925883120686
+Q4 2024 development,Facility-only Bayesian Ridge,4,raw_gaussian,0.8,5504,0.6486191860465116,22.500180716136228,55.52402387870307
+Q4 2024 development,Facility-only Bayesian Ridge,4,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,32.300569100130595,51.571633552594
+Q4 2024 development,Facility-only Bayesian Ridge,4,raw_gaussian,0.9,5504,0.751453488372093,28.878669304479295,75.33107115180047
+Q4 2024 development,Facility-only Bayesian Ridge,4,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,42.531889909274426,65.52536849418078
+Q4 2024 development,Facility-only Bayesian Ridge,4,raw_gaussian,0.95,5504,0.8239462209302325,34.411056905485786,103.2489211587034
+Q4 2024 development,Facility-only Bayesian Ridge,4,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,52.93526675748993,83.15274488389198
+Q4 2024 development,Facility-only Bayesian Ridge,5,raw_gaussian,0.8,5504,0.6326308139534884,22.450671262991317,57.60200048322918
+Q4 2024 development,Facility-only Bayesian Ridge,5,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,33.154122000383914,52.986982800507704
+Q4 2024 development,Facility-only Bayesian Ridge,5,raw_gaussian,0.9,5504,0.7403706395348837,28.81512460931193,78.72883464703972
+Q4 2024 development,Facility-only Bayesian Ridge,5,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,43.851576175609374,67.36012268387464
+Q4 2024 development,Facility-only Bayesian Ridge,5,raw_gaussian,0.95,5504,0.8144985465116279,34.33533873099543,108.91569371693579
+Q4 2024 development,Facility-only Bayesian Ridge,5,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,55.6572456858936,85.19108896329277
+Q4 2024 development,Facility-only Bayesian Ridge,6,raw_gaussian,0.8,5504,0.6262718023255814,22.413609753714162,59.24986324769814
+Q4 2024 development,Facility-only Bayesian Ridge,6,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,33.69723766843387,54.112648273053225
+Q4 2024 development,Facility-only Bayesian Ridge,6,raw_gaussian,0.9,5504,0.7300145348837209,28.76755667713207,81.54406342234618
+Q4 2024 development,Facility-only Bayesian Ridge,6,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,44.7781433166744,68.78272580987401
+Q4 2024 development,Facility-only Bayesian Ridge,6,raw_gaussian,0.95,5504,0.8068677325581395,34.278658043812115,113.55279115984406
+Q4 2024 development,Facility-only Bayesian Ridge,6,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,57.14762311374969,86.87252470628084
+Q4 2024 development,Facility-only Bayesian Ridge,7,raw_gaussian,0.8,5504,0.6135537790697675,22.400878741917044,61.09294145285436
+Q4 2024 development,Facility-only Bayesian Ridge,7,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,34.73097922587164,55.354602575417154
+Q4 2024 development,Facility-only Bayesian Ridge,7,raw_gaussian,0.9,5504,0.7211119186046512,28.75121660039052,84.68776772927798
+Q4 2024 development,Facility-only Bayesian Ridge,7,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,46.08699841946919,70.18844513719073
+Q4 2024 development,Facility-only Bayesian Ridge,7,raw_gaussian,0.95,5504,0.795421511627907,34.25918764146548,118.7413101655045
+Q4 2024 development,Facility-only Bayesian Ridge,7,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,58.651209556069006,88.68705054476335
+Q4 2024 development,kNN-10 Bayesian Ridge,1,raw_gaussian,0.8,5504,0.7672601744186046,22.7551190982816,40.6342980042587
+Q4 2024 development,kNN-10 Bayesian Ridge,1,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,24.83905272935277,40.69573765019104
+Q4 2024 development,kNN-10 Bayesian Ridge,1,raw_gaussian,0.9,5504,0.8528343023255814,29.20587917554115,54.18363658428328
+Q4 2024 development,kNN-10 Bayesian Ridge,1,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,33.93328012477735,53.74546199817624
+Q4 2024 development,kNN-10 Bayesian Ridge,1,raw_gaussian,0.95,5504,0.9071584302325582,34.80095151504799,72.90526653746811
+Q4 2024 development,kNN-10 Bayesian Ridge,1,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,43.85603237317524,70.30656207492483
+Q4 2024 development,kNN-10 Bayesian Ridge,2,raw_gaussian,0.8,5504,0.7351017441860465,22.74103179534813,44.61069134112706
+Q4 2024 development,kNN-10 Bayesian Ridge,2,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,26.909314853712292,44.405672357500166
+Q4 2024 development,kNN-10 Bayesian Ridge,2,raw_gaussian,0.9,5504,0.831031976744186,29.18779831797203,60.40750507442757
+Q4 2024 development,kNN-10 Bayesian Ridge,2,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,37.4192522714379,58.99503895154644
+Q4 2024 development,kNN-10 Bayesian Ridge,2,raw_gaussian,0.95,5504,0.881359011627907,34.77940684440715,83.08348717230204
+Q4 2024 development,kNN-10 Bayesian Ridge,2,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,48.32004364681022,77.5645836600968
+Q4 2024 development,kNN-10 Bayesian Ridge,3,raw_gaussian,0.8,5504,0.7196584302325582,22.727690014531063,46.21774548385432
+Q4 2024 development,kNN-10 Bayesian Ridge,3,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,27.66430343701439,45.8103342319593
+Q4 2024 development,kNN-10 Bayesian Ridge,3,raw_gaussian,0.9,5504,0.8197674418604651,29.17067432768014,62.881127836727906
+Q4 2024 development,kNN-10 Bayesian Ridge,3,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,37.65081366936998,61.015771430695295
+Q4 2024 development,kNN-10 Bayesian Ridge,3,raw_gaussian,0.95,5504,0.8793604651162791,34.75900235145179,87.2024326811728
+Q4 2024 development,kNN-10 Bayesian Ridge,3,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,49.114092940528955,80.88446695831125
+Q4 2024 development,kNN-10 Bayesian Ridge,4,raw_gaussian,0.8,5504,0.712390988372093,22.722601510777416,47.35177512046369
+Q4 2024 development,kNN-10 Bayesian Ridge,4,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,27.588049054874176,46.89940016413389
+Q4 2024 development,kNN-10 Bayesian Ridge,4,raw_gaussian,0.9,5504,0.8155886627906976,29.164143303818154,65.02947258663217
+Q4 2024 development,kNN-10 Bayesian Ridge,4,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,38.52656821837499,62.77658865298168
+Q4 2024 development,kNN-10 Bayesian Ridge,4,raw_gaussian,0.95,5504,0.872093023255814,34.75122015652459,90.96806229827929
+Q4 2024 development,kNN-10 Bayesian Ridge,4,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,50.09134345011063,83.06563036926688
+Q4 2024 development,kNN-10 Bayesian Ridge,5,raw_gaussian,0.8,5504,0.7105741279069767,22.717593386752085,48.284956327624144
+Q4 2024 development,kNN-10 Bayesian Ridge,5,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,28.219463206063143,47.656773450766124
+Q4 2024 development,kNN-10 Bayesian Ridge,5,raw_gaussian,0.9,5504,0.8105014534883721,29.157715446220564,66.3697794997259
+Q4 2024 development,kNN-10 Bayesian Ridge,5,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,39.77790824194941,63.67042334413591
+Q4 2024 development,kNN-10 Bayesian Ridge,5,raw_gaussian,0.95,5504,0.8680959302325582,34.743560891783574,93.03600446583465
+Q4 2024 development,kNN-10 Bayesian Ridge,5,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,51.2051769247484,83.88775876489491
+Q4 2024 development,kNN-10 Bayesian Ridge,6,raw_gaussian,0.8,5504,0.7025799418604651,22.713756059213342,48.723164210542286
+Q4 2024 development,kNN-10 Bayesian Ridge,6,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,28.708104037378853,47.97054608002179
+Q4 2024 development,kNN-10 Bayesian Ridge,6,raw_gaussian,0.9,5504,0.8057776162790697,29.152790289645054,66.8812937757761
+Q4 2024 development,kNN-10 Bayesian Ridge,6,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,39.612348016931776,63.99040799035469
+Q4 2024 development,kNN-10 Bayesian Ridge,6,raw_gaussian,0.95,5504,0.8655523255813954,34.73769220575094,93.80137923351641
+Q4 2024 development,kNN-10 Bayesian Ridge,6,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,51.66034489689114,84.32219644138341
+Q4 2024 development,kNN-10 Bayesian Ridge,7,raw_gaussian,0.8,5504,0.6969476744186046,22.711623994764118,49.49278337128345
+Q4 2024 development,kNN-10 Bayesian Ridge,7,q4_standardized_residual_conformal,0.8,5504,0.8001453488372093,29.128061860713125,48.520310558305596
+Q4 2024 development,kNN-10 Bayesian Ridge,7,raw_gaussian,0.9,5504,0.8005087209302325,29.15005381454995,67.89444342707773
+Q4 2024 development,kNN-10 Bayesian Ridge,7,q4_standardized_residual_conformal,0.9,5504,0.9002543604651163,40.162133229215854,64.56532133171778
+Q4 2024 development,kNN-10 Bayesian Ridge,7,raw_gaussian,0.95,5504,0.8639171511627907,34.7344314945587,95.17490544569829
+Q4 2024 development,kNN-10 Bayesian Ridge,7,q4_standardized_residual_conformal,0.95,5504,0.950218023255814,52.54679132881557,84.73410885749742

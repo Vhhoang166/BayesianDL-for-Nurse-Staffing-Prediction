@@ -1,0 +1,12 @@
+check,passed
+q4_target_count_64,1
+retrospective_target_count_667,1
+horizons_1_through_7_present,1
+six_probabilistic_methods_present,1
+probabilities_finite_and_bounded,1
+q4_only_calibration,1
+q4_only_alert_selection,1
+primary_threshold_single_config_source,1
+threshold_not_claimed_current_enforceable,1
+policy_category_mismatch_disclosed,1
+no_2025_results_used_for_model_or_cutoff_selection,1

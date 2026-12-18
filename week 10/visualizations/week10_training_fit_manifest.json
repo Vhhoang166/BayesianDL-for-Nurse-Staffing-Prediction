@@ -1,0 +1,43 @@
+{
+  "created_at_utc": "2026-10-02T07:32:02.648124+00:00",
+  "scope": "in-sample final-refit diagnostic and reporting revision",
+  "selection": "reuse saved Jul-Sep H1-selected settings, seeds, and MLP epochs; no new tuning",
+  "fit_period": "2024-01-01 to 2024-09-30",
+  "diagnostic_target_period": "2024-01-15 to 2024-09-30",
+  "forecast_accuracy_metrics_changed": false,
+  "diagnostic_runtime_versions": {
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "statsmodels": "0.14.5"
+  },
+  "refit_checks_passed": 60,
+  "refit_checks_total": 60,
+  "source_sha256": {
+    "week10_selected_daily_outcomes.csv": "df8928f30ab5763afa099fdf9f979dde043030a47bdbe2355fc2fbfd0ce647be",
+    "week10_selected_hyperparameters.csv": "e2f3b5d41089285287341a71581eb2d8998497499787ddf9d5bd55f1c8742f6d",
+    "week10_predictions.csv": "e4452935ec850792ecb9f8a655aea05ef9de9de25424cf41a2dca30afcaae111",
+    "pbj_data_florida_with_rating_q1_2024.csv": "255eef4147389c22aa3451edd19c81402b6e22d585cc637a787156342d4b0bca",
+    "pbj_data_florida_with_rating_q2_2024.csv": "1a1ada1702761e132520c61ceebf487d84f6433a5fb3b00313b371896735d6df",
+    "pbj_data_florida_with_rating_q3_2024.csv": "373ea8147dc0dd8674ac196aca5c4eb5add544dd4cfbf03fdc0ec671b9042987",
+    "pbj_data_florida_with_rating_q4_2024.csv": "fd8310d47f4d90f9d587ce75553697eed1c143fcfa509eefbbf7323f4298a74e"
+  },
+  "code_sha256": {
+    "code/week 10/build_week10_reports.py": "86a4cf71d7060cfb1b6a346626d33c94075670ec459b963328da965c5e0e6993",
+    "code/week 10/config/week10_config.json": "9b38db21ffb733e5dc1f62146d75105929096f86afafa8ff5c5ffea54cf779a7",
+    "code/week 10/create_week10_figures.py": "a839d1736ea2ca3731922b4c3b69895de924e060e4ed8f3ea91d8ae8bd839af6",
+    "code/week 10/create_week10_training_fit.py": "14a3955cf21b04c522febfdc629facb11e6dae4239b028824e663ad1735c803c",
+    "code/week 10/requirements-week10.txt": "2c96e8f55ca2976a8c20ddd3be49476d1396315a727342a3cce2ef1213cf3cad",
+    "code/week 10/run_week10.py": "3db0f4d4c4fd40f5d9903bab3988f355d048b9b775425436fc6ccfda6f6d146f",
+    "code/week 10/run_week10.sh": "4ee34f33f691dcf48f2bdf6486838986a7128bdac4bb3a5449cbe4c7caf981d4",
+    "code/week 10/src/__init__.py": "cb8814ea5f52eee43dac0fd11898b3c80a42ca6116536e95f1267c2e79a40ec4",
+    "code/week 10/src/week10_data.py": "a2f01b1346f7a0644a894429180a1373b977bbceee0fcaf3953e806a13657c80",
+    "code/week 10/src/week10_diagnostics.py": "b16798243fbfb251a3e419c8932aecf4ba5f028edc2c38c3de75c3cf67f3875f",
+    "code/week 10/src/week10_evaluation.py": "664531111520d46baa889d91d2486a886f71a264e43a84ddb1761fb1b40b1ee2",
+    "code/week 10/src/week10_features.py": "d73063177606742cc8236898fdb9ee9eeef70bc9f7d8d0cf5d840d75129a1b08",
+    "code/week 10/src/week10_forecasting.py": "ce5a6fd10ab825874e765e144051a6ecedfc524ef55f7d935341b8c20700407d",
+    "code/week 10/src/week10_models.py": "c4bb3ae976ea149490ecd851d3d88ddb91e9ee0dedf9a600f094728d831aec2f",
+    "code/week 10/src/week10_plots.py": "c0d4e78419d65cf7b9dedbbdbce54b3d1665e57e50db3835c743605b7bcb90f6",
+    "code/week 10/src/week10_validation.py": "4dc3367336f89529ac87d7f91b535e2da3821e030776ef98639706ec5157dad1"
+  }
+}

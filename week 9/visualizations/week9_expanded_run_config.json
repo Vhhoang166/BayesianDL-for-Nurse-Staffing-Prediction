@@ -1,0 +1,35 @@
+{
+  "status": "retrospective_not_confirmatory",
+  "outcome": "CNA minutes per resident-day",
+  "train_dates": [
+    "2024-01-01",
+    "2025-03-31"
+  ],
+  "similarity_dates": [
+    "2025-01-01",
+    "2025-03-31"
+  ],
+  "test_dates": [
+    "2025-04-01",
+    "2025-05-31"
+  ],
+  "eligible_facilities": 667,
+  "portfolio_size": 64,
+  "portfolio_selection": "deterministic stratification by preforecast rating, Q1 level quartile, and Q1 volatility quartile",
+  "n_clusters": 25,
+  "nearest_neighbor_k": [
+    5,
+    10,
+    20
+  ],
+  "random_peer_k": 10,
+  "random_repeats": 30,
+  "composite_weights": {
+    "dtw_z": 0.25,
+    "corr_z": 0.1,
+    "level_diff": 0.65
+  },
+  "facility_normalization": "each facility mean/std fitted on 2024-01-01 through 2025-03-31",
+  "test_outcomes_used_for_portfolio_or_peer_selection": false,
+  "random_seed": 42
+}

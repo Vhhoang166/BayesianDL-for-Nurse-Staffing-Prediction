@@ -1,0 +1,19 @@
+model,calibration_cohort,horizon,interval_level,coverage,mean_width,interval_score
+All-facility Bayesian Ridge,64 stratified Q4 facilities (primary),1,0.8,0.8237154150197629,24.7155235222242,33.013298994344076
+All-facility Bayesian Ridge,64 stratified Q4 facilities (primary),1,0.9,0.9251465176502658,34.57030133289472,41.621139313960406
+All-facility Bayesian Ridge,64 stratified Q4 facilities (primary),1,0.95,0.9669619735586752,44.44620219805378,50.767592442272054
+All-facility Bayesian Ridge,64 stratified Q4 facilities (primary),3,0.8,0.8216982417881968,26.888794090280857,36.169230016498794
+All-facility Bayesian Ridge,64 stratified Q4 facilities (primary),3,0.9,0.9245468175003408,37.673540764439984,45.438990903697736
+All-facility Bayesian Ridge,64 stratified Q4 facilities (primary),3,0.95,0.9702875834809868,49.394077885960215,56.09246096695771
+All-facility Bayesian Ridge,64 stratified Q4 facilities (primary),7,0.8,0.8207169142701377,28.24110698949076,38.38346660285828
+All-facility Bayesian Ridge,64 stratified Q4 facilities (primary),7,0.9,0.9244105220117214,39.72144856209626,48.128104040240984
+All-facility Bayesian Ridge,64 stratified Q4 facilities (primary),7,0.95,0.969633365135614,52.308592581912805,59.45745474455228
+All-facility Bayesian Ridge,all 673 eligible Q4 facilities (sensitivity),1,0.8,0.8135477715687611,24.085893061300826,32.86454559690845
+All-facility Bayesian Ridge,all 673 eligible Q4 facilities (sensitivity),1,0.9,0.9173231566035164,33.36874987278024,41.16813487014836
+All-facility Bayesian Ridge,all 673 eligible Q4 facilities (sensitivity),1,0.95,0.9631184407796102,43.065857015468545,50.110466240878914
+All-facility Bayesian Ridge,all 673 eligible Q4 facilities (sensitivity),3,0.8,0.8137385852528282,26.27677598919492,36.03833281680983
+All-facility Bayesian Ridge,all 673 eligible Q4 facilities (sensitivity),3,0.9,0.9154150197628459,36.303875360617624,44.94580474125512
+All-facility Bayesian Ridge,all 673 eligible Q4 facilities (sensitivity),3,0.95,0.9649448003271092,47.23323316672714,54.991436113997906
+All-facility Bayesian Ridge,all 673 eligible Q4 facilities (sensitivity),7,0.8,0.808095952023988,27.290190810862,38.20239287747199
+All-facility Bayesian Ridge,all 673 eligible Q4 facilities (sensitivity),7,0.9,0.9115169687883331,37.69021847396578,47.48580340286051
+All-facility Bayesian Ridge,all 673 eligible Q4 facilities (sensitivity),7,0.95,0.9618917813820362,49.00164699547165,57.86043007253529

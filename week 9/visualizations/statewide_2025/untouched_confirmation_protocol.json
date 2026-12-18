@@ -1,0 +1,21 @@
+{
+  "planned_untouched_quarter": "Q3 2025",
+  "planned_dates": [
+    "2025-07-01",
+    "2025-09-30"
+  ],
+  "required_filename": "pbj_data_florida_with_rating_q3_2025.csv",
+  "data_available": false,
+  "status": "blocked_until_data_arrives",
+  "frozen_confirmation_config": "visualizations/week9/statewide_2025/confirmation_config_q3_2025.json",
+  "frozen_confirmation_config_sha256": "b1e7d096b22c1507f8ff2fdda8a7dc3c430be7b3cb43d39bd966b40f77f96fc6",
+  "method_freeze_source": "visualizations/week9/rolling_origin_2024/frozen_selection.json",
+  "required_before_reading_results": [
+    "verify SHA-256 hash",
+    "clean git worktree",
+    "commit frozen code and configuration",
+    "record package versions",
+    "run exactly once without outcome-driven changes"
+  ],
+  "q2_2025_is_not_confirmation": true
+}

@@ -1,0 +1,89 @@
+{
+  "week": 9,
+  "random_seed": 42,
+  "primary_outcome": "cna_minutes_per_resident = 60 * Hrs_CNA / MDScensus",
+  "secondary_outcome": "rn_minutes_per_resident = 60 * Hrs_RN / MDScensus",
+  "periods": {
+    "development_train": {
+      "start": "2024-01-01",
+      "end": "2024-06-30"
+    },
+    "development_peer_selection": {
+      "start": "2024-07-01",
+      "end": "2024-09-30"
+    },
+    "development_validation": {
+      "start": "2024-10-01",
+      "end": "2024-12-31"
+    },
+    "final_peer_selection": {
+      "start": "2025-01-01",
+      "end": "2025-03-31"
+    },
+    "primary_test": {
+      "start": "2025-04-01",
+      "end": "2025-05-31"
+    },
+    "q2_robustness_extension": {
+      "start": "2025-06-01",
+      "end": "2025-06-30"
+    }
+  },
+  "final_refit_window": {
+    "start": "2024-01-01",
+    "end": "2025-03-31"
+  },
+  "clustering_and_neighbor_window": {
+    "start": "2025-01-01",
+    "end": "2025-03-31"
+  },
+  "eligibility": {
+    "minimum_date_coverage_each_required_period": 0.95,
+    "minimum_positive_census_fraction_each_required_period": 0.99,
+    "maximum_pretest_cna_zero_fraction": 0.01,
+    "test_staffing_values_used_for_selection": false
+  },
+  "week7_historical_composite_weights": {
+    "CNA": {
+      "standardized_dtw": 0.25,
+      "correlation_distance": 0.1,
+      "level_difference": 0.65
+    },
+    "RN": {
+      "standardized_dtw": 0.1,
+      "correlation_distance": 0.1,
+      "level_difference": 0.8
+    }
+  },
+  "primary_forecast_design": {
+    "type": "rolling_origin",
+    "horizon_days": 7,
+    "peer_set_frozen_at": "2025-03-31",
+    "evaluation_start": "2025-04-01",
+    "evaluation_end": "2025-05-31",
+    "confirmatory_status": "retrospective; April-May outcomes were already inspected in Week 8"
+  },
+  "secondary_forecast_design": {
+    "type": "fixed_origin_recursive_stress_test",
+    "origin": "2025-03-31",
+    "horizon_days": 61
+  },
+  "nearest_neighbor_k": [
+    5,
+    10,
+    20
+  ],
+  "prediction_interval_levels": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "future_confirmatory_test": {
+    "recommended_dates": {
+      "start": "2025-07-01",
+      "end": "2025-09-30"
+    },
+    "status": "requires Q3 2025 PBJ data not currently in the repository",
+    "rule": "freeze the Week 9 protocol before inspecting outcomes"
+  }
+}

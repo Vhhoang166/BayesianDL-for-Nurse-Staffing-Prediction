@@ -1,0 +1,7 @@
+check,status,detail
+atomic_periods_do_not_overlap,PASS,"{""development_train"": [""2024-01-01"", ""2024-06-30""], ""development_peer_selection"": [""2024-07-01"", ""2024-09-30""], ""development_validation"": [""2024-10-01"", ""2024-12-31""], ""final_peer_selection"": [""2025-01-01"", ""2025-03-31""], ""primary_test"": [""2025-04-01"", ""2025-05-31""], ""q2_robustness_extension"": [""2025-06-01"", ""2025-06-30""]}"
+all_required_files_and_columns_present,PASS,6 files checked
+all_rows_map_to_prespecified_periods,PASS,unmapped_rows=0
+no_duplicate_facility_dates,PASS,duplicate_rows=0
+primary_cna_cohort_is_nonempty,PASS,eligible_facilities=667
+q2_extension_excluded_from_selection,PASS,"2025-06-01 through 2025-06-30 is not used for cohort, peer, or model selection, but is not claimed as a pristine holdout"

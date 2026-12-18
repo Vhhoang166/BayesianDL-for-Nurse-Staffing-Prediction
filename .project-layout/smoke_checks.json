@@ -1,0 +1,305 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "no_new_broken_local_document_links",
+      "passed": true
+    },
+    {
+      "check": "all_python_sources_parse",
+      "passed": true
+    },
+    {
+      "check": "all_shell_scripts_parse",
+      "passed": true
+    },
+    {
+      "check": "all_javascript_export_scripts_parse",
+      "passed": true
+    },
+    {
+      "check": "week_11_original_method_freeze_still_verifies",
+      "passed": true
+    },
+    {
+      "check": "week_11_original_prior_week_freeze_still_verifies",
+      "passed": true
+    },
+    {
+      "check": "week_11_cohort_source_resolves",
+      "passed": true
+    },
+    {
+      "check": "week_11_rejects_wrong_expected_hash",
+      "passed": true
+    },
+    {
+      "check": "week_12_original_method_freeze_still_verifies",
+      "passed": true
+    },
+    {
+      "check": "week_12_original_prior_week_freeze_still_verifies",
+      "passed": true
+    },
+    {
+      "check": "week_12_cohort_resolves",
+      "passed": true
+    },
+    {
+      "check": "week_12_baseline_selections_resolves",
+      "passed": true
+    },
+    {
+      "check": "week_12_rejects_wrong_expected_hash",
+      "passed": true
+    },
+    {
+      "check": "week_12_runtime_protocol_verification",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-12-28_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-09-30_saved_forecast_replay",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-12-28_saved_forecast_replay",
+      "passed": true
+    }
+  ],
+  "existing_local_links_verified": 328,
+  "preexisting_missing_references": 6,
+  "new_broken_links": [],
+  "saved_predictions_replayed": 180
+}

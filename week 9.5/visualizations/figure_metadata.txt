@@ -1,0 +1,2 @@
+Representative facility selected deterministically for mixed direct-onset prevalence: 105416
+Lower panel uses the primary direct seven-day logistic onset probability and its Q4-selected cutoff.

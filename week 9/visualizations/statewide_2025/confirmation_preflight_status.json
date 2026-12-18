@@ -1,0 +1,14 @@
+{
+  "ready_for_one_time_confirmation": false,
+  "checks": {
+    "q3_2025_data_present": false,
+    "confirmation_config_hash_matches": true,
+    "git_worktree_clean": false
+  },
+  "confirmation_config_sha256": "b1e7d096b22c1507f8ff2fdda8a7dc3c430be7b3cb43d39bd966b40f77f96fc6",
+  "expected_confirmation_config_sha256": "b1e7d096b22c1507f8ff2fdda8a7dc3c430be7b3cb43d39bd966b40f77f96fc6",
+  "q3_2025_data_sha256": null,
+  "git_commit": "7698b9706a0278d0292951957bc0f42d7759af0a",
+  "git_changed_path_count": 32,
+  "next_action": "add the Q3 2025 file and create a clean frozen commit before any outcome inspection"
+}

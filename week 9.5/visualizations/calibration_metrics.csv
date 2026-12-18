@@ -1,0 +1,961 @@
+period,method,probability_version,horizon_group,risk_bin,bin_lower,bin_upper,observations,mean_predicted_risk,observed_event_rate
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,1,0.0,0.1,176219,0.018551693064716657,0.0268018772096085
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,2,0.1,0.2,29581,0.144919329800439,0.15449105844968053
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,18278,0.24665184327985504,0.2531458584090163
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,11513,0.3455826526276578,0.36176496134804137
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,5,0.4,0.5,7214,0.44512014960475355,0.4470474078181314
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,4496,0.5467259314892323,0.5547153024911032
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,2854,0.6462804629332942,0.6359495444989488
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,2120,0.7469786884339558,0.715566037735849
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,9,0.8,0.9,1724,0.8507852430360859,0.7998839907192575
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,10,0.9,1.0,2796,0.9603618252953948,0.8848354792560801
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h1,1,0.0,0.1,24419,0.01803227201945246,0.01977967975756583
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h1,2,0.1,0.2,4298,0.14564731643781528,0.14169381107491857
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h1,3,0.2,0.30000000000000004,2684,0.2472274028563339,0.22168405365126675
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h1,4,0.30000000000000004,0.4,1832,0.3459659296742369,0.34279475982532753
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h1,5,0.4,0.5,1185,0.44584542856850434,0.44641350210970465
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h1,6,0.5,0.6000000000000001,757,0.5460976594738924,0.5495376486129459
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,448,0.6475000167044198,0.6495535714285714
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h1,8,0.7000000000000001,0.8,325,0.7474505342011669,0.6984615384615385
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h1,9,0.8,0.9,265,0.8473003509526954,0.7962264150943397
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h1,10,0.9,1.0,472,0.9688944554428621,0.9533898305084746
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h3,1,0.0,0.1,25098,0.018575891089978487,0.026217228464419477
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h3,2,0.1,0.2,4235,0.144106976267067,0.15560802833530107
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h3,3,0.2,0.30000000000000004,2663,0.24682559473372545,0.254600075103267
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h3,4,0.30000000000000004,0.4,1640,0.34529871069269025,0.36402439024390243
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h3,5,0.4,0.5,1045,0.445096701837249,0.4411483253588517
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h3,6,0.5,0.6000000000000001,629,0.5470827766946309,0.5707472178060413
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,417,0.6449974728018009,0.6163069544364509
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h3,8,0.7000000000000001,0.8,308,0.7459107131922333,0.7305194805194806
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h3,9,0.8,0.9,236,0.8543145760943363,0.7923728813559322
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h3,10,0.9,1.0,414,0.9594676124470456,0.8816425120772947
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h7,1,0.0,0.1,25649,0.01879448320487949,0.029981675698857655
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h7,2,0.1,0.2,4182,0.14532562646055616,0.16977522716403634
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h7,3,0.2,0.30000000000000004,2535,0.24559604485833425,0.25956607495069034
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h7,4,0.30000000000000004,0.4,1548,0.34726513288759364,0.38372093023255816
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h7,5,0.4,0.5,902,0.4457523105054099,0.45121951219512196
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h7,6,0.5,0.6000000000000001,593,0.5472113605417341,0.5278246205733558
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,391,0.6466249664761776,0.629156010230179
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h7,8,0.7000000000000001,0.8,297,0.7490013548409574,0.7037037037037037
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h7,9,0.8,0.9,259,0.8495264356644115,0.8455598455598455
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,raw_model_probability,h7,10,0.9,1.0,329,0.9584655217251501,0.8267477203647416
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,1,0.0,0.1,222093,0.012927374361916977,0.06690440491145601
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,2,0.1,0.2,15387,0.14169565340586598,0.32280496523038926
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,6410,0.24315413451377882,0.42262090483619347
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,3296,0.34650205077113555,0.49484223300970875
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,5,0.4,0.5,2120,0.44803124926202564,0.5792452830188679
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,1581,0.5468260085887565,0.6021505376344086
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,1201,0.6501960463282008,0.6153205661948377
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,1151,0.7500606618675091,0.7237185056472633
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,9,0.8,0.9,983,0.8465361029231641,0.8077314343845371
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,10,0.9,1.0,2573,0.9790580560132056,0.8849591916051301
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h1,1,0.0,0.1,29004,0.016159101618250436,0.04040821955592332
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h1,2,0.1,0.2,3495,0.1421276666494293,0.274964234620887
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h1,3,0.2,0.30000000000000004,1569,0.2428432439317344,0.3830465264499681
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h1,4,0.30000000000000004,0.4,821,0.34639748493263417,0.4981729598051157
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h1,5,0.4,0.5,438,0.44706918141837826,0.5525114155251142
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h1,6,0.5,0.6000000000000001,348,0.547930471953944,0.6724137931034483
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,244,0.6483625692474762,0.6557377049180327
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h1,8,0.7000000000000001,0.8,163,0.7517214487857093,0.7116564417177914
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h1,9,0.8,0.9,190,0.8482629183973421,0.7631578947368421
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h1,10,0.9,1.0,413,0.9764393049930747,0.9661016949152542
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h3,1,0.0,0.1,31599,0.013889105279342456,0.06436912560524068
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h3,2,0.1,0.2,2301,0.14153876561459416,0.3407214254671882
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h3,3,0.2,0.30000000000000004,902,0.24397160143976984,0.43458980044345896
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h3,4,0.30000000000000004,0.4,449,0.3453986612400948,0.5055679287305123
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h3,5,0.4,0.5,332,0.4477985049774215,0.5662650602409639
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h3,6,0.5,0.6000000000000001,233,0.546683361344353,0.6094420600858369
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,154,0.6476831854344555,0.5909090909090909
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h3,8,0.7000000000000001,0.8,176,0.7487728966181354,0.7215909090909091
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h3,9,0.8,0.9,143,0.8438599309408598,0.8111888111888111
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h3,10,0.9,1.0,396,0.9769229225082301,0.8712121212121212
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h7,1,0.0,0.1,33205,0.010120086790362505,0.0812528233699744
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h7,2,0.1,0.2,1445,0.1412171773360059,0.3384083044982699
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h7,3,0.2,0.30000000000000004,624,0.24422495673224212,0.453525641025641
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h7,4,0.30000000000000004,0.4,318,0.34845877438626854,0.49056603773584906
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h7,5,0.4,0.5,221,0.44960860797332963,0.6063348416289592
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h7,6,0.5,0.6000000000000001,158,0.5447230928303517,0.5379746835443038
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,145,0.6523147302821879,0.6206896551724138
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h7,8,0.7000000000000001,0.8,169,0.7476019395386185,0.727810650887574
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h7,9,0.8,0.9,90,0.8434279453499296,0.8333333333333334
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,raw_model_probability,h7,10,0.9,1.0,310,0.9826457183580054,0.8516129032258064
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,overall_h1_h7,1,0.0,0.1,226030,0.0856818848730865,0.07429544750696811
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,overall_h1_h7,2,0.1,0.2,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,overall_h1_h7,5,0.4,0.5,21975,0.46559969147705355,0.4482366325369738
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,8790,0.5253567296567682,0.4944254835039818
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,overall_h1_h7,9,0.8,0.9,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,overall_h1_h7,10,0.9,1.0,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h1,1,0.0,0.1,32290,0.07829082505991102,0.06965004645401053
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h1,2,0.1,0.2,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h1,3,0.2,0.30000000000000004,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h1,4,0.30000000000000004,0.4,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h1,5,0.4,0.5,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h1,6,0.5,0.6000000000000001,4395,0.5274456871063119,0.49829351535836175
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h1,8,0.7000000000000001,0.8,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h1,9,0.8,0.9,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h1,10,0.9,1.0,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h3,1,0.0,0.1,32290,0.09027302293735022,0.07856921647568907
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h3,2,0.1,0.2,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h3,3,0.2,0.30000000000000004,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h3,4,0.30000000000000004,0.4,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h3,5,0.4,0.5,4395,0.45423576295153617,0.4343572241183163
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h3,6,0.5,0.6000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h3,8,0.7000000000000001,0.8,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h3,9,0.8,0.9,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h3,10,0.9,1.0,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h7,1,0.0,0.1,32290,0.07900761725436498,0.06940229173118613
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h7,2,0.1,0.2,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h7,3,0.2,0.30000000000000004,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h7,4,0.30000000000000004,0.4,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h7,5,0.4,0.5,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h7,6,0.5,0.6000000000000001,4395,0.5232677722072246,0.4905574516496018
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h7,8,0.7000000000000001,0.8,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h7,9,0.8,0.9,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,raw_model_probability,h7,10,0.9,1.0,0,,
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,1,0.0,0.1,153723,0.015584225173354452,0.04281727522882067
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,2,0.1,0.2,22644,0.14581145129520345,0.14462992404168876
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,18399,0.2478053929611289,0.1755530191858253
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,12942,0.34676991051268996,0.20947303353422964
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,5,0.4,0.5,10014,0.44898256920104185,0.2353704813261434
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,8924,0.5493033608572654,0.2636709995517705
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,7753,0.648238357431291,0.2814394427963369
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,6612,0.7494493239238811,0.28750756200846944
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,9,0.8,0.9,6104,0.8506851265592503,0.29685452162516385
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,10,0.9,1.0,9680,0.965914370058758,0.4737603305785124
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h1,1,0.0,0.1,22005,0.01715203648475011,0.03035673710520336
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h1,2,0.1,0.2,3754,0.145643833401863,0.1329248801278636
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h1,3,0.2,0.30000000000000004,2738,0.24721294155080675,0.183345507669832
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h1,4,0.30000000000000004,0.4,1992,0.34618735082445506,0.23694779116465864
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h1,5,0.4,0.5,1502,0.44942397358397573,0.2589880159786951
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h1,6,0.5,0.6000000000000001,1374,0.5478205661195392,0.3195050946142649
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,1047,0.6459013117711437,0.32855778414517667
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h1,8,0.7000000000000001,0.8,816,0.7497385397377784,0.3860294117647059
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h1,9,0.8,0.9,649,0.8509274020754782,0.41756548536209553
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h1,10,0.9,1.0,808,0.9628796895197431,0.6683168316831684
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h3,1,0.0,0.1,21943,0.01563705476399657,0.04238253657202753
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h3,2,0.1,0.2,3278,0.14621213672368305,0.14399023794996949
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h3,3,0.2,0.30000000000000004,2746,0.24738569122676973,0.18026219956300074
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h3,4,0.30000000000000004,0.4,1864,0.34757120724945695,0.2145922746781116
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h3,5,0.4,0.5,1381,0.4485858333910521,0.22157856625633598
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h3,6,0.5,0.6000000000000001,1283,0.5489611727852531,0.2829306313328137
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,1107,0.6483634151174881,0.28545618789521227
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h3,8,0.7000000000000001,0.8,960,0.74889914688178,0.27395833333333336
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h3,9,0.8,0.9,839,0.8499131740728998,0.29201430274135876
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h3,10,0.9,1.0,1284,0.9635314971051123,0.5109034267912772
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h7,1,0.0,0.1,21925,0.014809239698904058,0.04944127708095781
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h7,2,0.1,0.2,2953,0.14521763680463926,0.1500169319336268
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h7,3,0.2,0.30000000000000004,2391,0.2491833036984511,0.16771225428690925
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h7,4,0.30000000000000004,0.4,1787,0.346754888050681,0.1779518746502518
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h7,5,0.4,0.5,1423,0.44885466000110774,0.2410400562192551
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h7,6,0.5,0.6000000000000001,1178,0.5500372368117702,0.2198641765704584
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,1158,0.6493838618773612,0.2607944732297064
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h7,8,0.7000000000000001,0.8,1026,0.7501381047423846,0.2621832358674464
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h7,9,0.8,0.9,998,0.8513025607556591,0.27354709418837675
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,raw_model_probability,h7,10,0.9,1.0,1846,0.9684765937542122,0.3819068255687974
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,1,0.0,0.1,140515,0.020736471913731784,0.011692701846777924
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,2,0.1,0.2,28000,0.14661154349662744,0.06692857142857143
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,19840,0.24834858120145195,0.11829637096774194
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,16538,0.3483062071416353,0.17898173902527512
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,5,0.4,0.5,13312,0.44790506574005196,0.23948317307692307
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,10818,0.5482400725150128,0.31170271769273433
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,8761,0.6480930833250886,0.3956169387056272
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,6812,0.7476515209608491,0.47563123899001764
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,9,0.8,0.9,5447,0.8481735562164573,0.5957407747383882
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,10,0.9,1.0,6752,0.9676831698277208,0.8373815165876777
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h1,1,0.0,0.1,20584,0.021718775654361804,0.009764865915274
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h1,2,0.1,0.2,4324,0.14635202863719335,0.06914893617021277
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h1,3,0.2,0.30000000000000004,3064,0.24800891522650778,0.13609660574412533
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h1,4,0.30000000000000004,0.4,2414,0.3485310597566698,0.20215410107705054
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h1,5,0.4,0.5,1842,0.44821171776525226,0.27904451682953313
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h1,6,0.5,0.6000000000000001,1435,0.546870784561045,0.3909407665505226
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,1079,0.646989165227206,0.49582947173308617
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h1,8,0.7000000000000001,0.8,712,0.7455982242065777,0.5379213483146067
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h1,9,0.8,0.9,521,0.8470891296910533,0.744721689059501
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h1,10,0.9,1.0,710,0.9690498437539646,0.9197183098591549
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h3,1,0.0,0.1,20048,0.021023477921036794,0.011771747805267359
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h3,2,0.1,0.2,4227,0.14672207060780884,0.06458481192334989
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h3,3,0.2,0.30000000000000004,2857,0.24827059914704266,0.12145607280364018
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h3,4,0.30000000000000004,0.4,2430,0.34861725411060135,0.19506172839506172
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h3,5,0.4,0.5,1944,0.4477233052900982,0.25205761316872427
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h3,6,0.5,0.6000000000000001,1530,0.5473908604023233,0.3254901960784314
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,1171,0.6478260761130316,0.4175918018787361
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h3,8,0.7000000000000001,0.8,930,0.7466601578763042,0.4978494623655914
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h3,9,0.8,0.9,690,0.8466284750905193,0.6144927536231884
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h3,10,0.9,1.0,858,0.9676252812019654,0.8764568764568764
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h7,1,0.0,0.1,19871,0.019340093706660427,0.012329525439082079
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h7,2,0.1,0.2,3579,0.1464821562252979,0.06761665269628388
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h7,3,0.2,0.30000000000000004,2631,0.24909155060192062,0.10262257696693272
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h7,4,0.30000000000000004,0.4,2176,0.3492243744777112,0.15487132352941177
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h7,5,0.4,0.5,1847,0.4495034557406462,0.19653492149431512
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h7,6,0.5,0.6000000000000001,1632,0.5490544064408064,0.27328431372549017
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,1406,0.6484106257021512,0.317923186344239
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h7,8,0.7000000000000001,0.8,1191,0.7480851316650999,0.40218303946263645
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h7,9,0.8,0.9,1040,0.8488651811473302,0.5365384615384615
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,raw_model_probability,h7,10,0.9,1.0,1312,0.9671694526206047,0.7698170731707317
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,overall_h1_h7,1,0.0,0.1,155637,0.03357298535746583,0.020290804885727688
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,overall_h1_h7,2,0.1,0.2,40292,0.14576291815775227,0.1196515437307654
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,27477,0.2472131711067203,0.23794446264148197
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,12931,0.34428972026016413,0.4053050808135488
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,overall_h1_h7,5,0.4,0.5,7414,0.44556184062032306,0.43215538171027784
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,4299,0.5465561445680529,0.5696673645033729
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,3143,0.6466884199487877,0.6261533566656061
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,3743,0.7495384058590712,0.5402083889927866
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,overall_h1_h7,9,0.8,0.9,1520,0.8461427336195882,0.8381578947368421
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,overall_h1_h7,10,0.9,1.0,339,0.9188909849806042,0.9262536873156342
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h1,1,0.0,0.1,22217,0.033576033914311534,0.018499347346626456
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h1,2,0.1,0.2,5737,0.14553768495399141,0.11643716227993725
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h1,3,0.2,0.30000000000000004,3928,0.24698686542290985,0.2395621181262729
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h1,4,0.30000000000000004,0.4,1854,0.3442461558066631,0.40938511326860844
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h1,5,0.4,0.5,1064,0.44465659385164835,0.4398496240601504
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h1,6,0.5,0.6000000000000001,635,0.5470897187533622,0.5937007874015748
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,468,0.6482230008042574,0.6346153846153846
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h1,8,0.7000000000000001,0.8,522,0.7447167824621035,0.5440613026819924
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h1,9,0.8,0.9,212,0.8473152031013014,0.8820754716981132
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h1,10,0.9,1.0,48,0.9195199727363033,0.9791666666666666
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h3,1,0.0,0.1,22222,0.03371024752886883,0.02052020520205202
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h3,2,0.1,0.2,5778,0.14603689151929158,0.12149532710280374
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h3,3,0.2,0.30000000000000004,3935,0.2475716533740394,0.2360864040660737
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h3,4,0.30000000000000004,0.4,1833,0.34439760833355726,0.41243862520458263
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h3,5,0.4,0.5,1054,0.44600054472686385,0.43263757115749524
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h3,6,0.5,0.6000000000000001,613,0.5475009340303749,0.566068515497553
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,448,0.6475617857605452,0.6316964285714286
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h3,8,0.7000000000000001,0.8,539,0.74972572571542,0.5454545454545454
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h3,9,0.8,0.9,212,0.8469656401407302,0.8301886792452831
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h3,10,0.9,1.0,51,0.9190935105994541,0.9215686274509803
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h7,1,0.0,0.1,22344,0.03345614663167054,0.02121374865735768
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h7,2,0.1,0.2,5684,0.14613433818427468,0.12051372273047149
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h7,3,0.2,0.30000000000000004,3923,0.24709458419225006,0.23451440224318124
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h7,4,0.30000000000000004,0.4,1824,0.34500441743429444,0.40405701754385964
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h7,5,0.4,0.5,1064,0.4459297106728329,0.4426691729323308
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h7,6,0.5,0.6000000000000001,599,0.5465338285184139,0.5459098497495827
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,444,0.6446923960544434,0.6283783783783784
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h7,8,0.7000000000000001,0.8,530,0.7514407157384192,0.5188679245283019
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h7,9,0.8,0.9,227,0.8452376260495467,0.8281938325991189
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,raw_model_probability,h7,10,0.9,1.0,46,0.9185071479625514,0.8913043478260869
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,1,0.0,0.1,189841,0.023217672757744275,0.035055651834956625
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,2,0.1,0.2,30163,0.1422582768976517,0.21456751649371747
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,13857,0.24474672494448857,0.33448798441221045
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,7287,0.34478732076187074,0.4225332784410594
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,5,0.4,0.5,4672,0.44730821187844083,0.4940068493150685
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,3090,0.5473279457319695,0.5915857605177993
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,2070,0.6477821099174993,0.6700483091787439
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,1876,0.7453122730474679,0.7233475479744137
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,9,0.8,0.9,1695,0.8513581970163147,0.8106194690265487
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,10,0.9,1.0,2244,0.9542273908953481,0.8440285204991087
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h1,1,0.0,0.1,27098,0.0232783879172167,0.033434201786109674
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h1,2,0.1,0.2,4322,0.1427336431738594,0.21355853771402128
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h1,3,0.2,0.30000000000000004,1969,0.2446493509808599,0.3489080751650584
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h1,4,0.30000000000000004,0.4,1026,0.34346817126939794,0.4191033138401559
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h1,5,0.4,0.5,702,0.4462138338281979,0.4985754985754986
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h1,6,0.5,0.6000000000000001,436,0.5482407380222557,0.5871559633027523
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,302,0.650086890855147,0.6854304635761589
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h1,8,0.7000000000000001,0.8,263,0.7436606172418093,0.7718631178707225
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h1,9,0.8,0.9,246,0.8517727270236888,0.8373983739837398
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h1,10,0.9,1.0,321,0.9543262049462824,0.8442367601246106
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h3,1,0.0,0.1,27058,0.02331324386367109,0.03525759479636337
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h3,2,0.1,0.2,4382,0.14194306049418662,0.2126882701962574
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h3,3,0.2,0.30000000000000004,1968,0.24561628603779942,0.33434959349593496
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h3,4,0.30000000000000004,0.4,1021,0.34452500332405434,0.4299706170421156
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h3,5,0.4,0.5,680,0.4467870130272749,0.49558823529411766
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h3,6,0.5,0.6000000000000001,433,0.5462344885130151,0.5889145496535797
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,307,0.6470135443092297,0.6742671009771987
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h3,8,0.7000000000000001,0.8,273,0.743899883529738,0.7106227106227107
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h3,9,0.8,0.9,243,0.8509008197974083,0.8271604938271605
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h3,10,0.9,1.0,320,0.954850119759576,0.840625
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h7,1,0.0,0.1,27210,0.02309045720082147,0.0356486585814039
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h7,2,0.1,0.2,4283,0.14240133572213373,0.21363530235816017
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h7,3,0.2,0.30000000000000004,1968,0.2448202899822811,0.3328252032520325
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h7,4,0.30000000000000004,0.4,1024,0.3458056747739654,0.4296875
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h7,5,0.4,0.5,651,0.44740405077733314,0.48540706605222733
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h7,6,0.5,0.6000000000000001,438,0.5471278962762901,0.6095890410958904
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,299,0.6481339386297584,0.6555183946488294
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h7,8,0.7000000000000001,0.8,238,0.7446968100058262,0.7142857142857143
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h7,9,0.8,0.9,249,0.846120690364812,0.7791164658634538
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,raw_model_probability,h7,10,0.9,1.0,325,0.9527279622480369,0.8430769230769231
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,1,0.0,0.1,169060,0.015993903830658844,0.02736898142671241
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,2,0.1,0.2,26395,0.14538574020046857,0.14514112521310854
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,17780,0.24727441167737677,0.2106861642294713
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,11837,0.34678926811999927,0.27751964180113203
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,5,0.4,0.5,8368,0.44744752128036347,0.32970841300191206
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,6124,0.5488159089053389,0.4160679294578707
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,4873,0.6476431969425714,0.43812846295916275
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,3634,0.747023632439468,0.4870665932856357
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,9,0.8,0.9,3055,0.8501118543539548,0.6016366612111292
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,10,0.9,1.0,5669,0.9665246262441836,0.7849708943376257
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h1,1,0.0,0.1,23748,0.01611642443601213,0.019833249115715008
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h1,2,0.1,0.2,3998,0.14703564850958412,0.12931465732866435
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h1,3,0.2,0.30000000000000004,2627,0.24607333452520386,0.21279025504377616
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h1,4,0.30000000000000004,0.4,1806,0.3473436771068349,0.2718715393133998
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h1,5,0.4,0.5,1252,0.44777863485274166,0.3450479233226837
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h1,6,0.5,0.6000000000000001,989,0.5463484830137059,0.44287158746208294
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,692,0.6472062684748134,0.5028901734104047
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h1,8,0.7000000000000001,0.8,468,0.7488955643213087,0.6217948717948718
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h1,9,0.8,0.9,395,0.8498592048543195,0.7113924050632912
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h1,10,0.9,1.0,710,0.9656447533640371,0.8605633802816901
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h3,1,0.0,0.1,24131,0.016195157117934608,0.025858853756578676
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h3,2,0.1,0.2,3782,0.14508973541706593,0.15177154944473822
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h3,3,0.2,0.30000000000000004,2546,0.2466374237593464,0.20974076983503534
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h3,4,0.30000000000000004,0.4,1748,0.3464071119392523,0.2803203661327231
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h3,5,0.4,0.5,1129,0.4477095120528278,0.3365810451727192
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h3,6,0.5,0.6000000000000001,944,0.5478068520614079,0.4269067796610169
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,685,0.6477592020416059,0.4408759124087591
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h3,8,0.7000000000000001,0.8,491,0.7454525531299329,0.5030549898167006
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h3,9,0.8,0.9,435,0.8486086593806355,0.5908045977011495
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h3,10,0.9,1.0,794,0.966187693151042,0.7997481108312342
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h7,1,0.0,0.1,24388,0.01573093058408547,0.031982942430703626
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h7,2,0.1,0.2,3621,0.14505025188677628,0.15520574426953881
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h7,3,0.2,0.30000000000000004,2470,0.24782182431226746,0.20647773279352227
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h7,4,0.30000000000000004,0.4,1607,0.3475421017931626,0.2744243932794026
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h7,5,0.4,0.5,1194,0.4475554423729221,0.3224455611390285
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h7,6,0.5,0.6000000000000001,767,0.5515581819716991,0.35984354628422427
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,692,0.6493695619421855,0.41040462427745666
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h7,8,0.7000000000000001,0.8,588,0.7468366318041095,0.44047619047619047
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h7,9,0.8,0.9,462,0.8491919803943759,0.5324675324675324
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,raw_model_probability,h7,10,0.9,1.0,896,0.9678492771383791,0.7299107142857143
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,1,0.0,0.1,23798,0.01968689531351988,0.02722917892259854
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,2,0.1,0.2,5098,0.14708305473942065,0.15358964299725383
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,3481,0.24679355226577762,0.2657282390117782
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,2350,0.34659909655986976,0.4046808510638298
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,5,0.4,0.5,1710,0.4470894010689256,0.47017543859649125
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,1074,0.5443480059309593,0.5437616387337058
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,571,0.643132140312842,0.5078809106830122
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,208,0.7413997001240019,0.4807692307692308
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,9,0.8,0.9,93,0.8409677665972071,0.5698924731182796
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,overall_h1_h7,10,0.9,1.0,145,0.9610572324678722,0.8896551724137931
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h1,1,0.0,0.1,3345,0.01795235032800373,0.021823617339312408
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h1,2,0.1,0.2,691,0.14671675483657268,0.13024602026049203
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h1,3,0.2,0.30000000000000004,478,0.24690599398939053,0.2489539748953975
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h1,4,0.30000000000000004,0.4,383,0.34426195067747517,0.3394255874673629
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h1,5,0.4,0.5,257,0.45124829072933387,0.48249027237354086
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h1,6,0.5,0.6000000000000001,164,0.5409459305762362,0.5792682926829268
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,91,0.6433292714924715,0.6153846153846154
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h1,8,0.7000000000000001,0.8,45,0.7377396513488921,0.5111111111111111
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h1,9,0.8,0.9,24,0.8433497551706594,0.5833333333333334
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h1,10,0.9,1.0,26,0.959219342820884,0.8846153846153846
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h3,1,0.0,0.1,3395,0.01935565436503099,0.026509572901325478
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h3,2,0.1,0.2,722,0.14576507140482545,0.14958448753462603
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h3,3,0.2,0.30000000000000004,501,0.2440763720506484,0.25948103792415167
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h3,4,0.30000000000000004,0.4,352,0.3487431246318633,0.42045454545454547
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h3,5,0.4,0.5,247,0.447732969308092,0.4979757085020243
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h3,6,0.5,0.6000000000000001,140,0.5439135935678885,0.5285714285714286
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,84,0.6413856103600295,0.5119047619047619
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h3,8,0.7000000000000001,0.8,30,0.7401731911384802,0.43333333333333335
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h3,9,0.8,0.9,14,0.8332753739099547,0.5714285714285714
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h3,10,0.9,1.0,19,0.9645144113685153,0.8947368421052632
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h7,1,0.0,0.1,3430,0.02054593257598008,0.029154518950437316
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h7,2,0.1,0.2,768,0.1478367920329695,0.17578125
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h7,3,0.2,0.30000000000000004,499,0.24928201274459888,0.2745490981963928
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h7,4,0.30000000000000004,0.4,290,0.3434591414449369,0.4068965517241379
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h7,5,0.4,0.5,249,0.4450444703348969,0.4497991967871486
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h7,6,0.5,0.6000000000000001,138,0.5463269934111131,0.5217391304347826
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,78,0.6422249347089847,0.48717948717948717
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h7,8,0.7000000000000001,0.8,23,0.7478355764231785,0.34782608695652173
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h7,9,0.8,0.9,9,0.8553389640605089,0.6666666666666666
+Q4 2024 development,All-facility Bayesian Ridge,raw_model_probability,h7,10,0.9,1.0,20,0.9585730918270212,0.9
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,1,0.0,0.1,25421,0.020077005102566103,0.033908972896424215
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,2,0.1,0.2,5026,0.14586538235096738,0.19399124552327895
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,3050,0.24771305233449367,0.31278688524590165
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,2248,0.3468387354960926,0.46886120996441283
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,5,0.4,0.5,1330,0.44577246199912185,0.47443609022556393
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,726,0.5445505241597587,0.512396694214876
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,359,0.6450896969123944,0.49303621169916434
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,174,0.7423431338544585,0.5517241379310345
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,9,0.8,0.9,80,0.8434140234316001,0.5375
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,overall_h1_h7,10,0.9,1.0,114,0.9519116891637818,0.9035087719298246
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h1,1,0.0,0.1,3473,0.018843693316008554,0.022458969190901238
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h1,2,0.1,0.2,662,0.14826033472210914,0.15256797583081572
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h1,3,0.2,0.30000000000000004,490,0.25064659707938686,0.25918367346938775
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h1,4,0.30000000000000004,0.4,353,0.34395896592943065,0.4192634560906516
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h1,5,0.4,0.5,225,0.44914950932565123,0.5022222222222222
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h1,6,0.5,0.6000000000000001,148,0.542896174659419,0.5675675675675675
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,82,0.6484302274078263,0.573170731707317
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h1,8,0.7000000000000001,0.8,34,0.7407908748044298,0.5588235294117647
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h1,9,0.8,0.9,15,0.8271064041722049,0.6
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h1,10,0.9,1.0,22,0.9561315265956453,0.9545454545454546
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h3,1,0.0,0.1,3556,0.019972703222506594,0.030089988751406074
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h3,2,0.1,0.2,717,0.14577918999505785,0.17852161785216178
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h3,3,0.2,0.30000000000000004,473,0.2464324832972738,0.30021141649048627
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h3,4,0.30000000000000004,0.4,336,0.34742546764019505,0.49404761904761907
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h3,5,0.4,0.5,193,0.44514575062734935,0.46113989637305697
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h3,6,0.5,0.6000000000000001,121,0.5420267236970916,0.512396694214876
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,50,0.6489889431737873,0.5
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h3,8,0.7000000000000001,0.8,32,0.7431967265341667,0.5
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h3,9,0.8,0.9,10,0.8438063250856718,0.4
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h3,10,0.9,1.0,16,0.9499005887939183,0.9375
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h7,1,0.0,0.1,3860,0.020832473520672745,0.04533678756476684
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h7,2,0.1,0.2,717,0.1445563664209042,0.2398884239888424
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h7,3,0.2,0.30000000000000004,355,0.2486941031438321,0.36056338028169016
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h7,4,0.30000000000000004,0.4,278,0.3450760220856445,0.46402877697841727
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h7,5,0.4,0.5,162,0.4451884308067237,0.43209876543209874
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h7,6,0.5,0.6000000000000001,67,0.5504439330934422,0.417910447761194
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,26,0.6337035487640035,0.5769230769230769
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h7,8,0.7000000000000001,0.8,15,0.7415636905717797,0.6
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h7,9,0.8,0.9,9,0.8449259981122863,0.5555555555555556
+Q4 2024 development,Bayesian last-layer MLP,raw_model_probability,h7,10,0.9,1.0,15,0.9469427368121726,0.8666666666666667
+Q4 2024 development,Current-state transition baseline,raw_model_probability,overall_h1_h7,1,0.0,0.1,33306,0.08568188487308652,0.09595868612262055
+Q4 2024 development,Current-state transition baseline,raw_model_probability,overall_h1_h7,2,0.1,0.2,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,overall_h1_h7,5,0.4,0.5,3730,0.46559969147705355,0.38284182305630027
+Q4 2024 development,Current-state transition baseline,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,1492,0.5253567296567683,0.4309651474530831
+Q4 2024 development,Current-state transition baseline,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,overall_h1_h7,9,0.8,0.9,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,overall_h1_h7,10,0.9,1.0,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h1,1,0.0,0.1,4758,0.07829082505991099,0.08764186633039092
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h1,2,0.1,0.2,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h1,3,0.2,0.30000000000000004,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h1,4,0.30000000000000004,0.4,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h1,5,0.4,0.5,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h1,6,0.5,0.6000000000000001,746,0.5274456871063118,0.44235924932975873
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h1,8,0.7000000000000001,0.8,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h1,9,0.8,0.9,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h1,10,0.9,1.0,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h3,1,0.0,0.1,4758,0.0902730229373502,0.10256410256410256
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h3,2,0.1,0.2,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h3,3,0.2,0.30000000000000004,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h3,4,0.30000000000000004,0.4,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h3,5,0.4,0.5,746,0.4542357629515362,0.35656836461126007
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h3,6,0.5,0.6000000000000001,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h3,8,0.7000000000000001,0.8,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h3,9,0.8,0.9,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h3,10,0.9,1.0,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h7,1,0.0,0.1,4758,0.07900761725436495,0.09058427910886928
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h7,2,0.1,0.2,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h7,3,0.2,0.30000000000000004,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h7,4,0.30000000000000004,0.4,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h7,5,0.4,0.5,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h7,6,0.5,0.6000000000000001,746,0.5232677722072246,0.4195710455764075
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h7,8,0.7000000000000001,0.8,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h7,9,0.8,0.9,0,,
+Q4 2024 development,Current-state transition baseline,raw_model_probability,h7,10,0.9,1.0,0,,
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,1,0.0,0.1,21008,0.014664110476160393,0.040127570449352626
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,2,0.1,0.2,4641,0.14583060718629964,0.11096746390864037
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,3059,0.24816252254586693,0.17358613926119648
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,2105,0.3483811012376873,0.22707838479809977
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,5,0.4,0.5,1736,0.44698702904165594,0.29723502304147464
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,1348,0.5477218253124687,0.34124629080118696
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,1303,0.6500163160384246,0.3430544896392939
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,1424,0.7490148127517129,0.3265449438202247
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,9,0.8,0.9,1282,0.8506078421183924,0.5117004680187207
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,overall_h1_h7,10,0.9,1.0,622,0.9387108492500031,0.572347266881029
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h1,1,0.0,0.1,3039,0.016014077590439456,0.025995393221454426
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h1,2,0.1,0.2,737,0.14656652492695504,0.1248303934871099
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h1,3,0.2,0.30000000000000004,453,0.24677479772426553,0.2119205298013245
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h1,4,0.30000000000000004,0.4,300,0.34914236993040554,0.22666666666666666
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h1,5,0.4,0.5,265,0.44749061150661346,0.33584905660377357
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h1,6,0.5,0.6000000000000001,214,0.5460708146525809,0.35514018691588783
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,181,0.6481108657618991,0.3756906077348066
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h1,8,0.7000000000000001,0.8,150,0.7471994162208313,0.4533333333333333
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h1,9,0.8,0.9,107,0.8552924452892012,0.7102803738317757
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h1,10,0.9,1.0,58,0.9306981933496096,0.603448275862069
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h3,1,0.0,0.1,3011,0.014529598245505083,0.04051810029890402
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h3,2,0.1,0.2,672,0.14598760950579961,0.10714285714285714
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h3,3,0.2,0.30000000000000004,462,0.24724950764945858,0.17532467532467533
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h3,4,0.30000000000000004,0.4,304,0.3471153721533718,0.23026315789473684
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h3,5,0.4,0.5,239,0.44726594770497835,0.33472803347280333
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h3,6,0.5,0.6000000000000001,189,0.5506467161463591,0.328042328042328
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,190,0.6509859092647732,0.33157894736842103
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h3,8,0.7000000000000001,0.8,203,0.7456613678972577,0.3251231527093596
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h3,9,0.8,0.9,167,0.8507946554780343,0.5868263473053892
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h3,10,0.9,1.0,67,0.9364628511991197,0.5970149253731343
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h7,1,0.0,0.1,2972,0.01432266198634177,0.04542395693135935
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h7,2,0.1,0.2,592,0.14585075802925268,0.09797297297297297
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h7,3,0.2,0.30000000000000004,419,0.24945081642973627,0.162291169451074
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h7,4,0.30000000000000004,0.4,295,0.34920542409322014,0.2305084745762712
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h7,5,0.4,0.5,256,0.4467475354758418,0.24609375
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h7,6,0.5,0.6000000000000001,183,0.5490292637475931,0.3224043715846995
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,178,0.6500223194402411,0.3539325842696629
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h7,8,0.7000000000000001,0.8,226,0.7515022746909226,0.27876106194690264
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h7,9,0.8,0.9,244,0.8487859871114566,0.38524590163934425
+Q4 2024 development,Facility-only Bayesian Ridge,raw_model_probability,h7,10,0.9,1.0,139,0.9423957936355272,0.5251798561151079
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,1,0.0,0.1,21599,0.019137684885093074,0.01995462752905227
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,2,0.1,0.2,4502,0.14593937677553465,0.10728565082185695
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,3186,0.2465656799211188,0.18047708725674827
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,2538,0.3489524969714218,0.2616233254531127
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,5,0.4,0.5,2084,0.448635557975297,0.354126679462572
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,1676,0.5463528373140994,0.4457040572792363
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,1250,0.64798032689455,0.5128
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,968,0.7481117589878663,0.5371900826446281
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,9,0.8,0.9,510,0.8460935489140293,0.6176470588235294
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,overall_h1_h7,10,0.9,1.0,215,0.9462173094137396,0.7116279069767442
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h1,1,0.0,0.1,3030,0.0205452502134572,0.01089108910891089
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h1,2,0.1,0.2,682,0.14670471707605548,0.10557184750733138
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h1,3,0.2,0.30000000000000004,513,0.24746664295959372,0.17153996101364521
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h1,4,0.30000000000000004,0.4,395,0.3467946382826653,0.28354430379746837
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h1,5,0.4,0.5,299,0.4511324308539574,0.38461538461538464
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h1,6,0.5,0.6000000000000001,233,0.5442040904849285,0.4721030042918455
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,171,0.6473570139653158,0.5906432748538012
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h1,8,0.7000000000000001,0.8,113,0.7465241084738009,0.6283185840707964
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h1,9,0.8,0.9,47,0.8500667206678761,0.574468085106383
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h1,10,0.9,1.0,21,0.9474725518621676,0.8571428571428571
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h3,1,0.0,0.1,3037,0.01949106623194805,0.018439249259137307
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h3,2,0.1,0.2,685,0.14610826617779094,0.10364963503649635
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h3,3,0.2,0.30000000000000004,469,0.2463035429477934,0.18763326226012794
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h3,4,0.30000000000000004,0.4,371,0.349468057143462,0.24797843665768193
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h3,5,0.4,0.5,307,0.4487347858331034,0.36482084690553745
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h3,6,0.5,0.6000000000000001,254,0.5476309120914076,0.4881889763779528
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,173,0.6453938124660479,0.5086705202312138
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h3,8,0.7000000000000001,0.8,125,0.7483564777788331,0.56
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h3,9,0.8,0.9,54,0.8418390842159263,0.5740740740740741
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h3,10,0.9,1.0,29,0.9469995492936902,0.7586206896551724
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h7,1,0.0,0.1,3198,0.0171458436396335,0.02626641651031895
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h7,2,0.1,0.2,568,0.14500358551547476,0.10387323943661972
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h7,3,0.2,0.30000000000000004,408,0.24805594854268087,0.19362745098039216
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h7,4,0.30000000000000004,0.4,321,0.3495802133331457,0.24299065420560748
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h7,5,0.4,0.5,280,0.4495596405800323,0.3142857142857143
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h7,6,0.5,0.6000000000000001,220,0.5454082614300354,0.41363636363636364
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,186,0.6477395181239681,0.44623655913978494
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h7,8,0.7000000000000001,0.8,171,0.7508360085347995,0.49122807017543857
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h7,9,0.8,0.9,108,0.8516982007847739,0.6296296296296297
+Q4 2024 development,Full variational Bayesian MLP,raw_model_probability,h7,10,0.9,1.0,44,0.9434175018886475,0.6818181818181818
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,overall_h1_h7,1,0.0,0.1,21000,0.03362096025300988,0.027333333333333334
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,overall_h1_h7,2,0.1,0.2,6945,0.14862207502213667,0.126133909287257
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,5086,0.2476500351715311,0.2467558002359418
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,2511,0.34298754284900257,0.44086021505376344
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,overall_h1_h7,5,0.4,0.5,1399,0.44701853435958794,0.47248034310221587
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,832,0.5436767393395195,0.44350961538461536
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,351,0.6418053776326322,0.4672364672364672
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,202,0.7497863196528057,0.5594059405940595
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,overall_h1_h7,9,0.8,0.9,190,0.8495503493051209,0.7421052631578947
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,overall_h1_h7,10,0.9,1.0,12,0.9080499375741463,0.5833333333333334
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h1,1,0.0,0.1,3021,0.03387050622823192,0.024495200264812975
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h1,2,0.1,0.2,979,0.14871407394861458,0.12257405515832483
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h1,3,0.2,0.30000000000000004,727,0.24744054395161133,0.24621733149931224
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h1,4,0.30000000000000004,0.4,352,0.34333451974379037,0.4431818181818182
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h1,5,0.4,0.5,205,0.45075787239384835,0.5024390243902439
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h1,6,0.5,0.6000000000000001,118,0.5480653524574917,0.4576271186440678
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,43,0.6420408873058486,0.4883720930232558
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h1,8,0.7000000000000001,0.8,31,0.7485216905416856,0.5806451612903226
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h1,9,0.8,0.9,26,0.8491661039704178,0.7692307692307693
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h1,10,0.9,1.0,2,0.9043394453433984,1.0
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h3,1,0.0,0.1,3001,0.03337639753935739,0.02732422525824725
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h3,2,0.1,0.2,999,0.14869997944815264,0.12812812812812813
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h3,3,0.2,0.30000000000000004,730,0.24829316133895338,0.25205479452054796
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h3,4,0.30000000000000004,0.4,352,0.3433491802977289,0.42045454545454547
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h3,5,0.4,0.5,192,0.44367944993387454,0.515625
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h3,6,0.5,0.6000000000000001,124,0.5414974321132696,0.4274193548387097
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,47,0.6418071207613896,0.44680851063829785
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h3,8,0.7000000000000001,0.8,28,0.7451734228330266,0.5714285714285714
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h3,9,0.8,0.9,29,0.8474998531797201,0.7586206896551724
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h3,10,0.9,1.0,2,0.9049095022408074,0.5
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h7,1,0.0,0.1,3009,0.03379200515834924,0.030242605516782983
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h7,2,0.1,0.2,986,0.1482580594566308,0.12880324543610547
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h7,3,0.2,0.30000000000000004,726,0.24726124746409195,0.2327823691460055
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h7,4,0.30000000000000004,0.4,347,0.34211117302861604,0.43515850144092216
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h7,5,0.4,0.5,205,0.4494726567984692,0.44390243902439025
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h7,6,0.5,0.6000000000000001,123,0.5411608725131763,0.45528455284552843
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,53,0.6442619378284409,0.49056603773584906
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h7,8,0.7000000000000001,0.8,25,0.7548085588510395,0.52
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h7,9,0.8,0.9,29,0.8473258195140437,0.6896551724137931
+Q4 2024 development,Pooled RF event classifier,raw_model_probability,h7,10,0.9,1.0,1,0.9126588151375107,0.0
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,1,0.0,0.1,25216,0.024401770904484563,0.033312182741116754
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,2,0.1,0.2,5891,0.14411343539614466,0.20285180784247156
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,2996,0.24502632046991987,0.3741655540720961
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,2021,0.34510791567121335,0.44037605145967346
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,5,0.4,0.5,1062,0.44632234524391345,0.5169491525423728
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,581,0.5465832077607661,0.4784853700516351
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,337,0.6422172749691394,0.3649851632047478
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,151,0.7535951794839569,0.4304635761589404
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,9,0.8,0.9,141,0.8537302184029759,0.6808510638297872
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,overall_h1_h7,10,0.9,1.0,132,0.9318631729386792,0.8333333333333334
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h1,1,0.0,0.1,3595,0.024171319467466125,0.028929068150208622
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h1,2,0.1,0.2,857,0.14446075124319732,0.20303383897316218
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h1,3,0.2,0.30000000000000004,437,0.24588479301200894,0.38215102974828374
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h1,4,0.30000000000000004,0.4,268,0.3459032876273941,0.43283582089552236
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h1,5,0.4,0.5,158,0.44481732022862014,0.5379746835443038
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h1,6,0.5,0.6000000000000001,81,0.5477866870684244,0.5061728395061729
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,47,0.6394510546258422,0.3829787234042553
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h1,8,0.7000000000000001,0.8,20,0.753437447282169,0.55
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h1,9,0.8,0.9,22,0.8541075368180198,0.6363636363636364
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h1,10,0.9,1.0,19,0.9321261547316214,0.8947368421052632
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h3,1,0.0,0.1,3599,0.024294004931330472,0.0333425951653237
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h3,2,0.1,0.2,842,0.14307772386018766,0.19714964370546317
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h3,3,0.2,0.30000000000000004,436,0.24559397424177049,0.38990825688073394
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h3,4,0.30000000000000004,0.4,292,0.34509111659527675,0.4349315068493151
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h3,5,0.4,0.5,149,0.44589123976257145,0.5302013422818792
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h3,6,0.5,0.6000000000000001,75,0.5421934246321847,0.49333333333333335
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,51,0.6408910893687549,0.37254901960784315
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h3,8,0.7000000000000001,0.8,21,0.7556615714331878,0.3333333333333333
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h3,9,0.8,0.9,22,0.8586229449507062,0.6818181818181818
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h3,10,0.9,1.0,17,0.9282010910228137,0.8235294117647058
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h7,1,0.0,0.1,3607,0.024298383934672582,0.036041031327973386
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h7,2,0.1,0.2,859,0.1448025586474699,0.20954598370197905
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h7,3,0.2,0.30000000000000004,426,0.24639683907124532,0.3544600938967136
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h7,4,0.30000000000000004,0.4,274,0.34861455834798494,0.4197080291970803
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h7,5,0.4,0.5,144,0.4495228087963581,0.5208333333333334
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h7,6,0.5,0.6000000000000001,95,0.5508080907644309,0.42105263157894735
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,39,0.6427062791512367,0.38461538461538464
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h7,8,0.7000000000000001,0.8,23,0.7576968430889465,0.43478260869565216
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h7,9,0.8,0.9,17,0.8599972796471981,0.6470588235294118
+Q4 2024 development,Pooled logistic event classifier,raw_model_probability,h7,10,0.9,1.0,20,0.9336347648833565,0.85
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,1,0.0,0.1,23517,0.018086802223321544,0.024833099459965133
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,2,0.1,0.2,4615,0.14588066213232836,0.1607800650054171
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,3,0.2,0.30000000000000004,2794,0.24607866348894905,0.25017895490336434
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,4,0.30000000000000004,0.4,2200,0.3503781693332284,0.3572727272727273
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,5,0.4,0.5,1950,0.44701365010331345,0.3605128205128205
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,6,0.5,0.6000000000000001,1263,0.5492889668011424,0.4916864608076009
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,1115,0.6477709477363539,0.48699551569506727
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,8,0.7000000000000001,0.8,653,0.7435116230688827,0.4900459418070444
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,9,0.8,0.9,245,0.8372137694605637,0.4775510204081633
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,overall_h1_h7,10,0.9,1.0,176,0.9713961876130345,0.8636363636363636
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h1,1,0.0,0.1,3310,0.017036952563483986,0.019939577039274924
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h1,2,0.1,0.2,659,0.1466712651826418,0.13808801213960548
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h1,3,0.2,0.30000000000000004,401,0.2447844221598299,0.2119700748129676
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h1,4,0.30000000000000004,0.4,358,0.35094105260536,0.35195530726256985
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h1,5,0.4,0.5,310,0.4473279356725767,0.3741935483870968
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h1,6,0.5,0.6000000000000001,193,0.5429786094563773,0.5233160621761658
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h1,7,0.6000000000000001,0.7000000000000001,143,0.6454250170879814,0.5174825174825175
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h1,8,0.7000000000000001,0.8,73,0.7452486968354601,0.589041095890411
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h1,9,0.8,0.9,29,0.8363809072637504,0.6896551724137931
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h1,10,0.9,1.0,28,0.9672692210817827,0.8928571428571429
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h3,1,0.0,0.1,3376,0.018441927563648305,0.02458530805687204
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h3,2,0.1,0.2,660,0.14705801679235156,0.16515151515151516
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h3,3,0.2,0.30000000000000004,398,0.24598355451932274,0.24371859296482412
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h3,4,0.30000000000000004,0.4,308,0.3535830267075411,0.37012987012987014
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h3,5,0.4,0.5,273,0.44641995745173607,0.3626373626373626
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h3,6,0.5,0.6000000000000001,184,0.545139471455441,0.5108695652173914
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h3,7,0.6000000000000001,0.7000000000000001,164,0.6466532145319951,0.47560975609756095
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h3,8,0.7000000000000001,0.8,87,0.7415184139543717,0.5287356321839081
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h3,9,0.8,0.9,31,0.8386003868728709,0.45161290322580644
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h3,10,0.9,1.0,23,0.9736218909092461,0.8695652173913043
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h7,1,0.0,0.1,3366,0.017828556721548084,0.026737967914438502
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h7,2,0.1,0.2,663,0.14583038594832734,0.1794871794871795
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h7,3,0.2,0.30000000000000004,405,0.24539927064148964,0.25925925925925924
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h7,4,0.30000000000000004,0.4,297,0.34778905959568873,0.3434343434343434
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h7,5,0.4,0.5,264,0.44566384231018424,0.32954545454545453
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h7,6,0.5,0.6000000000000001,162,0.5533821961826745,0.48148148148148145
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h7,7,0.6000000000000001,0.7000000000000001,165,0.6479753268395219,0.4484848484848485
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h7,8,0.7000000000000001,0.8,105,0.7446421388288605,0.4095238095238095
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h7,9,0.8,0.9,51,0.839855893846298,0.47058823529411764
+Q4 2024 development,kNN-10 Bayesian Ridge,raw_model_probability,h7,10,0.9,1.0,26,0.9713844668544154,0.8461538461538461
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,1,0.0,0.1,161834,0.02300646518597658,0.020212069157284625
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,2,0.1,0.2,37608,0.14547656169835868,0.12741969793660923
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,3,0.2,0.30000000000000004,24005,0.24674228462045433,0.23528431576754844
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,4,0.30000000000000004,0.4,14332,0.3450663499058322,0.3685459112475579
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,5,0.4,0.5,7659,0.44410985228282795,0.4862253557905732
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,6,0.5,0.6000000000000001,4142,0.5442045953244952,0.6088845968131338
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,2461,0.6465995437693061,0.6989028850060951
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,8,0.7000000000000001,0.8,1574,0.7474276125017117,0.7973316391359594
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,9,0.8,0.9,1547,0.8490946489777803,0.8351648351648352
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,10,0.9,1.0,1633,0.9581461534235569,0.9081445192896509
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h1,1,0.0,0.1,23474,0.02071640439185869,0.017082729828746698
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h1,2,0.1,0.2,5004,0.14625813718801967,0.13069544364508393
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h1,3,0.2,0.30000000000000004,3162,0.24740218313095153,0.22137887413029728
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h1,4,0.30000000000000004,0.4,2033,0.34606056057954315,0.36251844564682734
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h1,5,0.4,0.5,1157,0.4455606027709685,0.48833189282627487
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h1,6,0.5,0.6000000000000001,640,0.5432881439070528,0.609375
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h1,7,0.6000000000000001,0.7000000000000001,380,0.6452806253824555,0.6842105263157895
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h1,8,0.7000000000000001,0.8,270,0.7472355655078673,0.7777777777777778
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h1,9,0.8,0.9,197,0.8482976415431076,0.8375634517766497
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h1,10,0.9,1.0,368,0.9653230127227377,0.970108695652174
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h3,1,0.0,0.1,22983,0.02316756548841134,0.02005830396379933
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h3,2,0.1,0.2,5397,0.1457071406167278,0.1245136186770428
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h3,3,0.2,0.30000000000000004,3452,0.24696113872006648,0.2343568945538818
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h3,4,0.30000000000000004,0.4,2094,0.34443103999305585,0.3648519579751671
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h3,5,0.4,0.5,1114,0.4431188414684732,0.4874326750448833
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h3,6,0.5,0.6000000000000001,604,0.5441793572541556,0.6109271523178808
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h3,7,0.6000000000000001,0.7000000000000001,366,0.6470418824756967,0.6994535519125683
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h3,8,0.7000000000000001,0.8,190,0.7462821156176322,0.8052631578947368
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h3,9,0.8,0.9,251,0.8466759547970476,0.7888446215139442
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h3,10,0.9,1.0,234,0.9583426351594049,0.9444444444444444
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h7,1,0.0,0.1,23159,0.024005874097169852,0.02223757502482836
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h7,2,0.1,0.2,5543,0.1450962676623084,0.13043478260869565
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h7,3,0.2,0.30000000000000004,3546,0.24577052962148127,0.2430908065425832
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h7,4,0.30000000000000004,0.4,1954,0.34533171210802416,0.38382804503582396
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h7,5,0.4,0.5,1001,0.443872665005811,0.4825174825174825
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h7,6,0.5,0.6000000000000001,555,0.5436870134528035,0.6036036036036037
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h7,7,0.6000000000000001,0.7000000000000001,339,0.6472740230153371,0.7020648967551623
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h7,8,0.7000000000000001,0.8,226,0.745430156095996,0.8407079646017699
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h7,9,0.8,0.9,187,0.846333939126794,0.893048128342246
+Apr-May 2025 frozen retrospective,All-facility Bayesian Ridge,q4_platt_calibrated,h7,10,0.9,1.0,175,0.9489123108009637,0.7657142857142857
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,overall_h1_h7,1,0.0,0.1,206721,0.018544711417977713,0.05208469386274254
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,overall_h1_h7,2,0.1,0.2,24617,0.14156864053708693,0.28159402039241177
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,overall_h1_h7,3,0.2,0.30000000000000004,10194,0.24325731329972167,0.36590151069256427
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,overall_h1_h7,4,0.30000000000000004,0.4,4898,0.34468302472787377,0.48366680277664353
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,overall_h1_h7,5,0.4,0.5,2804,0.4474195785742035,0.550641940085592
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,overall_h1_h7,6,0.5,0.6000000000000001,1906,0.5458028808816199,0.5996852046169989
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,1424,0.6498953532363428,0.6587078651685393
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,overall_h1_h7,8,0.7000000000000001,0.8,1195,0.7468363998992582,0.7648535564853557
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,overall_h1_h7,9,0.8,0.9,796,0.8473037257337435,0.8304020100502513
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,overall_h1_h7,10,0.9,1.0,2240,0.9749084756951845,0.8888392857142857
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h1,1,0.0,0.1,27769,0.017993657599456772,0.03453491303251827
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h1,2,0.1,0.2,4193,0.14282406167136558,0.23634629143811114
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h1,3,0.2,0.30000000000000004,1909,0.24298668696851913,0.36616029334730227
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h1,4,0.30000000000000004,0.4,978,0.3456868521949434,0.48261758691206547
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h1,5,0.4,0.5,496,0.4461012530898943,0.5504032258064516
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h1,6,0.5,0.6000000000000001,381,0.5468998942021904,0.6771653543307087
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h1,7,0.6000000000000001,0.7000000000000001,237,0.6479733186858636,0.6540084388185654
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h1,8,0.7000000000000001,0.8,176,0.7530854898502889,0.7272727272727273
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h1,9,0.8,0.9,174,0.8473589765989039,0.8103448275862069
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h1,10,0.9,1.0,372,0.976666666915974,0.9758064516129032
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h3,1,0.0,0.1,29385,0.019075482593109115,0.04917474902160966
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h3,2,0.1,0.2,3660,0.14113888415161616,0.2937158469945355
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h3,3,0.2,0.30000000000000004,1479,0.24250535386195127,0.37998647734956054
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h3,4,0.30000000000000004,0.4,668,0.34570842540403013,0.4865269461077844
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h3,5,0.4,0.5,414,0.4495785131896269,0.5603864734299517
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h3,6,0.5,0.6000000000000001,257,0.5452663268226678,0.5875486381322957
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h3,7,0.6000000000000001,0.7000000000000001,191,0.6485916375824281,0.6596858638743456
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h3,8,0.7000000000000001,0.8,185,0.7456146956313452,0.7675675675675676
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h3,9,0.8,0.9,112,0.8511780907853307,0.875
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h3,10,0.9,1.0,334,0.9724378187567442,0.8682634730538922
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h7,1,0.0,0.1,30554,0.01829092186765306,0.06418144923741573
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h7,2,0.1,0.2,3021,0.14102896492695355,0.282025819265144
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h7,3,0.2,0.30000000000000004,1213,0.24354073596814976,0.3536685902720528
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h7,4,0.30000000000000004,0.4,622,0.3430064173011197,0.477491961414791
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h7,5,0.4,0.5,341,0.4468137935606993,0.5249266862170088
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h7,6,0.5,0.6000000000000001,233,0.5426088539133501,0.5793991416309013
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h7,7,0.6000000000000001,0.7000000000000001,214,0.6522547551258074,0.6682242990654206
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h7,8,0.7000000000000001,0.8,149,0.7438077181768219,0.7583892617449665
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h7,9,0.8,0.9,64,0.8477963027512418,0.890625
+Apr-May 2025 frozen retrospective,Bayesian last-layer MLP,q4_platt_calibrated,h7,10,0.9,1.0,274,0.9747069765679277,0.843065693430657
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,overall_h1_h7,1,0.0,0.1,161450,0.0935360376455008,0.0727593682254568
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,overall_h1_h7,2,0.1,0.2,64580,0.1020425148050788,0.07813564571074635
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,overall_h1_h7,3,0.2,0.30000000000000004,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,overall_h1_h7,4,0.30000000000000004,0.4,21975,0.38285252046562507,0.4482366325369738
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,overall_h1_h7,5,0.4,0.5,8790,0.4309912161392452,0.4944254835039818
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,overall_h1_h7,6,0.5,0.6000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,overall_h1_h7,8,0.7000000000000001,0.8,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,overall_h1_h7,9,0.8,0.9,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,overall_h1_h7,10,0.9,1.0,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h1,1,0.0,0.1,32290,0.0876479791385852,0.06965004645401053
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h1,2,0.1,0.2,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h1,3,0.2,0.30000000000000004,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h1,4,0.30000000000000004,0.4,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h1,5,0.4,0.5,4395,0.44238026865475544,0.49829351535836175
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h1,6,0.5,0.6000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h1,7,0.6000000000000001,0.7000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h1,8,0.7000000000000001,0.8,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h1,9,0.8,0.9,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h1,10,0.9,1.0,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h3,1,0.0,0.1,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h3,2,0.1,0.2,32290,0.10255748505541029,0.07856921647568907
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h3,3,0.2,0.30000000000000004,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h3,4,0.30000000000000004,0.4,4395,0.35657716512568827,0.4343572241183163
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h3,5,0.4,0.5,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h3,6,0.5,0.6000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h3,7,0.6000000000000001,0.7000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h3,8,0.7000000000000001,0.8,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h3,9,0.8,0.9,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h3,10,0.9,1.0,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h7,1,0.0,0.1,32290,0.09057984412313011,0.06940229173118613
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h7,2,0.1,0.2,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h7,3,0.2,0.30000000000000004,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h7,4,0.30000000000000004,0.4,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h7,5,0.4,0.5,4395,0.4196021636237349,0.4905574516496018
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h7,6,0.5,0.6000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h7,7,0.6000000000000001,0.7000000000000001,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h7,8,0.7000000000000001,0.8,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h7,9,0.8,0.9,0,,
+Apr-May 2025 frozen retrospective,Current-state transition baseline,q4_platt_calibrated,h7,10,0.9,1.0,0,,
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,1,0.0,0.1,138382,0.028480785563173426,0.03576332181931176
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,2,0.1,0.2,52060,0.14839010231444574,0.14110641567422205
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,3,0.2,0.30000000000000004,32047,0.2440363097262668,0.21874122382750336
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,4,0.30000000000000004,0.4,16418,0.3438319838336944,0.2773175782677549
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,5,0.4,0.5,7669,0.444361511356892,0.2992567479462772
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,6,0.5,0.6000000000000001,3848,0.5446450690142995,0.373960498960499
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,2083,0.6454033919915944,0.3744599135861738
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,8,0.7000000000000001,0.8,1250,0.7459837144847543,0.46
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,9,0.8,0.9,1039,0.8515279576555573,0.5803657362848893
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,10,0.9,1.0,1999,0.9559967984545527,0.7198599299649825
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h1,1,0.0,0.1,21106,0.025762138053604267,0.027717236804700084
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h1,2,0.1,0.2,6276,0.14699625346349346,0.13702995538559593
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h1,3,0.2,0.30000000000000004,3965,0.24427952923896307,0.23379571248423708
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h1,4,0.30000000000000004,0.4,2447,0.3462389325305965,0.2958724969350225
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h1,5,0.4,0.5,1211,0.4450429300312419,0.3674649050371594
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h1,6,0.5,0.6000000000000001,671,0.5446279578179611,0.40238450074515647
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h1,7,0.6000000000000001,0.7000000000000001,410,0.6459534638305993,0.47073170731707314
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h1,8,0.7000000000000001,0.8,211,0.7455146891604337,0.6255924170616114
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h1,9,0.8,0.9,90,0.8455277934445143,0.7111111111111111
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h1,10,0.9,1.0,298,0.9625588057718248,0.802013422818792
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h3,1,0.0,0.1,19701,0.02817697385904128,0.035683467844271864
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h3,2,0.1,0.2,7305,0.14886322435260532,0.13798767967145792
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h3,3,0.2,0.30000000000000004,4583,0.24389684941078948,0.2181976871045167
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h3,4,0.30000000000000004,0.4,2452,0.34417552946739743,0.28507340946166393
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h3,5,0.4,0.5,1148,0.44467189877766833,0.26393728222996515
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h3,6,0.5,0.6000000000000001,624,0.5459454661279658,0.3894230769230769
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h3,7,0.6000000000000001,0.7000000000000001,289,0.6446854282800224,0.40484429065743943
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h3,8,0.7000000000000001,0.8,163,0.7446324931059917,0.49693251533742333
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h3,9,0.8,0.9,133,0.8488521243433802,0.5714285714285714
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h3,10,0.9,1.0,287,0.9596078524908631,0.7526132404181185
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h7,1,0.0,0.1,19324,0.030379963278945092,0.040416062926930243
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h7,2,0.1,0.2,8233,0.14816501155007375,0.1455119640471274
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h7,3,0.2,0.30000000000000004,4741,0.24339848723213223,0.21788652183083737
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h7,4,0.30000000000000004,0.4,2125,0.34174218969414744,0.26023529411764706
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h7,5,0.4,0.5,955,0.44333844024740277,0.31413612565445026
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h7,6,0.5,0.6000000000000001,392,0.5437863551358858,0.3010204081632653
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h7,7,0.6000000000000001,0.7000000000000001,226,0.6469249736363372,0.2743362831858407
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h7,8,0.7000000000000001,0.8,209,0.748217429189099,0.3875598086124402
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h7,9,0.8,0.9,197,0.8517330876155411,0.4416243654822335
+Apr-May 2025 frozen retrospective,Facility-only Bayesian Ridge,q4_platt_calibrated,h7,10,0.9,1.0,283,0.9471505197890551,0.6501766784452296
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,overall_h1_h7,1,0.0,0.1,145028,0.024637911847212663,0.01285958573516838
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,overall_h1_h7,2,0.1,0.2,36320,0.14610270430993488,0.08463656387665199
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,overall_h1_h7,3,0.2,0.30000000000000004,25592,0.24722721636440123,0.16872460143794937
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,overall_h1_h7,4,0.30000000000000004,0.4,17442,0.34652928171933933,0.25541795665634676
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,overall_h1_h7,5,0.4,0.5,11563,0.4465376586922965,0.3634005015999308
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,overall_h1_h7,6,0.5,0.6000000000000001,7447,0.5465911750201154,0.47039076138042163
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,4748,0.6460750972515661,0.5600252737994945
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,overall_h1_h7,8,0.7000000000000001,0.8,2979,0.7465868380523978,0.6424974823766365
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,overall_h1_h7,9,0.8,0.9,1995,0.8480476834148722,0.7729323308270677
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,overall_h1_h7,10,0.9,1.0,3681,0.9740928192334027,0.939146970931812
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h1,1,0.0,0.1,22621,0.02114479117343924,0.014101940674594403
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h1,2,0.1,0.2,4552,0.1459275035516346,0.10259226713532513
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h1,3,0.2,0.30000000000000004,2970,0.24720577655842996,0.19090909090909092
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h1,4,0.30000000000000004,0.4,2058,0.34686685238099463,0.27016520894071916
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h1,5,0.4,0.5,1440,0.446140594431934,0.3888888888888889
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h1,6,0.5,0.6000000000000001,1022,0.5466341542940595,0.49510763209393344
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h1,7,0.6000000000000001,0.7000000000000001,652,0.6451272307410717,0.5352760736196319
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h1,8,0.7000000000000001,0.8,458,0.7473279948992817,0.6637554585152838
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h1,9,0.8,0.9,338,0.8489027664864617,0.7899408284023669
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h1,10,0.9,1.0,574,0.9737818174922134,0.9477351916376306
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h3,1,0.0,0.1,21035,0.024196062325621326,0.012788210125980509
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h3,2,0.1,0.2,5102,0.1460588257224864,0.08957271658173266
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h3,3,0.2,0.30000000000000004,3550,0.2478926019957085,0.17774647887323944
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h3,4,0.30000000000000004,0.4,2430,0.3470710338488468,0.2679012345679012
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h3,5,0.4,0.5,1557,0.44608193613611924,0.3583815028901734
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h3,6,0.5,0.6000000000000001,1077,0.5462834443947664,0.4688950789229341
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h3,7,0.6000000000000001,0.7000000000000001,689,0.6464035451677106,0.5602322206095791
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h3,8,0.7000000000000001,0.8,431,0.7471499934299635,0.6241299303944315
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h3,9,0.8,0.9,302,0.8470784343925377,0.7913907284768212
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h3,10,0.9,1.0,512,0.97513076900027,0.939453125
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h7,1,0.0,0.1,19456,0.027111208585079018,0.01171875
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h7,2,0.1,0.2,5570,0.1465537836898481,0.07342908438061041
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h7,3,0.2,0.30000000000000004,4050,0.24650289760113656,0.15160493827160493
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h7,4,0.30000000000000004,0.4,2861,0.34671035425611213,0.2446696959105208
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h7,5,0.4,0.5,1790,0.4463485184821771,0.3474860335195531
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h7,6,0.5,0.6000000000000001,1102,0.5462250984173924,0.45825771324863884
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h7,7,0.6000000000000001,0.7000000000000001,667,0.6444938831224504,0.5787106446776612
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h7,8,0.7000000000000001,0.8,384,0.7452432636039322,0.6015625
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h7,9,0.8,0.9,272,0.8455621012307566,0.7463235294117647
+Apr-May 2025 frozen retrospective,Full variational Bayesian MLP,q4_platt_calibrated,h7,10,0.9,1.0,533,0.9739530763782883,0.9362101313320825
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,overall_h1_h7,1,0.0,0.1,160571,0.031055893580906036,0.022089916610097713
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,overall_h1_h7,2,0.1,0.2,38580,0.14575332237489017,0.1301710730948678
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,overall_h1_h7,3,0.2,0.30000000000000004,25670,0.24654005870298176,0.24912349045578497
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,overall_h1_h7,4,0.30000000000000004,0.4,11813,0.3450138842933647,0.41488190976043343
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,overall_h1_h7,5,0.4,0.5,6999,0.4456443115729475,0.4329189884269181
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,overall_h1_h7,6,0.5,0.6000000000000001,4169,0.5464265718023371,0.5696809786519549
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,3052,0.6461039881341599,0.6215596330275229
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,overall_h1_h7,8,0.7000000000000001,0.8,3768,0.7530067205703721,0.5408704883227177
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,overall_h1_h7,9,0.8,0.9,1685,0.8443699710423465,0.7928783382789317
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,overall_h1_h7,10,0.9,1.0,488,0.9218833083995829,0.9180327868852459
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h1,1,0.0,0.1,23248,0.028838999472571604,0.02094803854094976
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h1,2,0.1,0.2,5199,0.1448226312356797,0.131756106943643
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h1,3,0.2,0.30000000000000004,3523,0.2463058167932015,0.24751632131705933
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h1,4,0.30000000000000004,0.4,1655,0.3448022628912184,0.41450151057401813
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h1,5,0.4,0.5,1029,0.4456907628428852,0.4314868804664723
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h1,6,0.5,0.6000000000000001,616,0.5464771392123977,0.5811688311688312
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h1,7,0.6000000000000001,0.7000000000000001,485,0.6478406911393483,0.6123711340206186
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h1,8,0.7000000000000001,0.8,542,0.7577528419331564,0.5535055350553506
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h1,9,0.8,0.9,275,0.8421634969230467,0.7381818181818182
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h1,10,0.9,1.0,113,0.9249457977907742,0.9469026548672567
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h3,1,0.0,0.1,22862,0.03125251160030394,0.02204531537048377
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h3,2,0.1,0.2,5533,0.14597759626494955,0.13157419121633834
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h3,3,0.2,0.30000000000000004,3707,0.24729219261297825,0.24575128135958996
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h3,4,0.30000000000000004,0.4,1679,0.34539597349465956,0.418106015485408
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h3,5,0.4,0.5,993,0.44528324737847214,0.4269889224572004
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h3,6,0.5,0.6000000000000001,614,0.5461539104871798,0.5732899022801303
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h3,7,0.6000000000000001,0.7000000000000001,431,0.6455704620492825,0.6194895591647331
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h3,8,0.7000000000000001,0.8,552,0.7527234492356009,0.5434782608695652
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h3,9,0.8,0.9,240,0.8441754827526814,0.7916666666666666
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h3,10,0.9,1.0,74,0.921850284080266,0.918918918918919
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h7,1,0.0,0.1,22943,0.03178216497070515,0.022621278821427015
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h7,2,0.1,0.2,5676,0.14621577531682997,0.13054968287526428
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h7,3,0.2,0.30000000000000004,3672,0.24595125204052828,0.25354030501089325
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h7,4,0.30000000000000004,0.4,1674,0.34616259788414083,0.4199522102747909
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h7,5,0.4,0.5,961,0.4462899517555917,0.45161290322580644
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h7,6,0.5,0.6000000000000001,572,0.5481635308396212,0.5576923076923077
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h7,7,0.6000000000000001,0.7000000000000001,411,0.6464608339478071,0.6301703163017032
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h7,8,0.7000000000000001,0.8,515,0.7505011539347393,0.5223300970873787
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h7,9,0.8,0.9,215,0.846055881799687,0.8418604651162791
+Apr-May 2025 frozen retrospective,Pooled RF event classifier,q4_platt_calibrated,h7,10,0.9,1.0,46,0.9186562883695395,0.8913043478260869
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,overall_h1_h7,1,0.0,0.1,168379,0.028185839767751873,0.0240469417207609
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,overall_h1_h7,2,0.1,0.2,39645,0.14359432257100635,0.1504098877538151
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,overall_h1_h7,3,0.2,0.30000000000000004,19399,0.24479555973305966,0.28037527707613796
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,overall_h1_h7,4,0.30000000000000004,0.4,10729,0.34518743811694136,0.38531083978003544
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,overall_h1_h7,5,0.4,0.5,6112,0.44703753949227804,0.44617146596858637
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,overall_h1_h7,6,0.5,0.6000000000000001,4064,0.545588247756698,0.5684055118110236
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,2576,0.6465406151867964,0.656055900621118
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,overall_h1_h7,8,0.7000000000000001,0.8,2151,0.7472555721908749,0.7271036727103672
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,overall_h1_h7,9,0.8,0.9,1763,0.8515983547831372,0.817356778218945
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,overall_h1_h7,10,0.9,1.0,1977,0.9497302974847097,0.8457258472432979
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h1,1,0.0,0.1,24567,0.026329523206112447,0.023690316277933814
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h1,2,0.1,0.2,5240,0.14366049749320633,0.15763358778625955
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h1,3,0.2,0.30000000000000004,2603,0.24510532423237777,0.2854398770649251
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h1,4,0.30000000000000004,0.4,1476,0.34554452357878673,0.38279132791327913
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h1,5,0.4,0.5,869,0.4486520757164323,0.44994246260069043
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h1,6,0.5,0.6000000000000001,586,0.545157444589629,0.5409556313993175
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h1,7,0.6000000000000001,0.7000000000000001,397,0.6441675470954505,0.6372795969773299
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h1,8,0.7000000000000001,0.8,336,0.7463039737065003,0.7380952380952381
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h1,9,0.8,0.9,271,0.8520231884413648,0.8450184501845018
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h1,10,0.9,1.0,340,0.952366446141967,0.8382352941176471
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h3,1,0.0,0.1,23993,0.028103804339491053,0.023756929104322096
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h3,2,0.1,0.2,5677,0.14383640524162422,0.15060771534261053
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h3,3,0.2,0.30000000000000004,2749,0.24440938249012759,0.27973808657693705
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h3,4,0.30000000000000004,0.4,1553,0.3452212292145863,0.38699291693496457
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h3,5,0.4,0.5,881,0.44722828711371765,0.4358683314415437
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h3,6,0.5,0.6000000000000001,591,0.545506211315386,0.5617597292724196
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h3,7,0.6000000000000001,0.7000000000000001,380,0.6474136602851207,0.6657894736842105
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h3,8,0.7000000000000001,0.8,314,0.7461360093283411,0.7133757961783439
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h3,9,0.8,0.9,250,0.849730612775423,0.828
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h3,10,0.9,1.0,297,0.9494014799009644,0.8451178451178452
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h7,1,0.0,0.1,23876,0.029313996611110803,0.023873345619031663
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h7,2,0.1,0.2,5913,0.14346243675994977,0.15017757483510907
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h7,3,0.2,0.30000000000000004,2852,0.24405292441696047,0.27805049088359046
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h7,4,0.30000000000000004,0.4,1529,0.3434382006830449,0.38848920863309355
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h7,5,0.4,0.5,887,0.4471668116552125,0.4644870349492672
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h7,6,0.5,0.6000000000000001,539,0.547554569360915,0.5936920222634509
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h7,7,0.6000000000000001,0.7000000000000001,347,0.6496162194596823,0.6714697406340058
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h7,8,0.7000000000000001,0.8,271,0.7511744095942952,0.7269372693726938
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h7,9,0.8,0.9,228,0.8506381671477713,0.8026315789473685
+Apr-May 2025 frozen retrospective,Pooled logistic event classifier,q4_platt_calibrated,h7,10,0.9,1.0,243,0.9458322688437516,0.8518518518518519
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,1,0.0,0.1,156535,0.021242628386498097,0.020921838566454787
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,2,0.1,0.2,38285,0.145941733636064,0.13221888468068435
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,3,0.2,0.30000000000000004,25154,0.2458361589251899,0.22461636320267153
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,4,0.30000000000000004,0.4,13991,0.3447734638546801,0.3178471874776642
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,5,0.4,0.5,8426,0.4463722937311021,0.41965345359601236
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,6,0.5,0.6000000000000001,4893,0.5446095584503118,0.4651543020641733
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,7,0.6000000000000001,0.7000000000000001,2908,0.6475632469212534,0.5704951856946355
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,8,0.7000000000000001,0.8,2041,0.7468227527581925,0.6947574718275356
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,9,0.8,0.9,2013,0.8519811927873018,0.7382016890213612
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,overall_h1_h7,10,0.9,1.0,2549,0.9512394512689587,0.8552373479795998
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h1,1,0.0,0.1,23129,0.01924171013116593,0.018072549613039907
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h1,2,0.1,0.2,4943,0.147135037634548,0.12725065749544812
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h1,3,0.2,0.30000000000000004,3165,0.24571185223279873,0.2240126382306477
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h1,4,0.30000000000000004,0.4,1910,0.34557831721148413,0.3162303664921466
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h1,5,0.4,0.5,1286,0.44549171923911257,0.43001555209953346
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h1,6,0.5,0.6000000000000001,741,0.5445221525330196,0.5155195681511471
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h1,7,0.6000000000000001,0.7000000000000001,466,0.6464348815347971,0.6266094420600858
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h1,8,0.7000000000000001,0.8,313,0.7490027494252077,0.7220447284345048
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h1,9,0.8,0.9,285,0.8506514072205752,0.7298245614035088
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h1,10,0.9,1.0,447,0.9582636178753069,0.9351230425055929
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h3,1,0.0,0.1,22177,0.021287066988061057,0.020110925733868423
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h3,2,0.1,0.2,5526,0.14554146572671126,0.12902642055736518
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h3,3,0.2,0.30000000000000004,3671,0.2461994367787001,0.21928629801144103
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h3,4,0.30000000000000004,0.4,2011,0.3447025423895231,0.32819492789656884
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h3,5,0.4,0.5,1263,0.44512250241037243,0.42042755344418054
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h3,6,0.5,0.6000000000000001,696,0.5449859947546366,0.4899425287356322
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h3,7,0.6000000000000001,0.7000000000000001,407,0.6479747989988353,0.542997542997543
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h3,8,0.7000000000000001,0.8,281,0.7461335026636795,0.708185053380783
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h3,9,0.8,0.9,322,0.8533602932360993,0.7453416149068323
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h3,10,0.9,1.0,331,0.9516960051862055,0.8761329305135952
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h7,1,0.0,0.1,22154,0.02238100790205017,0.022930396316692244
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h7,2,0.1,0.2,5778,0.14574661933896998,0.1407061266874351
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h7,3,0.2,0.30000000000000004,3732,0.24512497975865766,0.23017148981779206
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h7,4,0.30000000000000004,0.4,1951,0.3426313342833767,0.3054843669912865
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h7,5,0.4,0.5,1126,0.4460263515406188,0.411190053285968
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h7,6,0.5,0.6000000000000001,680,0.5442704766138693,0.4426470588235294
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h7,7,0.6000000000000001,0.7000000000000001,390,0.6488027438091164,0.5666666666666667
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h7,8,0.7000000000000001,0.8,254,0.7449714189913277,0.6338582677165354
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h7,9,0.8,0.9,264,0.8493461581288966,0.7310606060606061
+Apr-May 2025 frozen retrospective,kNN-10 Bayesian Ridge,q4_platt_calibrated,h7,10,0.9,1.0,356,0.9467919369371627,0.7921348314606742

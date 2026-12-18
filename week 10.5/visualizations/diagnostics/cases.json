@@ -1,0 +1,70 @@
+[
+  {
+    "kind": "ar_winner",
+    "facility": "105634",
+    "focal_model": "AutoReg",
+    "models": [
+      "AutoReg",
+      "Gradient Boosting",
+      "Random Forest",
+      "MLP",
+      "Persistence"
+    ],
+    "title": "AR has the lowest saved Q4 H1 error here",
+    "figure": "04_ar_winner_105634.png"
+  },
+  {
+    "kind": "regularized_linear",
+    "facility": "105149",
+    "focal_model": "Ridge",
+    "models": [
+      "AutoReg",
+      "Ridge",
+      "Lasso",
+      "SVR"
+    ],
+    "title": "A regularized linear model improves on AR here",
+    "figure": "05_regularized_linear_105149.png"
+  },
+  {
+    "kind": "nonlinear",
+    "facility": "105631",
+    "focal_model": "SVR",
+    "models": [
+      "AutoReg",
+      "SVR",
+      "SARIMA",
+      "Random Forest",
+      "MLP"
+    ],
+    "title": "A nonlinear model improves on AR here",
+    "figure": "06_nonlinear_105631.png"
+  },
+  {
+    "kind": "near_tie",
+    "facility": "105937",
+    "focal_model": "Ridge",
+    "models": [
+      "AutoReg",
+      "Ridge",
+      "Lasso",
+      "SVR"
+    ],
+    "title": "The two lowest Q4 H1 errors are almost tied",
+    "figure": "07_near_tie_105937.png"
+  },
+  {
+    "kind": "training_gap",
+    "facility": "105666",
+    "focal_model": "Gradient Boosting",
+    "models": [
+      "AutoReg",
+      "Gradient Boosting",
+      "Ridge",
+      "Random Forest",
+      "MLP"
+    ],
+    "title": "A good training fit does not guarantee future accuracy",
+    "figure": "08_training_gap_105666.png"
+  }
+]

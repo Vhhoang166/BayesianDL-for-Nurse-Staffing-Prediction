@@ -1,0 +1,62 @@
+<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Week 10 Results</title><style>
+:root{color-scheme:light}*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;max-width:1050px;margin:32px auto;padding:0 24px;color:#203747;line-height:1.65;font-size:16px}
+h1,h2,h3{color:#173f5f;line-height:1.25}h1{font-size:32px;border-bottom:4px solid #2e7d78;padding-bottom:18px}
+h2{margin-top:48px;font-size:25px}h3{font-size:19px}
+a{color:#236d77;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;margin:18px 0}
+blockquote{background:#edf5f3;border-left:4px solid #2e7d78;margin:22px 0;padding:16px 20px}
+figure{margin:24px 0 4px}img{display:block;max-width:100%;height:auto}
+.image-open{display:block;border:0;background:none;padding:0;width:100%;cursor:zoom-in}
+figcaption{font-size:13px;color:#627680;text-align:right;margin-top:4px}
+.caption{font-size:14px;color:#435c69;margin:8px 0 26px}
+details{border:1px solid #dce5e9;border-radius:8px;margin:16px 0;padding:14px 18px}
+summary{cursor:pointer;color:#173f5f;font-weight:bold}details[open]>summary{margin-bottom:18px}
+.table-wrap{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}
+th,td{border-bottom:1px solid #dce5e9;padding:9px 10px;text-align:right}
+th{background:#edf3f6}th:first-child,td:first-child{text-align:left}
+code{font-size:90%}.equation{font-family:Georgia,serif;font-size:19px;background:#f4f7f9;padding:16px;margin:12px 0;overflow-x:auto}
+.equation sub{font-size:75%}
+dialog{border:0;border-radius:10px;padding:16px;width:98vw;max-width:1500px;max-height:95vh}
+dialog::backdrop{background:rgba(15,32,44,.8)}
+.dialog-tools{display:flex;justify-content:space-between;gap:24px;margin-bottom:12px;position:sticky;top:0;background:white;padding:8px}
+.dialog-tools button{padding:8px 16px;border:1px solid #bbcbd3;border-radius:5px;background:#edf5f3;cursor:pointer}
+.image-scroll{overflow:auto;max-height:78vh}#large-image{max-width:none;width:1400px;height:auto}
+#large-image.fit{max-width:100%;width:100%}
+@media(max-width:600px){body{padding:0 14px;font-size:15px}h1{font-size:27px}h2{font-size:22px}details{padding:12px}.equation{font-size:16px}}
+@media print{body{max-width:none;margin:0;padding:0;font-size:11pt}nav,figcaption,dialog{display:none}
+h2{break-after:avoid;margin-top:24px}img,table{break-inside:avoid}details{border:0;padding:0}details:not([open])> :not(summary){display:block}}
+</style><body><h1>Results — Week 10</h1><p><a href='../documents/week10_main_report.html'>Open the main HTML report first.</a> It contains the experiment design, main figures, findings, and next steps.</p><p>These groups are a reading guide. The saved CSV files and original manifests stay in their working paths.</p><h2>Figures</h2><p><a href='figures'>Main figures</a> · <a href='figures/appendix_training_fit'>All 15 training-fit examples</a></p><h2>Forecasts and observed staffing</h2><ul>
+<li><a href='week10_predictions.csv'>week10_predictions.csv</a></li>
+<li><a href='week10_selected_daily_outcomes.csv'>week10_selected_daily_outcomes.csv</a></li>
+</ul>
+<h2>Main accuracy results</h2><ul>
+<li><a href='week10_overall_model_summary.csv'>week10_overall_model_summary.csv</a></li>
+<li><a href='week10_metrics_by_horizon.csv'>week10_metrics_by_horizon.csv</a></li>
+<li><a href='week10_metrics_by_facility.csv'>week10_metrics_by_facility.csv</a></li>
+<li><a href='week10_metrics_by_size.csv'>week10_metrics_by_size.csv</a></li>
+</ul>
+<h2>Facility selection and model settings</h2><ul>
+<li><a href='week10_selected_facilities.csv'>week10_selected_facilities.csv</a></li>
+<li><a href='week10_evaluated_facilities.csv'>week10_evaluated_facilities.csv</a></li>
+<li><a href='week10_selected_hyperparameters.csv'>week10_selected_hyperparameters.csv</a></li>
+<li><a href='validation/week10_eligibility_cohort.csv'>validation/week10_eligibility_cohort.csv</a></li>
+</ul>
+<h2>Training-fit diagnostics</h2><ul>
+<li><a href='week10_training_fit_diagnostics.csv'>week10_training_fit_diagnostics.csv</a></li>
+<li><a href='validation/week10_training_fit_refit_checks.csv'>validation/week10_training_fit_refit_checks.csv</a></li>
+</ul>
+<h2>Extra results and data checks</h2><ul>
+<li><a href='week10_overall_model_summary_all_origins.csv'>week10_overall_model_summary_all_origins.csv</a></li>
+<li><a href='week10_metrics_by_horizon_all_origins.csv'>week10_metrics_by_horizon_all_origins.csv</a></li>
+<li><a href='week10_metrics_by_facility_all_origins.csv'>week10_metrics_by_facility_all_origins.csv</a></li>
+<li><a href='week10_metrics_by_size_all_origins.csv'>week10_metrics_by_size_all_origins.csv</a></li>
+<li><a href='week10_extreme_observation_audit.csv'>week10_extreme_observation_audit.csv</a></li>
+<li><a href='week10_extreme_value_sensitivity.csv'>week10_extreme_value_sensitivity.csv</a></li>
+<li><a href='week10_validation_checks.csv'>week10_validation_checks.csv</a></li>
+</ul>
+<h2>Run records and file hashes</h2><ul>
+<li><a href='week10_run_manifest.json'>week10_run_manifest.json</a></li>
+<li><a href='week10_training_fit_manifest.json'>week10_training_fit_manifest.json</a></li>
+<li><a href='week10_reporting_manifest.json'>week10_reporting_manifest.json</a></li>
+</ul></body></html>

@@ -1,0 +1,5 @@
+PROVNUM,PROVNAME,date,Hrs_CNA,MDScensus,CNA_minutes_per_resident_day,recalculated_cna_minutes,formula_matches,audit_interpretation
+105149,NORTH HEALTHCARE AND REHABILITATION CENTER,2024-03-26,209.34,41,306.3512195121951,306.3512195121951,1,high ratio is explained by high CNA hours divided by low resident census; retained
+105886,SAVANNAH COVE,2024-10-01,0.0,35,0.0,0.0,1,raw Hrs_CNA is zero with positive census; retained as reported
+106113,LEE MEMORIAL HOSPITAL SKILLED NURSING UNIT,2024-10-09,118.0,13,544.6153846153846,544.6153846153846,1,high ratio is explained by high CNA hours divided by low resident census; retained
+106113,LEE MEMORIAL HOSPITAL SKILLED NURSING UNIT,2024-10-10,107.75,14,461.7857142857143,461.7857142857143,1,high ratio is explained by high CNA hours divided by low resident census; retained

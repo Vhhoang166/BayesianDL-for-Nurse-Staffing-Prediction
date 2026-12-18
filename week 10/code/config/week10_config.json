@@ -1,0 +1,41 @@
+{
+  "seed": 202410,
+  "outcome": "CNA_minutes_per_resident_day",
+  "formula": "60 * Hrs_CNA / MDScensus",
+  "development_start": "2024-01-01",
+  "fit_end": "2024-06-30",
+  "validation_start": "2024-07-01",
+  "development_end": "2024-09-30",
+  "retrospective_evaluation_start": "2024-10-01",
+  "retrospective_evaluation_end": "2024-12-31",
+  "maximum_horizon": 10,
+  "lags": 14,
+  "facilities_per_size_group": 5,
+  "size_definition": {
+    "variable": "Number of Certified Beds",
+    "source": "CMS provider metadata, Q2 2025 extract",
+    "small": "<50",
+    "medium": "50-100",
+    "large": ">100"
+  },
+  "eligibility": {
+    "selection_period_end": "2024-09-30",
+    "minimum_observed_days": 274,
+    "minimum_valid_cna_days": 274,
+    "minimum_positive_census_days": 274,
+    "maximum_zero_cna_fraction": 0.02
+  },
+  "models": [
+    "Persistence",
+    "Seasonal naive (7-day)",
+    "AutoReg",
+    "SARIMA",
+    "Ridge",
+    "Lasso",
+    "Decision Tree",
+    "Random Forest",
+    "Gradient Boosting",
+    "SVR",
+    "MLP"
+  ]
+}

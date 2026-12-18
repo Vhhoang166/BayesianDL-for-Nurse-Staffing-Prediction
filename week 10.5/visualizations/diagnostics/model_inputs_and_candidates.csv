@@ -1,0 +1,12 @@
+Model,Exact inputs,Input count,Programmed candidates
+Persistence,Most recent actual y(t),1,No tuning
+Seasonal naive,"At H1, y(t-6); longer paths repeat last seven days",1 at H1; 7-day pattern for path,No tuning
+AR(p),"p consecutive CNA lags, most recent first","Selected p = 1, 7 or 14","p = 1, 7, 14; near-zero Ridge alpha = 1e-8"
+SARIMA,Univariate CNA history; native AR/MA/seasonal state,No fixed tabular feature count,Five order/seasonal candidates listed below
+Ridge,14 lags + mean7 + mean14 + std7,17,"alpha = 0.1, 1, 10, 100"
+Lasso,Same 17 inputs,17,"alpha = 0.001, 0.01, 0.1, 1; max_iter = 50000"
+Decision Tree,Same 17 inputs,17,"depth = 3, 5, None; min_leaf = 3"
+Random Forest,Same 17 inputs,17,150 trees/depth 4 or 200 trees/no depth limit; min_leaf = 3
+Gradient Boosting,Same 17 inputs (histogram boosting),17,depth = 2 or 3; 150 iterations; L2 = 1
+SVR,"Same 17 inputs; RBF kernel, not a linear model",17,"C = 1, 10, 100; epsilon = 0.1; gamma = scale"
+MLP,Same 17 inputs,17,"Hidden (32,16)/alpha 0.0001 or (32)/alpha 0.001; learning rate 0.001"

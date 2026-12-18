@@ -1,0 +1,154 @@
+{
+  "week": 10,
+  "status": "probabilistic_early_warning_prototype_retrospective_not_confirmation",
+  "outcome": "CNA minutes per resident-day",
+  "threshold": {
+    "threshold_id": "fl_state_cna_benchmark_proxy",
+    "outcome": "CNA minutes per resident-day",
+    "threshold_minutes_per_resident_day": 120.0,
+    "source_hprd": 2.0,
+    "source_staff_category": "certified nursing assistant direct care",
+    "analysis_staff_category": "certified nurse aide only",
+    "measurement_alignment": "proxy_partial_category",
+    "analysis_start": "2024-01-01",
+    "analysis_end": null,
+    "status": "florida_state_staffing_benchmark_proxy",
+    "primary": true,
+    "source_title": "Florida Statutes 2024, section 400.23",
+    "source_url": "https://www.flsenate.gov/Laws/Statutes/2024/400.23",
+    "legal_context_title": "Florida Statutes 2024, section 400.23 staffing provisions",
+    "legal_context_url": "https://www.flsenate.gov/Laws/Statutes/2024/400.23",
+    "notes": "Primary endpoint: 60 * Hrs_CNA / MDScensus < 120. This PBJ CNA-only construction is a research proxy, not a legal-compliance determination. The statute can count qualifying nursing assistants in training when their duties are nursing-assistant-only, which aggregate PBJ cannot verify. Certified nursing assistants performing qualified medication-aide duties must not be counted, so Hrs_MedAide is explicitly excluded."
+  },
+  "chronology": {
+    "model_training": [
+      "2024-01-01",
+      "2024-06-30"
+    ],
+    "peer_construction": [
+      "2024-07-01",
+      "2024-09-30"
+    ],
+    "probability_calibration_and_alert_selection": [
+      "2024-10-01",
+      "2024-12-31"
+    ],
+    "frozen_retrospective_evaluation": [
+      "2025-04-01",
+      "2025-05-31"
+    ]
+  },
+  "models": [
+    "Facility-only Bayesian Ridge",
+    "All-facility Bayesian Ridge",
+    "kNN-10 Bayesian Ridge",
+    "Pooled logistic event classifier",
+    "Pooled RF event classifier",
+    "Bayesian last-layer MLP",
+    "Full variational Bayesian MLP",
+    "Current-state transition baseline"
+  ],
+  "direct_new_onset_models": [
+    "Direct 7-day logistic onset classifier",
+    "Direct 7-day RF onset classifier",
+    "Safe-origin onset prevalence baseline",
+    "Full BNN posterior trajectory simulation"
+  ],
+  "bayesian_mlp": {
+    "architecture": [
+      32,
+      16
+    ],
+    "posterior_scope": "Bayesian output layer only",
+    "best_epoch": 32,
+    "epochs_run": 44,
+    "training_only_stop_mse_z": 0.6995835496479768,
+    "fit_rows": 94220,
+    "stop_rows": 18844,
+    "encoder_refit_rows": 113064,
+    "encoder_refit_epochs": 32,
+    "encoder_refit_after_selection": true,
+    "bayesian_head_rows": 113064
+  },
+  "full_variational_bayesian_mlp": {
+    "architecture": [
+      11,
+      32,
+      16,
+      2
+    ],
+    "posterior_scope": "mean-field variational posterior over every weight and bias",
+    "output": "predictive mean plus aleatoric log standard deviation",
+    "epochs": 24,
+    "batch_size": 512,
+    "learning_rate": 0.0008,
+    "training_rows": 113064,
+    "posterior_predictive_weight_draws": 100,
+    "final_training_gaussian_nll_without_constant": 0.2999417740513518,
+    "final_kl_divergence": 3058.3042115733956,
+    "final_negative_elbo_per_training_row": 0.3269910931235003
+  },
+  "bnn_trajectory_simulation": {
+    "posterior_trajectories_per_origin": 200,
+    "future_lag_uncertainty_propagated": true,
+    "outputs": [
+      "probability of any threshold crossing within 7 days",
+      "first-crossing-day distribution",
+      "expected minimum staffing",
+      "expected cumulative shortfall"
+    ],
+    "status": "separate methodological experiment; does not replace frozen horizon-union analysis"
+  },
+  "calibration_cohort_sensitivity": {
+    "primary_rule": "64 pre-Q4 stratified facilities",
+    "sensitivity_rule": "all 673 eligible Q4 facilities",
+    "selection_policy": "report robustness only; do not select using 2025 results"
+  },
+  "bayesian_ridge_uncertainty": "scikit-learn posterior predictive standard deviation conditional on recursively forecast features",
+  "probability_calibration": "Platt calibration fit separately by model and horizon on Q4 2024 only",
+  "alert_cutoff": "maximum Youden J selected separately by model and horizon on Q4 2024 only",
+  "reported_horizons": [
+    1,
+    3,
+    7
+  ],
+  "daily_output_horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "random_seed": 42,
+  "python": "3.13.2",
+  "numpy": "2.3.4",
+  "pandas": "2.3.3",
+  "scikit_learn": "1.7.2",
+  "git": {
+    "commit": "7698b9706a0278d0292951957bc0f42d7759af0a",
+    "dirty_worktree": true,
+    "changed_path_count": 35
+  },
+  "input_sha256": {
+    "pbj_data_florida_with_rating_q1_2024.csv": "255eef4147389c22aa3451edd19c81402b6e22d585cc637a787156342d4b0bca",
+    "pbj_data_florida_with_rating_q2_2024.csv": "1a1ada1702761e132520c61ceebf487d84f6433a5fb3b00313b371896735d6df",
+    "pbj_data_florida_with_rating_q3_2024.csv": "373ea8147dc0dd8674ac196aca5c4eb5add544dd4cfbf03fdc0ec671b9042987",
+    "pbj_data_florida_with_rating_q4_2024.csv": "fd8310d47f4d90f9d587ce75553697eed1c143fcfa509eefbbf7323f4298a74e",
+    "pbj_data_florida_with_rating_q1_2025.csv": "448cc7635dfb56e9832ff6775264968ea20492f817616744fb299342407b0fae",
+    "pbj_data_florida_with_rating_q2_2025.csv": "8706086fbbd86cc5ed2286bc0af0c5d295bb37b70e77f97749ce54de8f398f06"
+  },
+  "design_artifact_sha256": {
+    "threshold_json": "efe70fac1099b0bbc35df1e606bae8b4c2e9f1eafeafe7d19832215ca2bff020",
+    "peer_composite_matrix": "2cba7ea6c8753994c13a4e2ab2e898ca75ff77e2379640f79d114f71b434d84d",
+    "peer_facility_order": "65bd5e2951705871d0aef13f1cd18e3ab378acb139889dcf9745eba15f5d6a4b",
+    "week9_statewide_target_cohort": "6c9a236c2dcaa58a0981fe93e426e618aa0fc80f66bf3b56a4a63384d2bf7ce5",
+    "week9_5_target_cohort": "0c0507bf363f0bb5dcb46d72eff9cd7d7f429fc7a58813c9457dc75d5f8becd4"
+  },
+  "outcome_definition": {
+    "primary": "60 * Hrs_CNA / MDScensus; Hrs_MedAide excluded",
+    "sensitivity": "60 * (Hrs_CNA + Hrs_NAtrn) / MDScensus; Hrs_MedAide excluded",
+    "interpretation": "research benchmark proxy, not legal compliance"
+  }
+}
