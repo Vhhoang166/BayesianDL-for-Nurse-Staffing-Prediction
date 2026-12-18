@@ -78,7 +78,7 @@ const cap = (text) => p(text, { align: AlignmentType.LEFT, run: { italics: true,
 const ask = (text) => p(`[Input needed: ${text}]`, { run: { bold: true } });
 
 const children = [
-  note('Manuscript skeleton for the IISE Annual Conference & Expo 2027 (Health Systems track). The paper can be at most 6 pages, including title, figures, tables and references. Until the official IISE template comes out, the format is Times New Roman 11 pt, US Letter, 1-inch margins, one column. Grey notes give the lead for each section, its page budget and what is still needed; bold [Input needed] marks where co-authors are asked to write or decide. Current results are in the benchmark v3 report (week 15/documents/week15_benchmark_v3.pdf); they will be copied here once they are final. Notes are deleted before submission.'),
+  note('Manuscript skeleton for the IISE Annual Conference & Expo 2027 (Health Systems track). The paper can be at most 6 pages, including title, figures, tables and references. Until the official IISE template comes out, the format is Times New Roman 11 pt, US Letter, 1-inch margins, one column. Grey notes give the lead for each section, its page budget and what is still needed; bold [Input needed] marks text that co-authors are asked to write. Current results are in the benchmark v3 report (week 15/documents/week15_benchmark_v3.pdf); they will be copied here once they are final. Notes are deleted before submission.'),
   new Paragraph({
     children: [new TextRun({ text: 'CNA Staffing Intensity Forecasting in Nursing Homes: A Comprehensive Machine Learning Pipeline and Systematic Comparative Study', font: FONT, size: 32, bold: true })],
     alignment: AlignmentType.CENTER, spacing: { after: 200 },
@@ -148,7 +148,6 @@ const children = [
   bullet('Six groups: CNA lags (14 days); rolling statistics (7, 14, 28 days); calendar (day of week, weekend, holidays, month); weekly-cycle terms; residents, RN and LPN; home characteristics. 81 candidate features in total.'),
   bullet('AI-assisted step: the candidate pool was drafted with a generative AI assistant and checked by the authors.'),
   bullet('Statistical selection on 2025 data only: shuffling one group at a time; per-feature Spearman correlation and permutation importance; dropping near-duplicates (|ρ| > 0.95).'),
-  ask('Keep the AI-assisted feature step as described, or build a fully automated LLM-based feature generator before submission?'),
   h2('4.4 Tuning'),
   bullet('Linear and tree models: small grid per method on validation MAE. ARIMA, SARIMA and ETS: order chosen per home by AIC. Neural networks: fixed small settings; the forecast is the mean over three seeds.'),
   h2('4.5 Prediction intervals'),
@@ -165,7 +164,6 @@ const children = [
 
   h1('5. Results'),
   note('Lead: Viet. About 2 pages, with 2–3 tables and 1–2 figures. Results are in the benchmark v3 report; numbers are filled in here once final. The report sections that hold each result are named below.'),
-  ask('Which results should go into the 2 pages?'),
   h2('5.1 Overall accuracy'),
   p('[Table 4: MAE of selected methods at 1, 3 and 7 days in both test periods. Report: "Main results (2026)".]'),
   h2('5.2 Pooled vs local models'),
@@ -178,7 +176,6 @@ const children = [
   p('[Coverage, width and Winkler score. Report: "Prediction intervals (Apr–Jun 2026, 90%)".]'),
   h2('5.6 Pretrained model and length of history'),
   p('[Side finding on how much history the pretrained model uses. Report: "Check: Chronos with less history".]'),
-  ask('Keep the pretrained model in the main results, or report it as a side finding?'),
 
   h1('6. Discussion'),
   note('Lead: Dr. Li, with co-authors. About 0.5 page.'),
@@ -204,14 +201,6 @@ const children = [
   p(`Winkler, R. L. (1972). A decision-theoretic approach to interval estimation. Journal of the American Statistical Association, 67(337), 187–191.`),
   ask('Add staffing and quality-of-care references.'),
 
-  h1('Open questions for co-authors (delete before submission)'),
-  bullet('Which 2–3 results to show within the 6-page limit?'),
-  bullet('Pretrained model (Chronos-Bolt): main result or side finding?'),
-  bullet('AI component: keep the AI-assisted feature step, or add an automated LLM-based feature generator?'),
-  bullet('Star rating for grouping homes: CMS staffing rating, overall rating, or both?'),
-  bullet('Early warning of low-staffing periods: in this paper or later work?'),
-  bullet('Any other ways to group homes besides size, ownership, star rating, region and urban or rural?'),
-  bullet('Author order.'),
 ];
 
 const doc = new Document({

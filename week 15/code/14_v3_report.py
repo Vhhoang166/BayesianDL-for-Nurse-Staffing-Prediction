@@ -434,12 +434,17 @@ Validation check (Oct–Dec 2025 MAE, same settings as the final pooled models):
 
 The {scr['k_selected']} selected features do as well as the full set at 1 day but worse at 7 days, because we chose them using 1-day forecasts. So the final models keep all {scr['pool_size']} features. The smaller set is still useful if someone wants a simpler 1-day model.
 
-## AI use and open items
+## AI use
 
-- Feature list. We drafted the list of {scr['pool_size']} candidate features with help from a generative AI tool, checked it ourselves, and then tested the features with the statistics above. The idea is that AI suggests features and statistics pick them. We have not shown that AI-suggested features are better than ones an expert would choose. A fully automatic version, where an LLM suggests features from a data description, can be added if we decide to.
+- Feature list. We drafted the list of {scr['pool_size']} candidate features with help from a generative AI tool, checked it ourselves, and then tested the features with the statistics above. The idea is that AI suggests features and statistics pick them. We have not shown that AI-suggested features are better than ones an expert would choose.
 - Pretrained model. Chronos-Bolt (small, from Amazon; Hugging Face version {add['revision'][:10]}) was added after lock v3 and used as is, with no training or tuning on our data. Its point forecast is the median of its forecast range, and its intervals use the same conformal method as every other model.
-- A fair test of Chronos-Bolt would give strong rivals (pooled Ridge or OLS, and XGBoost) an equally long CNA history, with the comparison fixed in advance and run on the same days and homes. This has not been done.
-- Early warning of low-staffing periods has not been tested yet.
+
+## Open questions
+
+1. Which two or three results should go into the 6-page paper? Candidates: pooled vs local (with the per-home gain), the test of choosing a model by type of home, and the prediction intervals.
+2. Should Chronos-Bolt be a main result or a side finding? If it stays in the main results, we should first run a fair test that gives strong rivals (pooled Ridge or OLS, and XGBoost) an equally long CNA history, fixed in advance and run on the same days and homes.
+3. Is the AI-assisted feature step enough as the new element of the pipeline, or should we build a fully automatic version where an LLM suggests features from a data description?
+4. Should early warning of low-staffing periods be tested in this paper (catch rate and false alarms), or left for later? The abstract mentions it as an expected use.
 """
     DOC.write_text(md)
     title = md.splitlines()[0].lstrip('# ')
