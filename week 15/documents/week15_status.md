@@ -49,7 +49,7 @@ One scoring fix was made after the lock but before the test data were opened: th
 | Metrics, ranks, observed rankings by group (incl. CMS staffing rating) | `12_v3_analysis.py` | Done | `visualizations/v3/analysis/` |
 | Report | `14_v3_report.py` | Done | `documents/week15_benchmark_v3.{md,html,pdf}` |
 | Pipeline figure | `13_pipeline_figure.py` | Done | `visualizations/figures/v3_00_pipeline.png` |
-| Manuscript skeleton | `make_manuscript_skeleton.cjs` | Done | `manuscript/IISE2027_manuscript_skeleton.docx` |
+| Manuscript initial draft | `make_manuscript_draft.cjs` | Done | `manuscript/IISE2027_manuscript_draft.docx` |
 
 Checks:
 - Statistical models: forecasts did not change when data after the forecast day were replaced with junk values.

@@ -13,7 +13,7 @@ same validation dates (Oct 7 – Dec 31, 2025), same horizons (1, 3, 7 days).
 | ~Dec 15 | Lock design, refit on 2025, forecast ranges from Jan–Mar 2026 | Done (lock v2, includes MLP/LSTM) |
 | Dec 18 | One-time Apr–Jun 2026 test | Done (run once on Dec 11, after lock v2) |
 
-**Current position: all milestones up to Dec 18 done. The one-time test has been run; do not rerun it with changed methods.** Details in `documents/week15_status.md`; results in `documents/week15_report.html`.
+**Current position: all milestones up to Dec 18 done. The one-time test has been run; do not rerun it with changed methods.** Details in `documents/week15_status.md`; results in `documents/week15_report.pdf`.
 
 ## Steps (run from the project root, in order)
 
@@ -58,7 +58,7 @@ week\ 15/.venv/bin/python week\ 15/code/13_pipeline_figure.py  # Figure 1 (pipel
 
 Code for v3 is in `code/bench/`: `data.py` (groups, calendar, home characteristics), `engine.py` (features, model zoo, local/pooled, recursive/direct) and `ts.py` (ARIMA/SARIMA/ETS). `neural.py` adds GRU, CNN and Transformer.
 
-Manuscript skeleton (Word, IISE format until the official template arrives): `manuscript/IISE2027_manuscript_skeleton.docx`. It is built by `code/make_manuscript_skeleton.cjs`.
+Manuscript initial draft (Word, IISE format until the official template arrives): `manuscript/IISE2027_manuscript_draft.docx`. It is built by `code/make_manuscript_draft.cjs`.
 
 ## Folders
 

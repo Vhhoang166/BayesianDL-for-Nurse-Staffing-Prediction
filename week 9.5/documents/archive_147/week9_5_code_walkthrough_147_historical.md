@@ -614,7 +614,7 @@ week 9.5/visualizations/archive_147_historical/predictive_interval_metrics.csv
 
 ## 23. Related documents and code
 
-- [Week 9.5 main report](week9_5_main_report.md)
-- [Week 9.5 comprehensive results analysis](week9_5_comprehensive_results_analysis.md)
+- [Week 9.5 main report](week9_5_main_report.pdf)
+- [Week 9.5 comprehensive results analysis](week9_5_comprehensive_results_analysis.pdf)
 - [Week 9.5 code directory](../../week%2010/code/)
 - [Week 9.5 results directory](../../visualizations/archive_147_historical)

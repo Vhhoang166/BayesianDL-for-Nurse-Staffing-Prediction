@@ -1,6 +1,6 @@
 # Results — Week 10
 
-[Open the main HTML report first](../documents/week10_main_report.html).
+[Open the main report first](../documents/week10_main_report.pdf).
 It contains the experiment design, main figures, findings, and next steps.
 
 Files are grouped below by what they contain. Existing data and manifest files have not been moved or changed.

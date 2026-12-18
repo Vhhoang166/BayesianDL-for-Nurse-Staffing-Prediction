@@ -21,7 +21,7 @@ week 12/
   visualizations/
 ```
 
-Open [the Week 12 main report](week%2012/documents/week12_main_report.html)
+Open [the Week 12 main report](week%2012/documents/week12_main_report.pdf)
 for the latest study. The PDF is in the same documents folder.
 The latest main HTML report contains its figures, so it can be uploaded on its own.
 

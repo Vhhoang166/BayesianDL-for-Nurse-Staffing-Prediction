@@ -109,12 +109,12 @@ One place to see which code uses which data and what it produces. All paths are 
 
 ## Report documents (by week)
 
-- **week1_report.md** — Week 1. Not produced by code.
-- **week2_report.md** — Week 2. Not produced by code.
-- **week3_report.md** — Week 3. Not produced by code.
-- **week4_report.md** — Week 4. Not produced by code.
-- **week5_clustering_analysis.md** — Week 5. Not produced by code.
-- **summary_table_and_conclusion.md** — Week 3. Produced by `13_summary_table_correlation_dtw.py`.
-- **benchmark_table_cna.md**, **benchmark_table_rn.md** — Week 3. Produced by `15_cna_benchmark_sarima_xgb_lstm.py`.
-- **task2_conclusion.md** — Week 3. Produced by `15_cna_benchmark_sarima_xgb_lstm.py`.
+- **week1_report.pdf** — Week 1. Not produced by code.
+- **week2_report.pdf** — Week 2. Not produced by code.
+- **week3_report.pdf** — Week 3. Not produced by code.
+- **week4_report.pdf** — Week 4. Not produced by code.
+- **week5_clustering_analysis.pdf** — Week 5. Not produced by code.
+- **summary_table_and_conclusion.pdf** — Week 3. Produced by `13_summary_table_correlation_dtw.py`.
+- **benchmark_table_cna.pdf**, **benchmark_table_rn.pdf** — Week 3. Produced by `15_cna_benchmark_sarima_xgb_lstm.py`.
+- **task2_conclusion.pdf** — Week 3. Produced by `15_cna_benchmark_sarima_xgb_lstm.py`.
 - **DATA_RATING_NOTE.md** — General (rating data source). Not produced by code.

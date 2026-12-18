@@ -1,6 +1,6 @@
 # Code — Week 10
 
-[Open the main HTML report first](../documents/week10_main_report.html).
+[Open the main report first](../documents/week10_main_report.pdf).
 It contains the experiment design, main figures, findings, and next steps.
 
 To rebuild figures and reports from saved results, run these commands from the repository root:

@@ -121,12 +121,11 @@ def main():
         c28 = q2['last 28 days'][0]
         n_beat28 = int((w.loc[trained, ('P2', 1)] < c28).sum())
         pooled_worse28 = [c for c in trained if 'pooled' in c and w.loc[c, ('P2', 1)] >= c28]
-        ctx_sentence = (f"With only the last 28 days as input, Chronos's 1-day MAE in Apr–Jun was {q2['last 28 days'][0]:.2f} "
-                        f"(last 14 days: {q2['last 14 days'][0]:.2f}), compared with {q2['all history'][0]:.2f} with full "
-                        f"history and {q2['best trained model'][0]:.2f} for the best trained model (see the context check below). "
-                        f"So its lead depends on the long input: with a 28-day input, {n_beat28} of the {len(trained)} other models had a lower 1-day MAE, "
-                        f"including every pooled model except pooled {', '.join(c.split(' | ')[0] for c in pooled_worse28) or 'none'}. "
-                        f"Whether the machine-learning models would also gain from a longer input window is not yet tested.")
+        ctx_sentence = (f"When we gave Chronos only the last 28 days, its 1-day MAE in Apr–Jun went up to {q2['last 28 days'][0]:.2f} "
+                        f"(last 14 days: {q2['last 14 days'][0]:.2f}), compared with {q2['all history'][0]:.2f} with all history. "
+                        f"With 28 days, {n_beat28} of the {len(trained)} other models did better, including every pooled model except "
+                        f"pooled {', '.join(c.split(' | ')[0] for c in pooled_worse28) or 'none'}. So much of its lead comes from the "
+                        f"longer history. We have not yet tested whether the other models also improve with more history.")
         crow = []
         for per, r in ctx.items():
             for k in ('all history', 'last 28 days', 'last 14 days'):
@@ -136,9 +135,9 @@ def main():
                 crow.append((per, 'Best trained model (' + ', '.join(sorted({disp(n) for n in names_})) + ')',
                              *[f2(v) for v in r['best trained model']]))
         t_ctx = pd.DataFrame(crow, columns=['Period', 'Model, input', '1 day', '3 days', '7 days'])
-        ctx_section = f"""### Context check: Chronos with a shorter input
+        ctx_section = f"""### Check: Chronos with less history
 
-Chronos reads all available history, while the pooled linear and tree models see at most the last 28 days and the local linear and tree models and the neural networks the last 14 days (ARIMA, SARIMA and ETS run over the full series). To see whether its lead comes from the model or from the longer input, we reran it with only the last 28 or 14 days. This is a check for interpretation, not a new candidate: nothing was chosen from it. For 2026, MAE is on the same pairs as above. For validation, it is on all pairs with a valid actual (a different set from the one used elsewhere in this report), so the validation rows only compare Chronos inputs with each other. "Best trained model" is the lowest MAE among the 39 models in lock v3 at each horizon (it can be a different model at each horizon).
+Chronos reads all past data, while the other models see the last 14 or 28 days (ARIMA, SARIMA and ETS run over the whole series). To see whether its lead comes from the model itself or from the extra history, we ran it again with only the last 28 or 14 days. We did not choose anything from this check. For 2026, MAE is on the same home-days as above. For validation, it is on all home-days with a valid actual value. That is a different set from the rest of this report, so the validation rows only compare the Chronos runs with each other. "Best trained model" is the model with the lowest MAE among the 39 models in lock v3 at each horizon, so it can be a different model at each horizon.
 
 {markdown(t_ctx)}
 """
@@ -203,7 +202,7 @@ Chronos reads all available history, while the pooled linear and tree models see
     t_scr_g = pd.DataFrame([(gname[g], scr['pool_by_group'][g], int((scr_t.group == g).sum() - scr_t[scr_t.group == g].redundant_with.notna().sum()),
                              scr['selected_by_group'][g]) for g in gname],
                            columns=['Feature group', 'In pool', 'After redundancy filter', 'Selected'])
-    t_scr_g.loc[len(t_scr_g)] = ['**Total**', scr['pool_size'], scr['after_redundancy_filter'], scr['k_selected']]
+    t_scr_g.loc[len(t_scr_g)] = ['Total', scr['pool_size'], scr['after_redundancy_filter'], scr['k_selected']]
     top = scr_t.sort_values('importance_rank').head(10)
     t_scr = pd.DataFrame([(int(r.importance_rank), r.feature, gname[r.group], r.meaning, f"{r.spearman_with_target:+.2f}",
                            f"{r.permutation_importance:.4f}") for _, r in top.iterrows()],
@@ -212,48 +211,49 @@ Chronos reads all available history, while the pooled linear and tree models see
                             for k, v in scr['validation_MAE'].items()],
                            columns=['Model, features', '1 day', '3 days', '7 days', 'Mean'])
 
-    md = f"""# Week 15 (v3): Comprehensive benchmark of {len(cands)} forecasting models
+    gain = [d["F0 lags"] - d["All sets"] for d in feats["scores"].values()]
+    md = f"""# Week 15 (v3): Comparing {len(cands)} forecasting models
 
-## What changed after the Week 14 meeting
+## What changed since the Week 14 meeting
 
-Dr. Li asked for a **comprehensive** comparison on four axes, plus guidance for decision makers on which models work for which homes and tasks. Benchmark v3 extends Week 15 as follows:
+Dr. Li asked for a wider comparison on four things (models, error measures, how data are shared, and features), and for advice on which models work for which homes and tasks. This version adds the following.
 
-| Axis | Week 15 | Benchmark v3 |
+| Topic | Week 15 | This version (v3) |
 | --- | --- | --- |
-| Models | Ridge, random forest, MLP, LSTM (+2 baselines) | **{len(cands)} configurations, {n_algos} methods**: 3 baselines; ARIMA, SARIMA, ETS; OLS, Ridge, Lasso, Elastic Net; CART, bagging, random forest, extra trees, gradient boosting, XGBoost; MLP, LSTM, GRU, 1-D CNN, Transformer; Chronos-Bolt (zero-shot foundation model) |
-| Data strategy | local, pooled (shared scaling), pooled (per-home scaling) | same three; per-home scaling kept for Ridge, random forest and XGBoost |
-| Features | CNA lags; + summaries; + residents/RN/LPN | six groups: lags, rolling statistics, calendar (day of week, holidays), frequency (weekly cycle), other staff, home characteristics; plus a statistical screening of the pool |
-| Metrics | MAE, RMSE; coverage, width, interval score | + bias, MAPE, sMAPE, MASE, normalized width; mean rank, Friedman test, Nemenyi critical difference |
-| Horizons / strategy | 1, 3, 7 days; recursive vs direct | same, chosen per model |
-| Groups | size, ownership, star rating | size, ownership, **quality tiers** (low 1–2 / medium 3 / high 4–5 stars) for both the **CMS staffing rating** and the overall rating, **region** (North / Central / South), **urban vs rural** |
-| Evaluation periods | Apr–Jun 2026 | **Jan–Mar 2026 and Apr–Jun 2026** |
+| Models | Ridge, random forest, MLP, LSTM, and 2 simple baselines | {len(cands)} setups of {n_algos} methods: 3 baselines; ARIMA, SARIMA, ETS; OLS, Ridge, Lasso, Elastic Net; CART, bagging, random forest, extra trees, gradient boosting, XGBoost; MLP, LSTM, GRU, 1-D CNN, Transformer; Chronos-Bolt (a pretrained model, used as is) |
+| Data use | one model per home (local) or one model for all homes (pooled), with shared or per-home scaling | same; per-home scaling kept for Ridge, random forest and XGBoost |
+| Features | CNA lags; summaries; residents, RN, LPN | six groups: CNA lags, rolling averages and spreads, calendar (day of week, holidays), weekly cycle, residents/RN/LPN, home characteristics; plus a check of which features matter |
+| Error measures | MAE, RMSE; interval coverage, width and score | also bias, MAPE, sMAPE, MASE, relative width; average rank, Friedman and Nemenyi tests |
+| Horizons and strategy | 1, 3, 7 days; recursive or direct | same, chosen for each model |
+| Groups of homes | size, ownership, star rating | size, ownership, star-rating tiers (1–2, 3, 4–5 stars) for both the CMS staffing rating and the overall rating, region (North, Central, South), urban or rural |
+| Test periods | Apr–Jun 2026 | Jan–Mar 2026 and Apr–Jun 2026 |
 
 ![Pipeline](../visualizations/figures/v3_00_pipeline.png)
 
-**How the two 2026 quarters are used.** All v3 choices were made on the Oct–Dec 2025 validation period and saved (lock v3) before the 2026 forecasts were made; the models were refit on all of 2025.
+How we used the two 2026 quarters. We made every choice on Oct–Dec 2025 data and saved it (lock v3) before making any 2026 forecasts. Then we refit the models on all of 2025.
 
-- **Jan–Mar 2026** gives point-forecast errors outside the training period (nothing was selected on it). It is also the calibration period for the prediction intervals, so interval quality is **not** judged on it.
-- **Apr–Jun 2026** is used to score both point forecasts and intervals. However, it had already been opened once, for the 14 Week 15 models, so it is not an untouched test period.
-- Chronos-Bolt was added after lock v3 (in an addendum saved before its 2026 forecasts were made).
+- Jan–Mar 2026: we did not choose anything on it, so its point errors are a fair test. We also used its errors to set the width of the prediction intervals, so we do not judge intervals on it.
+- Apr–Jun 2026: used to score both point forecasts and intervals. We had already looked at it once, for the 14 Week 15 models, so it is not a fully fresh test.
+- Chronos-Bolt was added after lock v3. We saved its settings in a separate file before making its 2026 forecasts.
 
-## Key findings
+## Main points
 
-1. **A pretrained foundation model, used zero-shot, was the most accurate configuration as run.** Chronos-Bolt was not trained or tuned on our data. Its 1-day MAE was {kf[('P2', 1)][0]:.2f} in Apr–Jun 2026 and {kf[('P1', 1)][0]:.2f} in Jan–Mar 2026. The best trained model reached {kf[('P2', 1)][2]:.2f} ({disp(kf[('P2', 1)][1])}) and {kf[('P1', 1)][2]:.2f} ({disp(kf[('P1', 1)][1])}). At 7 days the margin is smaller: {kf[('P2', 7)][0]:.2f} vs {kf[('P2', 7)][2]:.2f} in Apr–Jun. It also had the best 90% interval score at 1 day ({best_iv1.iloc[0].Winkler:.2f} vs {best_iv1.iloc[1].Winkler:.2f}). This compares the configurations as run: Chronos reads each home's full history up to the forecast day, while the pooled linear and tree models use at most the last 28 days, the local linear and tree models and the neural networks the last 14 days, and ARIMA, SARIMA and ETS run over each home's full series with parameters fitted on 2025. {ctx_sentence}
-2. **Among trained models, pooled configurations dominate,** and the best pooled models are nearly tied. Pooled linear models (OLS, Ridge) lead in Apr–Jun, and pooled boosting and tree ensembles lead in Jan–Mar, with gaps of a few hundredths of a minute.
-3. **Pooled configurations beat one-model-per-home configurations** in {nb['P2']} of {n_pairs} model–horizon comparisons in Apr–Jun and {nb['P1']} of {n_pairs} in Jan–Mar (15 trainable model types × 1, 3, 7 days). The final pooled and local configurations also differ in features, settings and strategy. On validation, the pooled versions had lower mean MAE for {n_val_lp} of {len(val_lp)} model types when both versions used the same CNA-lag inputs and recursive forecasting.
-4. **Richer features help pooled models.** Using all six feature groups lowered validation MAE by about 0.13–0.16 compared with lags alone. Rolling statistics and recent lags carry most of the signal. A one-feature-at-a-time screening kept {scr['k_selected']} of {scr['pool_size']} features, which matched the full set at 1 day but not at 7 days, so the final models keep the full set.
-5. **Observed rankings vary little by type of home.** Chronos ranked first in {n_chron} of {len(rec)} group-by-task cells. Where it did not, pooled linear or boosting models ranked first, usually by a small margin. In {n_tie} cells the top two were within 1% of each other (near ties). By the **CMS staffing rating**, Chronos's advantage comes from homes rated 4–5 stars (1-day MAE {sg['High (4-5 stars)'][1].iloc[0]:.2f} vs {sg['High (4-5 stars)'][1].iloc[1]:.2f} for the runner-up). In homes rated 1–2 or 3 stars, pooled {low_mid_best} ranked first (depending on the task), and Chronos was within 1-day MAE {max(sg[g][1]['Chronos-Bolt (zero-shot)'] - sg[g][1].iloc[0] for g in ('Low (1-2 stars)', 'Medium (3 stars)')):.2f} of them. In rural (non-metro) homes, pooled gradient boosting / XGBoost ranked first for every task, but there are only {int(hp.loc[('urbanicity', 'Non-metro')])} such homes and the margins are small (as little as {rural_gaps.min():.3f}), so this is not enough to recommend a separate model for them. When a home can only use its own data, ETS was the best local model in {int(local_best.get('ETS', 0))} of {len(rec)} cells.
-6. **Prediction intervals were close to nominal for every model:** 90% coverage ranged from {cov.loc[0.9, 'min']:.1f}% to {cov.loc[0.9, 'max']:.1f}%.
+1. Chronos-Bolt, a pretrained model we used as is, had the lowest error. We did not train or tune it on our data. Its 1-day MAE was {kf[('P2', 1)][0]:.2f} in Apr–Jun 2026 and {kf[('P1', 1)][0]:.2f} in Jan–Mar 2026. The best of the other models had {kf[('P2', 1)][2]:.2f} ({disp(kf[('P2', 1)][1])}) and {kf[('P1', 1)][2]:.2f} ({disp(kf[('P1', 1)][1])}). At 7 days the gap is smaller: {kf[('P2', 7)][0]:.2f} vs {kf[('P2', 7)][2]:.2f} in Apr–Jun. Its 1-day 90% interval score was also the best ({best_iv1.iloc[0].Winkler:.2f} vs {best_iv1.iloc[1].Winkler:.2f}). But the models did not see the same amount of history. Chronos reads each home's whole history. The pooled linear and tree models see at most the last 28 days, and the local linear and tree models and the neural networks see the last 14 days. ARIMA, SARIMA and ETS run over each home's whole series, with settings fitted on 2025. {ctx_sentence}
+2. Among the other models, the pooled ones did best, and the best pooled models were very close. Pooled linear models (OLS, Ridge) were best in Apr–Jun, and pooled tree and boosting models were best in Jan–Mar. The gaps were a few hundredths of a minute.
+3. Pooled setups beat local ones in {nb['P2']} of {n_pairs} model-and-horizon pairs in Apr–Jun and {nb['P1']} of {n_pairs} in Jan–Mar (15 model types × 1, 3 and 7 days). The final local and pooled setups also differ in features, settings and strategy. On validation, the pooled versions had lower mean MAE for {n_val_lp} of {len(val_lp)} model types when both versions used the same CNA-lag inputs and recursive forecasting.
+4. More features helped the pooled models. Using all six feature groups lowered validation MAE by about {min(gain):.2f}–{max(gain):.2f} compared with lags alone. Rolling averages and recent lags mattered most. A feature-by-feature check kept {scr['k_selected']} of the {scr['pool_size']} features. That smaller set did as well as the full set at 1 day but worse at 7 days, so the final models keep all features.
+5. The best model changed little across types of homes. Chronos came first in {n_chron} of {len(rec)} group-and-task cells. Where it did not, a pooled linear or boosting model came first, usually by a small margin. In {n_tie} cells the top two were within 1% of each other. By CMS staffing rating, Chronos's lead came from homes with 4–5 stars (1-day MAE {sg['High (4-5 stars)'][1].iloc[0]:.2f} vs {sg['High (4-5 stars)'][1].iloc[1]:.2f} for the next model). In homes with 1–2 or 3 stars, pooled {low_mid_best} came first, depending on the task, and Chronos was within {max(sg[g][1]['Chronos-Bolt (zero-shot)'] - sg[g][1].iloc[0] for g in ('Low (1-2 stars)', 'Medium (3 stars)')):.2f} (1-day MAE) of them. In rural homes, pooled gradient boosting or XGBoost came first for every task, but there are only {int(hp.loc[('urbanicity', 'Non-metro')])} rural homes and the gaps are small (as little as {rural_gaps.min():.3f}), so this is not enough to suggest a separate model for them. If a home can only use its own data, ETS was the best local model in {int(local_best.get('ETS', 0))} of {len(rec)} cells.
+6. Prediction intervals were close to their target for every model: the 90% intervals covered {cov.loc[0.9, 'min']:.1f}% to {cov.loc[0.9, 'max']:.1f}% of actual values.
 
 ## Main results (2026)
 
-Scored pairs per horizon: {pairs['P1'][0]:,} (Jan–Mar) and {pairs['P2'][0]:,} (Apr–Jun). Every model is scored on the same pairs.
+Each horizon has {pairs['P1'][0]:,} scored home-days in Jan–Mar and {pairs['P2'][0]:,} in Apr–Jun. All models are scored on the same home-days.
 
 ### Best model in each family (Apr–Jun MAE)
 
 {markdown(t_fam)}
 
-### All {len(cands)} models, ranked by Apr–Jun 1-day MAE
+### All {len(cands)} models, sorted by Apr–Jun 1-day MAE
 
 Bold marks the lowest value in each column.
 
@@ -261,42 +261,42 @@ Bold marks the lowest value in each column.
 
 ![Ranking](../visualizations/figures/v3_01_rank_all_models.png)
 
-The table ranks models by MAE over all home-days. The figure ranks them by their average rank across homes, which gives each home equal weight. The two orders differ in the top group. Among trained models, pooled linear models have the lowest MAE over all home-days and a lower RMSE (fewer large misses), while pooled tree ensembles have a better average rank, i.e. they do better in more of the individual homes.
+The table sorts models by MAE over all home-days. The figure sorts them by their average rank across homes, so each home counts the same. The two orders differ near the top. Among the trained models, pooled linear models have the lowest MAE over all home-days and a lower RMSE than the tree models, which means fewer large misses. Pooled tree models have a better average rank, which means they come first in more single homes.
 
-The Friedman test rejects "all models equal" (p < 0.001 at every horizon). By the Nemenyi critical difference, these models are not significantly different from the best:
-- **1 day ahead:** {'; '.join(map(disp, tied1))}.
-- **7 days ahead:** {'; '.join(map(disp, tied7))}.
+The Friedman test shows that the models are not all equal (p < 0.001 at every horizon). By the Nemenyi test, these models are not clearly different from the best one:
+- 1 day ahead: {'; '.join(map(disp, tied1))}.
+- 7 days ahead: {'; '.join(map(disp, tied7))}.
 
-### Relative and bias metrics (Apr–Jun, 1 day ahead, top 12)
+### Bias and relative errors (Apr–Jun, 1 day ahead, top 12)
 
 {markdown(t_rel)}
 
 {ctx_section}
-### Local and pooled configurations selected on validation (Apr–Jun MAE)
+### Local and pooled setups chosen on validation (Apr–Jun MAE)
 
 {markdown(t_pl)}
 
-Each row compares the final local and pooled configurations of one model type. They differ in more than the training data: the local linear and tree models use CNA lags and recursive forecasts, while the pooled ones use all feature groups and (mostly) direct forecasts, each with its own tuned settings; the neural networks differ in training data, scaling and batch size. So the table shows which configuration works better in practice, not how much pooling alone helps. Across 1, 3 and 7 days, the pooled configuration had lower MAE in {nb['P2']} of {n_pairs} pairs in Apr–Jun and {nb['P1']} of {n_pairs} in Jan–Mar.
+Each row compares the final local and pooled setups of one model type. They differ in more than the training data. The local linear and tree models use CNA lags and recursive forecasts. The pooled ones use all feature groups and mostly direct forecasts, each with its own tuned settings. The local and pooled neural networks differ in training data, scaling and batch size. So the table shows which setup works better in practice, not the effect of pooling alone. Across 1, 3 and 7 days, the pooled setup had lower MAE in {nb['P2']} of {n_pairs} pairs in Apr–Jun and {nb['P1']} of {n_pairs} in Jan–Mar.
 
-On validation, the pooled versions had lower mean MAE for {n_val_lp} of {len(val_lp)} model types when both versions used the same CNA-lag inputs and recursive forecasting (tuning table below). Scaling and tuned settings still differed between the two versions, so this is closer to, but not exactly, the effect of pooling alone.
+On validation, the pooled versions had lower mean MAE for {n_val_lp} of {len(val_lp)} model types when both versions used the same CNA-lag inputs and recursive forecasting (tuning table below). Scaling and tuned settings still differed, so this is close to, but not exactly, the effect of pooling alone.
 
-## Observed rankings by type of home and task (Apr–Jun 2026)
+## Best model by type of home and task (Apr–Jun 2026)
 
-Each cell gives the model that ranked first and its margin over the second; "near tie" marks margins under 1% of the best value. These are observed rankings in one quarter, not tested recommendations: small groups and near ties should not drive a model choice. Homes are counted separately for point forecasts and intervals (statewide {homes_pt} / {homes_iv}), because a home needs at least 60 Jan–Mar errors to get an interval. MAE and the 90% Winkler interval score are in minutes. Quality tiers follow Dr. Li's split (low 1–2, medium 3, high 4–5 stars) and are shown for both the CMS **staffing** rating and the **overall** rating (Provider Info, Sep 2025). The staffing-rating grouping was added on Dec 12 after the 2026 results; it only regroups the same forecasts and changes no model. Urban/rural uses the USDA 2023 rural–urban codes of the home's county; for example, the {n_tampa} homes in the Tampa Bay area (Hillsborough, Pinellas, Pasco, Hernando) are all in the metro group.
+Each cell shows the model that came first and how far ahead it was of the second. "Near tie" means the gap was under 1% of the best value. These rankings come from one quarter. They are not tested recommendations, and small groups or near ties should not decide a model choice. Home counts are shown separately for point forecasts and intervals (statewide {homes_pt} / {homes_iv}), because a home needs at least 60 Jan–Mar errors to get an interval. MAE and the 90% interval (Winkler) score are in minutes. Star-rating tiers follow Dr. Li's split (1–2, 3, 4–5 stars) and are shown for both the CMS staffing rating and the overall rating (Provider Info, Sep 2025). We added the staffing-rating groups on Dec 12, after seeing the 2026 results; they only regroup the same forecasts and do not change any model. Urban or rural uses the USDA 2023 rural–urban codes of each home's county. For example, the {n_tampa} homes in the Tampa Bay area (Hillsborough, Pinellas, Pasco, Hernando) are all in the metro group.
 
 {markdown(rt)}
 
 ## Prediction intervals (Apr–Jun 2026, 90%)
 
-Six best models by Winkler score at each horizon:
+The six models with the best Winkler score at each horizon:
 
 {markdown(t_iv)}
 
-Across all {len(cands)} models, coverage ranged from {cov.loc[0.9, 'min']:.1f}% to {cov.loc[0.9, 'max']:.1f}% for the 90% interval, and from {cov.loc[0.95, 'min']:.1f}% to {cov.loc[0.95, 'max']:.1f}% for the 95% interval.
+Across all {len(cands)} models, the 90% intervals covered {cov.loc[0.9, 'min']:.1f}% to {cov.loc[0.9, 'max']:.1f}% of actual values, and the 95% intervals covered {cov.loc[0.95, 'min']:.1f}% to {cov.loc[0.95, 'max']:.1f}%.
 
 ## Validation steps (Oct–Dec 2025)
 
-### Tuning and multi-step strategy (CNA lags only; mean MAE over 1, 3, 7 days)
+### Tuning and forecasting strategy (CNA lags only; mean MAE over 1, 3 and 7 days)
 
 {markdown(t_tune)}
 
@@ -304,13 +304,13 @@ Across all {len(cands)} models, coverage ranged from {cov.loc[0.9, 'min']:.1f}% 
 
 {markdown(fs)}
 
-Kept for the final pooled models: linear — **{feats['linear']}**; trees — **{feats['trees']}**.
+Used in the final pooled models: linear, {feats['linear']}; trees, {feats['trees']}.
 
-**Statistical screening of the feature pool.** We used a pooled XGBoost (1 day ahead), fitted on Jan–Jun 2025 and scored on Jul–Sep 2025, so validation was not used. Each feature block was shuffled in turn, and we measured how much the scaled MAE increased:
+Checking feature groups. We fitted a pooled XGBoost model (1 day ahead) on Jan–Jun 2025 and tested it on Jul–Sep 2025, so no validation data were used. We shuffled one feature group at a time and measured how much the scaled MAE went up:
 
 {markdown(imp_t)}
 
-**Screening one feature at a time.** On the same split, every feature in the pool was ranked by (a) its Spearman correlation with the next-day target and (b) its permutation importance. Going down the importance ranking, a feature was dropped if its |Spearman| with an already kept feature was above 0.95 (redundant). We then kept the smallest top-k set whose hold-out error was within 0.5% of using all features. The full list, with a plain meaning for each feature, is in `visualizations/v3/validation/feature_screening.csv`.
+Checking single features. On the same split, we ranked every feature by (a) its Spearman correlation with the next-day value and (b) how much the error went up when it was shuffled (permutation importance). Going down that list, we dropped a feature if its Spearman correlation with a feature already kept was above 0.95. Then we kept the smallest top set whose error was within 0.5% of using all features. The full list, with a plain meaning for each feature, is in `visualizations/v3/validation/feature_screening.csv`.
 
 {markdown(t_scr_g)}
 
@@ -322,13 +322,13 @@ Validation check (Oct–Dec 2025 MAE, same settings as the final pooled models):
 
 {markdown(t_scr_v)}
 
-The screened set of {scr['k_selected']} features matches the full set at 1 day but is worse at 7 days, because the screening was done for 1-day forecasts. The final (locked) pooled models therefore keep all {scr['pool_size']} features; the screening step stays in the pipeline as a way to obtain a smaller, easier-to-explain model for 1-day use.
+The {scr['k_selected']} selected features do as well as the full set at 1 day but worse at 7 days, because we chose them using 1-day forecasts. So the final models keep all {scr['pool_size']} features. The smaller set is still useful if someone wants a simpler 1-day model.
 
-## AI component and what is still open
+## AI use and open items
 
-- **Feature pool.** The candidate pool of {scr['pool_size']} features was drafted with the help of a generative-AI assistant, reviewed by us, and then screened statistically, one block and one feature at a time (above). This is the "generative AI informs the features, statistics select them" step Dr. Li suggested. It shows AI-assisted feature proposal inside the pipeline; we have not shown that AI-proposed features are better than a set chosen by an expert. A fully automated version, in which an LLM API proposes features from a data description, can be added if we decide to.
-- **Pretrained foundation model.** Chronos-Bolt (small; Amazon; Hugging Face revision {add['revision'][:10]}) was added after lock v3 as a zero-shot model. It has no training or tuning on our data, so no validation choice was involved. Its point forecast is the median of its quantile forecast, and its intervals use the same conformal rule as every other model.
-- **Early warning of low-staffing periods** is still not evaluated.
+- Feature list. We drafted the list of {scr['pool_size']} candidate features with help from a generative AI tool, checked it ourselves, and then tested the features with the statistics above. This follows Dr. Li's idea that AI can suggest features and statistics can pick them. We have not shown that AI-suggested features are better than ones an expert would choose. A fully automatic version, where an LLM suggests features from a data description, can be added if we decide to.
+- Pretrained model. Chronos-Bolt (small, from Amazon; Hugging Face version {add['revision'][:10]}) was added after lock v3 and used as is, with no training or tuning on our data. Its point forecast is the median of its forecast range, and its intervals use the same conformal method as every other model.
+- Early warning of low-staffing periods has not been tested yet.
 """
     DOC.write_text(md)
     title = md.splitlines()[0].lstrip('# ')
@@ -340,7 +340,10 @@ The screened set of {scr['k_selected']} features matches the full set at 1 day b
     if Path(w14.CHROME).exists():
         subprocess.run([w14.CHROME, '--headless', '--disable-gpu', '--no-pdf-header-footer',
                         f'--print-to-pdf={DOC.with_suffix(".pdf")}', html_path.as_uri()], check=True, capture_output=True)
-    print('wrote', DOC, html_path)
+        DOC.unlink(); html_path.unlink()  # only the PDF is kept in documents/
+        print('wrote', DOC.with_suffix('.pdf'))
+    else:
+        print('Chrome not found; kept', DOC, html_path)
 
 
 if __name__ == '__main__':
