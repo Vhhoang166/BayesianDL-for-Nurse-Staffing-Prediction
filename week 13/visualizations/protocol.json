@@ -1,0 +1,75 @@
+{
+  "ids": [
+    "105149",
+    "105875",
+    "105886",
+    "106055",
+    "106113",
+    "105250",
+    "105379",
+    "105578",
+    "105634",
+    "105937",
+    "105454",
+    "105631",
+    "105666",
+    "105855",
+    "106093"
+  ],
+  "window": 14,
+  "initial_end": "2024-06-30",
+  "refit_end": "2024-09-30",
+  "q3_targets": [
+    "2024-07-03",
+    "2024-09-30"
+  ],
+  "q4_targets": [
+    "2024-10-03",
+    "2024-12-29"
+  ],
+  "grid": {
+    "Ridge AR": [
+      1,
+      100
+    ],
+    "Random forest": [
+      3,
+      8
+    ],
+    "MLP": [
+      8,
+      16
+    ],
+    "LSTM": [
+      8,
+      16
+    ],
+    "CNN": [
+      8,
+      16
+    ]
+  },
+  "seeds": [
+    17,
+    41,
+    73
+  ],
+  "epochs": 30,
+  "batch": 64,
+  "train_inputs_sha256": {
+    "week 12/visualizations/diagnostics/cohort.csv": "a80014f635fadfb958d2830b6c48c6b5b6b644d5f96578ce7c488b04a364058e",
+    "dataset/pbj_data_florida_with_rating_q1_2024.csv": "255eef4147389c22aa3451edd19c81402b6e22d585cc637a787156342d4b0bca",
+    "dataset/pbj_data_florida_with_rating_q2_2024.csv": "1a1ada1702761e132520c61ceebf487d84f6433a5fb3b00313b371896735d6df",
+    "dataset/pbj_data_florida_with_rating_q3_2024.csv": "373ea8147dc0dd8674ac196aca5c4eb5add544dd4cfbf03fdc0ec671b9042987"
+  },
+  "code_sha256": "fb9a413d646a44f3dcbe51a77e7710d4cce4ca8d415f1dddcb111f01460a5255",
+  "versions": {
+    "torch": "2.15.0",
+    "pandas": "2.3.3",
+    "numpy": "2.3.4",
+    "sklearn": "1.7.2"
+  },
+  "q4_retrospective": true,
+  "selection": "minimize mean Q3 MAE across 3 horizons, 15 facilities, both scopes, and seeds; ties use grid order",
+  "extra_scenarios": "Use raw selected setting; no separate tuning. MLP engineered both scopes; Jan 1 census all Global families."
+}

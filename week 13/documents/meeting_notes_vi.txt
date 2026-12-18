@@ -1,0 +1,212 @@
+1. Thầy đã hiểu và nhận xét gì về Week 12?
+
+Ban đầu thầy muốn làm rõ ba câu hỏi:
+- M chia sẻ thông tin gì?
+- Lấy từ bao nhiêu facilities, chọn như thế nào?
+- Vì sao có target được lợi, có target bị kém đi?
+Sau khi trao đổi, thầy hiểu cách hiện tại là:
+Với mỗi target, giữ model riêng; thêm CNA history của một hoặc hai facilities tương tự trong cùng cluster.
+
+Đây là một cách sharing hợp lệ. Nhưng nó thêm predictors, chưa thêm các cặp training input–output từ facilities khác.
+
+Điều thầy nhận ra là:
+“Em đang cho model nhìn thêm thông tin, nhưng model vẫn chỉ học cách dự báo outcome của một facility từ cùng số training examples.”
+
+Đó là lý do thầy đề xuất thử pooling. Không có nghĩa là Week 12 sai hoặc vô ích: kết quả Week 12 giúp xác định rõ giới hạn của cách sharing đầu tiên và dẫn đến thí nghiệm tiếp theo.
+
+2. Ảnh thứ nhất: thầy muốn hiểu nguyên nhân của kết quả khác nhau
+
+Ảnh đầu ghi hai approaches của Week 12:
+Approach	Cách làm
+Local	Chỉ dùng dữ liệu của target A
+Local + peer information	Thêm thông tin từ facilities khác vào model dự báo A
+
+
+Thầy thấy có nơi approach 2 tốt hơn, có nơi kém hơn. Vì vậy, thầy đặt giả thuyết:
+Có phải những targets được lợi đã nhận thông tin từ peers thực sự gần hơn, còn những targets bị kém đi có peers ít tương đồng hơn?
+
+Đây là giả thuyết cần kiểm tra, chưa phải kết luận thầy đã xác nhận.
+
+Một phần bổ sung hữu ích cho Week 12 là:
+- Vẽ target và các selected peers cho case cải thiện và case bị kém đi.
+- So sánh trên cùng giai đoạn lịch sử dùng để xác định similarity.
+- Xem quan hệ giữa peer distance và forecasting gain trên cả 15 targets.
+- Nếu cần, tách distance thành level, DTW và correlation để hiểu “gần nhau” chủ yếu ở khía cạnh nào.
+Nhưng chỉ nhìn hai cases rồi thấy curves giống nhau hơn chưa đủ nói similarity gây ra improvement. Đây là bằng chứng mô tả ban đầu.
+
+Phần này vẫn đáng làm, nhưng không nên chiếm hết Week 13, vì cuối buổi thầy đã ưu tiên Local–Global và các architectures mới.
+
+3. Phân biệt thật chắc ba cách học
+
+Đây là điều quan trọng nhất m cần ghi nhớ:
+Cách làm	Training inputs	Training labels	Thứ tăng lên
+Local	History của A	Future CNA của A	Không có dữ liệu từ facility khác
+Week 12 peer-feature sharing	History của A + peers	Future CNA của A	Số cột/features
+Global pooling	Các history windows của A, B, …, 15	Future CNA tương ứng của từng facility	Số hàng/input–output examples
+
+
+Ví dụ, với cùng thiết kế 14 ngày history:
+- Local A có 168 initial training examples.
+- Week 12 Sharing A vẫn có 168 examples, nhưng thêm peer inputs.
+- Global pooling cả 15 có thể có 15 × 168 = 2.520 examples, nếu giữ cùng ngày và điều kiện hợp lệ.
+Một hàng của Global có dạng:
+\[
+\big[\text{history của facility }i\text{ trước ngày }t\big]
+\longrightarrow y_{i,t}.
+\]
+Model học từ nhiều facilities, nhưng khi dự báo A, nó nhận history của A và trả forecast cho A.
+
+Không phải cộng CNA của 15 facilities thành một chuỗi. Không phải nối cuối chuỗi A với đầu chuỗi B.
+
+Số hàng nhiều hơn cũng không đồng nghĩa tất cả các hàng độc lập, vì windows chồng lấn và các facilities có thể chịu tác động chung.
+
+4. Global trước mắt là cả 15 facilities
+
+Thầy có nghĩ qua việc pooling theo small/medium/large, nhưng sau đó nói rõ:
+Trước hết dùng cả 15 nursing homes để thử một global model.
+
+Vì vậy, phép thử chính Week 13 nên là:
+- 15 local models: mỗi facility học riêng.
+- Một global model cho mỗi model family: học từ training examples của cả 15.
+- Đánh giá riêng trên đúng 15 targets hiện tại.
+Chưa cần mở rộng ra toàn Florida hoặc bắt đầu một dự án clustering mới.
+
+Đây cũng không phải bài toán dự báo facility chưa từng xuất hiện trong training. Cả 15 facilities có lịch sử training trong Global; m đang kiểm tra dự báo tương lai của chúng.
+
+5. Ảnh thứ hai: đổi cách biểu diễn input và thử architectures mới
+
+Ảnh thứ hai minh họa việc lấy các đoạn lịch sử, đưa chúng thành input và gắn với một future outcome.
+
+Ví dụ đơn giản:
+\[
+X_{i,t}=
+[y_{i,t-13},\ldots,y_{i,t}]
+\quad\longrightarrow\quad y_{i,t+1}.
+\]
+Dịch cửa sổ sang một ngày sẽ có example tiếp theo.
+
+Ý thầy là để network học trực tiếp cấu trúc trong history, thay vì chỉ phụ thuộc vào các summaries được thiết kế thủ công.
+
+Có hai hướng:
+Architecture	Input có thể bắt đầu từ
+LSTM	Sequence CNA theo thứ tự thời gian
+CNN	Cửa sổ tín hiệu theo thời gian; sau đó có thể mở rộng nhiều signals/windows
+
+
+Ảnh là ý tưởng kiến trúc, chưa phải specification hoàn chỉnh. Thầy chưa chốt window length, số layers, số channels hay bắt buộc dùng một ảnh 2D cụ thể.
+
+M cũng không cần chụp graph thành PNG rồi cho CNN học. Có thể đưa trực tiếp các giá trị số vào tensor. Nếu xếp nhiều signals/windows thành ma trận, cần giải thích rõ từng chiều có ý nghĩa gì; việc xếp thành ma trận không tự động chứng minh có “spatial relationship”.
+
+Một điểm nên nói chính xác hơn:
+Code trước đây đã có raw daily lags bên cạnh engineered summaries. Hướng mới là giữ cấu trúc sequence/window để network học patterns, thay vì chỉ xem chúng như các cột predictors của model thông thường.
+
+Vì vậy, đừng viết rằng “trước đây hoàn toàn chưa dùng raw history”.
+
+6. Week 13 nên thực hiện những gì?
+
+Mình đề xuất chia thành các phần sau. Đây là cách triển khai yêu cầu của thầy; những settings cụ thể vẫn cần được chọn bằng validation.
+
+A. Giữ nguyên bài toán và thiết lập đánh giá
+- Cùng 15 targets.
+- Cùng target: CNA minutes per resident-day.
+- Initial training: Jan–Jun.
+- Validation: Jul–Sep.
+- Final refit: Jan–Sep.
+- Q4: retrospective evaluation.
+- Báo cáo H1, H2, H3 trên các target dates phù hợp và thống nhất giữa methods.
+Thầy có nói Q3 như một ví dụ để minh họa. Không nên hiểu đó là chỉ thị bỏ Q3 validation và dùng Q4 để tune.
+
+Khi chọn window length mới, số training examples có thể đổi. Vì vậy, đừng mặc định mọi model mới đều có đúng 168 examples nếu không còn dùng cùng warm-up.
+
+B. Làm Local–Global comparison
+
+Ma trận thí nghiệm thầy muốn hướng đến là:
+Model family	Local	Global
+Statistical/linear representative	Có	Có
+Random forest	Có	Có
+MLP	Có	Có
+LSTM	Có	Có
+CNN	Có	Có
+
+
+Thầy nhắc AR/MA/ARMA như đại diện statistical models, chưa chốt bắt buộc đúng một implementation ARMA cụ thể. Với model Global, cần định nghĩa rõ cách học shared relationship; không thể chỉ nối các chuỗi rồi gọi một routine ARMA là đã pooling đúng.
+
+LSTM và CNN là phần mới được nhấn mạnh nhiều nhất. Cuối buổi, thầy nói bắt đầu với Local building blocks, nhưng cũng mong có Local và Global results trong khoảng hai tuần. Vì vậy, Global không nên chỉ nằm ở phần “future work” của report tới.
+
+C. Phân biệt tác động của pooling với tác động của architecture
+
+Ví dụ:
+- Local LSTM versus Global LSTM: kiểm tra pooling.
+- Local MLP versus Local LSTM/CNN: kiểm tra architecture, với information window tương đương.
+- Global MLP versus Global LSTM/CNN: kiểm tra architecture dưới pooled training.
+Nếu đổi cả dữ liệu, window và architecture cùng lúc, kết quả có thể tốt hơn nhưng khó biết do đâu.
+
+Thầy cũng muốn so raw-history representation với engineered features. Có thể giữ baseline hiện tại và thêm một so sánh dùng cùng history window cho MLP và sequence models để câu chuyện rõ hơn.
+
+D. Thử static facility characteristics
+
+Thầy đề xuất hai scenarios cho Global:
+1. History only.
+2. History + facility characteristics, chẳng hạn bed size, ownership, quality.
+Đây là để Global có thông tin giúp phân biệt facilities, thay vì giả định mọi facility có cùng đặc điểm.
+
+Tuy nhiên, cần kiểm tra thời điểm của characteristics. Nếu dùng records cập nhật sau năm 2024 cho forecasts năm 2024, phải giải thích giới hạn đó; không được mặc nhiên coi là thông tin đã biết tại thời điểm dự báo. Nếu chưa có nguồn phù hợp, báo rõ scenario nào đã làm và scenario nào còn thiếu dữ liệu.
+
+E. Bổ sung phân tích giải thích Week 12
+
+Làm gọn nhưng trực tiếp:
+- Hình target–peer histories cho 106055 và 105149.
+- Distance của selected peers.
+- Một hình quan hệ similarity versus gain cho 15 targets.
+- Kết luận thận trọng: có hay chưa thấy association, không khẳng định nguyên nhân từ vài cases.
+7. Những điểm triển khai cần giữ đúng
+
+Đây là các điều kiện để kết quả mới trả lời đúng câu hỏi của thầy:
+- Tạo windows trong từng facility, rồi mới pool training examples.
+- Chia dữ liệu theo thời gian; không random-split các overlapping windows thành train/test.
+- Fit scaling/preprocessing trên training data tương ứng.
+- Local và Global trong cùng model family cần cùng định nghĩa inputs và forecast task để so được.
+- Dùng Q3 để chọn settings; không chọn architecture vì nó đẹp trên Q4.
+- Với neural networks, nên kiểm tra vài random seeds để tránh kết luận từ một lần khởi tạo thuận lợi.
+- Ghi rõ H2/H3 dùng recursive forecasts hay direct outputs. Đừng đổi cơ chế mà không giải thích.
+Không cần biến tất cả thành một pipeline khổng lồ trước khi có kết quả đầu tiên.
+
+8. Report Week 13 cần cho thầy thấy gì?
+
+Thầy không muốn phải suy ra cách làm từ hàng loạt tables. Main report nên có:
+1. Một hình Local versus Global: cùng inputs/outputs nhưng khác nguồn training examples và parameters.
+2. Một ví dụ window → future label: cho thấy LSTM/CNN thực sự nhận gì.
+3. Kết quả MAE theo H1–H3: Local versus Global trong từng family.
+4. Heatmap đủ 15 targets: Global giúp ai, làm kém ai.
+5. Observed versus predicted: một case cải thiện và một case không cải thiện, ghi rõ tiêu chí chọn.
+6. History-only versus thêm static characteristics, nếu scenario này đã hoàn thành.
+7. Một phần ngắn giải thích peer similarity của Week 12.
+MAE/MAPE nên tiếp tục là phần point results. Buổi này thầy không yêu cầu làm lại một dự án intervals riêng; có thể giữ cách đánh giá intervals hiện tại cho các models hoàn chỉnh nếu phù hợp, nhưng đừng để nó trì hoãn câu hỏi Local–Global chính.
+
+9. Những gì chưa cần làm ngay
+
+Các hướng sau được thầy nêu cho giai đoạn tiếp theo:
+- Global pretraining rồi fine-tune cho từng facility.
+- Shared backbone và facility-specific components.
+- Các cách weighting/adaptation.
+- Bayesian versions.
+Đây là hướng dài hạn có điều kiện theo kết quả, chưa phải yêu cầu phải hoàn thành hết trong Week 13.
+
+Thầy cũng chưa kết luận LSTM/CNN chắc chắn thắng MLP hoặc linear models. Mục tiêu là thử và hiểu, không phải tìm cách làm kết quả đẹp.
+
+10. Những chỗ m nói chưa chính xác cần ghi lại cho đúng
+Chỗ dễ lẫn	Cách nói chính xác
+“65% từ shape”	65% level, 25% DTW, 10% correlation distance
+“One or two clusters”	One or two facilities within the same cluster
+\(D_{ij}\)	Distance giữa hai facilities; nhỏ hơn nghĩa là giống nhau hơn
+“Thêm dữ liệu” ở Week 12	Thêm peer predictors, chưa thêm peer training labels
+“Sharing không hiệu quả vì không tăng sample size”	Đây là giả thuyết của thầy, chưa phải nguyên nhân đã được chứng minh
+“Peers gần hơn nên gây ra improvement”	Cần kiểm tra; similarity và gain có liên hệ cũng chưa tự động là causal
+“Global dùng tất cả dữ liệu”	Dùng dữ liệu của cả 15 facilities trong training period tương ứng, không dùng cả Q4
+“Raw data hoàn toàn mới”	Trước đã có daily lags; mới ở cách biểu diễn sequence và architecture
+CNN/LSTM phức tạp hơn nên tốt hơn	Là câu hỏi thực nghiệm, chưa phải kết luận
+
+
+M không cần gửi email đính chính mọi câu nói vấp. Cách sửa hữu ích nhất là đưa định nghĩa, input example và Local–Global diagram rõ ràng vào report tới.
+
+Điều cần giữ trong đầu cho Week 13 là: thầy muốn xem việc học từ nhiều input–output examples và học trực tiếp từ historical sequences có giúp dự báo tốt hơn không. Vẫn giữ 15 targets, kiểm tra H1–H3, báo cáo cả nơi tốt lẫn nơi kém; sau đó mới quyết định có đáng làm hybrid hoặc Bayesian hay không.

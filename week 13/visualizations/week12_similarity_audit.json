@@ -1,0 +1,21 @@
+{
+  "h1_spearman": {
+    "dtw": 0.21428571428571427,
+    "correlation": -0.024999999999999998,
+    "level": -0.3428571428571428,
+    "composite": -0.007142857142857141
+  },
+  "pairs": 25,
+  "targets": 15,
+  "sources": {
+    "week 12/visualizations/selection/selected.json": "279a6df9da275c264befce2478b0e58ec61113b2640010f7368c671bbdcd0797",
+    "week 12/visualizations/clustering/assignments.csv": "84dd0318673c41cafda2edf45c24111d8fef67e05680709eb9124d5daba4c11a",
+    "week 12/visualizations/clustering/eligible_peer_memberships.csv": "a7369acaf444be2988817443b7c23a5ec32520c0a6d161b6c9b1ce09c06daeb2",
+    "week 12/visualizations/metrics/paired_gains.csv": "10d5b6ffbd364e1c99968468c36e067979701d0de8bc0a4aedc2cb1eb53abcb6",
+    "week 12/visualizations/diagnostics/development_cna.csv": "dfb6a9a522d5f81b44b08646bf595d61bc5d77d21be092176dbede13021a868d",
+    "week 12/visualizations/clustering/dtw.npy": "df09c45ec96a93c8721bf6fc1bfe060f51146eee39be12b4dab6c727ca54d967",
+    "week 12/visualizations/clustering/correlation.npy": "faec81b798a89a7ebdff141f3806d0bcea7e463104e1bbf56ad641f6c6cddf3d",
+    "week 12/visualizations/clustering/level.npy": "5e841fa3c9b7671155deb47c6a45ecacd6451c24b91ee47b57090095d4e78fdb",
+    "week 12/visualizations/clustering/composite.npy": "3fd9b9fab06acb80a6a2dc4674a718a0bab6d888aefadc3713aa717012addea5"
+  }
+}

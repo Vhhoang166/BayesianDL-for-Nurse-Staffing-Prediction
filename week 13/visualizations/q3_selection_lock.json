@@ -1,0 +1,12 @@
+{
+  "chosen": {
+    "Ridge AR": 1,
+    "Random forest": 8,
+    "MLP": 16,
+    "LSTM": 16,
+    "CNN": 8
+  },
+  "protocol_sha256": "762eaa2cdd2dce20ecb19777ba198f08007a5e5d79879238cf91f81b1e7a158d",
+  "candidate_scores_sha256": "e61dd6a61d34224c7152c9c86fb5806de62bb1e6e6a66c4b11a21d86b81b288e",
+  "q4_loaded": false
+}

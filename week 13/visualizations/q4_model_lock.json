@@ -1,0 +1,4995 @@
+{
+  "models": [
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105149_17.joblib",
+      "sha256": "cd2c6aea09bb61d5f217dbdf10a62f76abf09dbb529fa1d45fc3bf3dcfe91e23",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105875_17.joblib",
+      "sha256": "7ff49a5eb9e76a1ddac6b659ec112c19034282ad9b8816ae74709e0f6736a4ae",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105886_17.joblib",
+      "sha256": "be6d7deeec6ec511f4be75a62bd866f79f043a35b0a70555f7a660c31336f2e1",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_106055_17.joblib",
+      "sha256": "c9150d61e173848e273cb6ad38e34c5b04cf833a9752f506eb8e119b3124cd44",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_106113_17.joblib",
+      "sha256": "b5a4bb618d90e89ff74ccda3a0630d9e0c906a43f14518e76466baec26123162",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105250_17.joblib",
+      "sha256": "db776cdf4b063208d0021f4b791b31fd82945a93963d99f4fdf368cd71948091",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105379_17.joblib",
+      "sha256": "f0c5a58a7ec1ea58a1d5036d439eaaae0be3b213b657d3218d232a3ee379fb6e",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105578_17.joblib",
+      "sha256": "bf6d7fe1b4e73c4f1e2c9749574fab2eebddda285cf9ee29d32063a4294a0f9c",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105634_17.joblib",
+      "sha256": "91ec202ad52360e5146df2bde7976688cbc2213dbeb100d52308bafa1f3f86cf",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105937_17.joblib",
+      "sha256": "808133d37b700eeadaff6377dae882f788749da28b2f33654dae40b05d6d0310",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105454_17.joblib",
+      "sha256": "6f86bc93f7271b5851ee595f148db2e85389cf599f9f80dbe3ab92c69e481961",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105631_17.joblib",
+      "sha256": "2532f18c99e0065d34b8fc71f96bbce6be44c1524c8551a8322dd473a4fc5452",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105666_17.joblib",
+      "sha256": "4a90e69db84946d8e779776b9a81898b0be07ebf37f04b881a75db06eb050863",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_105855_17.joblib",
+      "sha256": "63716c097d4ec6713585fa5a9bbe23e98b5042a8df2a3854dd00f64132a9145d",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 1,
+      "path": "ridge_ar_raw_local_106093_17.joblib",
+      "sha256": "51ebc093e97289e1a99113eea7bbade2dabf2aa9bf18e7aa7c1507647f3e18b5",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 1,
+      "path": "ridge_ar_raw_global_pooled_17.joblib",
+      "sha256": "bcd7b205abeaadd1a9cc118ecc4d92104ce47ae4fe47d9760040495aeaa24608",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Ridge AR",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 1,
+      "path": "ridge_ar_static_global_pooled_17.joblib",
+      "sha256": "3464f04ecf38f6a4f5ed279b0233c16aaef8cc3d01cf46d4633eec1dc8c5e544",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105149_17.joblib",
+      "sha256": "d3fde15c3652832f019b0814ae2cc797875c176fcd8b0f3f181284f078d41520",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105875_17.joblib",
+      "sha256": "664b111d31cde825fd0bee522c323593c66e42b5d7105c30e908006610750e64",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105886_17.joblib",
+      "sha256": "748b67cfd066f9052514197a95bf5ab1f025f0cdea8c3f60e22c038c9c99aa74",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_106055_17.joblib",
+      "sha256": "fc999306937ef8b51c9a7f084dbaba44b871aa46d88e427cf5862cf5f671d77c",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_106113_17.joblib",
+      "sha256": "07ee33b29003a68d4678b686cbd0b7c00c9d0d458017fd237b0c1b32579fff58",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105250_17.joblib",
+      "sha256": "34fbea16836fda3ccca1ce7dd6e229c6f57e93ec5dd25754121d2aff0b087731",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105379_17.joblib",
+      "sha256": "1acea45a937bfc666744630313ee3fe638d112eadb96efa6f1d3f9d2023c001e",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105578_17.joblib",
+      "sha256": "bf574f24b04b29573df713e99bd84a7248c82e332928738e9ddb0f7cc9724f2f",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105634_17.joblib",
+      "sha256": "22885a6ef321c3cb568edca001bd019a3c56b7dd10039ccec07f8625dc62f951",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105937_17.joblib",
+      "sha256": "62b2276a992c741061ac6a650fe37edb5a02847acc99b98736adb0a5e603df5b",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105454_17.joblib",
+      "sha256": "1959ae4e04025890659c4fbf6780cc0e73fa8a91f62817fad2c81a6543564234",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105631_17.joblib",
+      "sha256": "a3fb57d7c003c0a09809bf7133ec427d7fe69ad9f33d6afaf5663c61752f0f47",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105666_17.joblib",
+      "sha256": "aecd1296c9a81a1675e0f68364910411fa29dcd0975a265ed7d2c2d9e2af2751",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_105855_17.joblib",
+      "sha256": "e108e6c08e02c5efa71cb48b7b6af06087385f0aa9f8692fcb964e83545a0ac8",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "random_forest_raw_local_106093_17.joblib",
+      "sha256": "3e16f90d480e48141fb11911aa8ddd9158179c9159e88ab3ac438969cfd54fb2",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 8,
+      "path": "random_forest_raw_global_pooled_17.joblib",
+      "sha256": "0761a1743fd33ecffad590b279b76b734779720d2ac6e61d6e0a772a4bb76cb7",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "Random forest",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 8,
+      "path": "random_forest_static_global_pooled_17.joblib",
+      "sha256": "e588b3230cf59d9051114f67c814c42446bcfcd598034017f3ef22aacba8d7a1",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105149_17.pt",
+      "sha256": "ca100b01a1a3900d1b7dbe78c60dc8bb915c433533742fbfbc9f979547adddd0",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105875_17.pt",
+      "sha256": "c53e7e3361d0e4a7b2ca5b8705b4e5c55fb669a3dbc559137b83376774487e78",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105886_17.pt",
+      "sha256": "c58fe16af769e79aa5df510252867cf3504422fb56dae07791469b3215663cd6",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_106055_17.pt",
+      "sha256": "b63b29287d6525e7d210bef0d1a76eb4ab3c5ed3416caa000f025b369fa8e5a9",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_106113_17.pt",
+      "sha256": "52b28ac635db521da4e08ebcabf2475c8172e93fce0c7c227bfd0be652bbd39c",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105250_17.pt",
+      "sha256": "8329f1fdb361e270ebfbc7d3e0cb24d0298bae2d08b1103a38a664f6f1d41acf",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105379_17.pt",
+      "sha256": "e06cb8433a0524b3c6bcf606dbe1c7f2c12cca889df7030af84af53c880789d2",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105578_17.pt",
+      "sha256": "96664c518298cbb1cbbfd0dfe63df77e49c10e330accd64bea69beff4eb6de32",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105634_17.pt",
+      "sha256": "36f19cef93fe0d3643f041d2b3586588809e068fc0b7a98ff60ac1534c43b459",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105937_17.pt",
+      "sha256": "f686af2eac87fec0b7e656e05607869d01d87bedbcd3e8b25986b25b55690454",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105454_17.pt",
+      "sha256": "6e55fac1c6e911347dbd5efcfbaf89392c3137747aa4d97556c0dec2e3fb0606",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105631_17.pt",
+      "sha256": "9509c3773d10f985d373ee5adf4cbc8dc70c3879ed1336005b5519e15117b13e",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105666_17.pt",
+      "sha256": "b09d47938a8cf2e5ebb748dd39295d01dd431a60582d8d8e2eef0c1da3eaecfb",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105855_17.pt",
+      "sha256": "72b419f251a583da1359226c0a2859b6ec28186b1214c00364b953e0d12e23ab",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_106093_17.pt",
+      "sha256": "5033aff28e7063e4016d60d36f4737a9d31385440a3c0a9840db4c6b632b0872",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105149_41.pt",
+      "sha256": "5cadefc74a98977e710d824dd888da97b83bdb95edd20053be739a13b5d61d64",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105875_41.pt",
+      "sha256": "b7b72e3a8c8a818a36c1e1e5d83adb455796090646a69fd49e1a39e2a0bfae63",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105886_41.pt",
+      "sha256": "dd3374180a8483af2bd9ad7b6f37e780cb57af4e2e53d1a1bd6e7f93f8c0a5c8",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_106055_41.pt",
+      "sha256": "cc786396344069910d102c1d71c204f9c0d8433803a71d2852310271db97bd19",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_106113_41.pt",
+      "sha256": "2aaf7bdb30ebf9ef1b668d0b278c45a8a33ffbba96134f0320f2745f477b9ac1",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105250_41.pt",
+      "sha256": "2eb527a89d9ac1712728d501d3ee00cf6013d17f8a2e142e52b0754a7b1c4839",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105379_41.pt",
+      "sha256": "ee03c443411ff1200570fc0b5ca275ea4a88a0d18a1554d15d69aeb278e959ed",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105578_41.pt",
+      "sha256": "927683761b4441067adb6fea01a7263a1c074a6abf6f845a3fa648347d2e01c0",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105634_41.pt",
+      "sha256": "ff80a64f59c018c9150a5b9ebfca436fcc4bbf4009a9d5746bc91933961d3c65",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105937_41.pt",
+      "sha256": "02090b4b111f525e8cba6173200a25ca630c41105babaf80b5992486c5bb9c75",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105454_41.pt",
+      "sha256": "0464fb983e32bf7d80a46b93afd0bb5548f814c238137cdb34a79588b37238ac",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105631_41.pt",
+      "sha256": "f07212f63fdb76fdb37beeed88b00e63277908e53fbcfe81c7e4859d1ecf6b29",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105666_41.pt",
+      "sha256": "f71670efe6759ad0cce122e978b0279e0f399c23eee8da8709c59b2aa69319fb",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105855_41.pt",
+      "sha256": "28f2ee76114bb752d0b62f49452f2714c125af7414a8e62f3ec74509bbe70f2f",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_106093_41.pt",
+      "sha256": "28ddaf9c103eded3b3ef90f5ed39a7ab71491657d8dc017b4f8aef51839527d6",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105149_73.pt",
+      "sha256": "42dbd3230937712942f811d89f2f65faf9c73718cbbdab26102c46c45c8908d2",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105875_73.pt",
+      "sha256": "5b989bb4dec3443d56dc5e34f183ba5db3dcc0d3b5fb7b1e88650ffdc15e4056",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105886_73.pt",
+      "sha256": "7eb34d4906b46dbc798da36e309ffcb8867b3ab54e2f1984a1d3d6e345d586b3",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_106055_73.pt",
+      "sha256": "6a1c47d3bb02b0a758e5caf1a2a55722c7d5f644b8df2a99c745616b5a908f7e",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_106113_73.pt",
+      "sha256": "873d7d905d93ac78e4370276c8df76cb1ca52c17d75ffaef8a4a05b65e68584e",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105250_73.pt",
+      "sha256": "504a753224f3e8ed149b6f33c02180196703e3de1bc440318dbe98c2a69fbdb8",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105379_73.pt",
+      "sha256": "acb6913125e090be7865e336619307354a6b181526448c6529e20d560b88d1aa",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105578_73.pt",
+      "sha256": "aae9d66fe920a0f657ffab591dc1cb978c703e6a31bb861b6676a0f060c166ee",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105634_73.pt",
+      "sha256": "266cb25dcbe618c34af092b3170ad53acacbce869d2e25d0450fe84ac82fcd5a",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105937_73.pt",
+      "sha256": "a233520249058e2af9860c64ed144bc1220f26f2f773d9f1b492fa23e04f05e6",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105454_73.pt",
+      "sha256": "971c4a9cca5bfc04782c10fa780220cfb56390bcdf7348832eea46c2c562b5aa",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105631_73.pt",
+      "sha256": "4f53496825ed0380ad01c6a7ec4b314fe4221a53622a0829a9907da6346b0278",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105666_73.pt",
+      "sha256": "e00d019d58720e1bf91a50304c887a1de60eedb313413af2de31b2ebdb7144ba",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_105855_73.pt",
+      "sha256": "8375948b63294835c9fcea2db2a5d51562aac2188d1b68703b7916b57e3586fa",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_raw_local_106093_73.pt",
+      "sha256": "7173b3da13196f3a58b2969058dda9e14fbc39f9e7e4deb1b10806c58f7235fd",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "mlp_raw_global_pooled_17.pt",
+      "sha256": "b8dccd17ff1c6b66aa8721727f9e69d0e95b8438f4f26981eaaffb4dc9b2b5b9",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 41,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "mlp_raw_global_pooled_41.pt",
+      "sha256": "54319e6a85adc79edf80b394bc1bb140312f03b76f9c14469d17828a99830b57",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 73,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "mlp_raw_global_pooled_73.pt",
+      "sha256": "b3a1f459391ac53acd81453f36c44036caf17d20d65e0e2412497fd62fbfd0ab",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "mlp_static_global_pooled_17.pt",
+      "sha256": "15e40cc02ce27a91194c012bf191e294a73105a822b18f5ab71a2fb923672b00",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 41,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "mlp_static_global_pooled_41.pt",
+      "sha256": "47755fa94974b02f986cc5d7a117e2311011aa59af5f6c814841ac1b8b8a03c3",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 73,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "mlp_static_global_pooled_73.pt",
+      "sha256": "b5baecc487856266dd60459b63c29d0c1260c5001032920abbcfce2681ab4f19",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105149_17.pt",
+      "sha256": "15d46688bb61d5179edb302bf77a7c4c09b2fbc4c6826f6620b4f0f15dbc49a1",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [
+          134.71249477350207,
+          134.67271041243333,
+          10.623106236798948,
+          31.486467210139068
+        ],
+        "es": [
+          27.066625949714457,
+          23.81092364687236,
+          10.254744306710638,
+          27.16788395507476
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105875_17.pt",
+      "sha256": "d9db7b0eb97eedc14c214971298ce4637f4a92d816c0835aeccf20fd6feea184",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [
+          102.73903705780958,
+          102.5556110780591,
+          17.24997065948527,
+          52.70703461439954
+        ],
+        "es": [
+          11.248486566571774,
+          9.352654884164242,
+          5.373079147492972,
+          17.730094491184357
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105886_17.pt",
+      "sha256": "72b25bcf20ce0712d19a168474e51976d8061dcbc6ed609695863d2ffe4d701a",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [
+          163.4862850454854,
+          163.38414024548598,
+          13.552016205689709,
+          41.41094743959576
+        ],
+        "es": [
+          11.706189218223269,
+          9.401866776067097,
+          4.810617047999133,
+          15.13201707039477
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_106055_17.pt",
+      "sha256": "2b30ebab84a421dd5e5c85539c5f6eed445c76e313e15e074dd66359cb35144f",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [
+          140.1108783761306,
+          140.61999498532768,
+          26.676568911662912,
+          78.83231706386597
+        ],
+        "es": [
+          17.11239307472431,
+          17.10330272441044,
+          7.204849221277922,
+          20.613804092518347
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_106113_17.pt",
+      "sha256": "fa2253adb57bfc5e92e5e9e35eb8eade24c708ebdca164b56913d00b09933eeb",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [
+          166.66910240816975,
+          166.88568139806523,
+          15.574701668742403,
+          47.95202588626539
+        ],
+        "es": [
+          11.662903341094276,
+          8.49294382315981,
+          8.199370594286062,
+          25.93005666680171
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105250_17.pt",
+      "sha256": "5d117430b0fc575d577d0d6d81ca47ce5bb66d5a709c3c6997b30e221f00ab1e",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [
+          145.69360425809145,
+          145.26909168111408,
+          8.198071085401834,
+          24.844991180941626
+        ],
+        "es": [
+          14.140372939145127,
+          13.433889603334084,
+          3.1902434589969944,
+          9.73604907755956
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105379_17.pt",
+      "sha256": "6a2ce019f437144628163eeee804b4ae735e14c17c2e69841a93b070bd7acab5",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [
+          122.29907973779794,
+          122.2635848944196,
+          2.7317574637434805,
+          7.9221137471648735
+        ],
+        "es": [
+          2.192090979270689,
+          1.7355435240842305,
+          2.0348297925541607,
+          5.7627007894708475
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105578_17.pt",
+      "sha256": "f875590a458bb0c63b0bfe9a093634d9431df42231a74feb6c43815819f7edfb",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [
+          123.58870154016509,
+          123.59042078027169,
+          5.762565641809791,
+          17.771054994394323
+        ],
+        "es": [
+          3.236183431216083,
+          2.2803626258769127,
+          2.220251890845098,
+          7.258365313927489
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105634_17.pt",
+      "sha256": "ccde25399a1ab7be7b48c5a1b3c885367e2e73f14ae01a719c7a1c4b3d45e85b",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [
+          127.9094656646717,
+          128.129673239517,
+          6.588686057890529,
+          20.400115333961587
+        ],
+        "es": [
+          4.933415399628503,
+          4.123859492219677,
+          2.3787632603222453,
+          7.735813606271057
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105937_17.pt",
+      "sha256": "2b82dc1742853082c0808c5d8d69929419511fc752ae234b8a7dd40af6a0ac59",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [
+          134.1936634105658,
+          134.3565089303489,
+          9.801061711526245,
+          29.60493983254283
+        ],
+        "es": [
+          12.333064072076308,
+          11.037282253954562,
+          4.199556902867169,
+          12.571624322917252
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105454_17.pt",
+      "sha256": "591f96014bfdd6b0f9db3bad405fda19ec92d0049c4b99e3196c540006c3e303",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [
+          124.44122496617743,
+          124.41446783532878,
+          2.9636135984538976,
+          8.95852979060846
+        ],
+        "es": [
+          1.8004298872193099,
+          1.5575768267189833,
+          1.0358999973571466,
+          3.476386617983445
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105631_17.pt",
+      "sha256": "d8586ed4f96da32cccc508b23c868a39d76432cb4d2827400d5f7e5731003cfb",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [
+          141.16918710858866,
+          141.6016288806209,
+          10.144932892849196,
+          31.122825742849393
+        ],
+        "es": [
+          15.807222223789083,
+          13.022676905397066,
+          9.907152449199472,
+          29.7359496269237
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105666_17.pt",
+      "sha256": "7669ed0b66820b7d91e04f7328249b34464a955145448c31aad65b1d5fb43b58",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [
+          133.7359154521815,
+          133.79259515493052,
+          6.528913701294295,
+          20.099049473147392
+        ],
+        "es": [
+          5.2085493296620555,
+          4.616326051194281,
+          2.249638331644205,
+          7.393553179272848
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105855_17.pt",
+      "sha256": "46ba4e5c2db834d71f8c3d32fa9211d8633835d480128691698f92080353f313",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [
+          122.90885078906182,
+          122.94066725201472,
+          2.765451548513613,
+          8.614869522820012
+        ],
+        "es": [
+          1.5710711168309595,
+          1.062583216140259,
+          1.461749992885708,
+          4.6940552966927465
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_106093_17.pt",
+      "sha256": "4c1d20b4a81262fced7d538e7dc0b174a3cf601937e47d10f71bda9001339c99",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [
+          135.53635347834438,
+          135.4668580673161,
+          7.6440533700718,
+          23.478162603753
+        ],
+        "es": [
+          5.301005965658699,
+          4.641609549780121,
+          2.339958403156741,
+          7.638405955932147
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105149_41.pt",
+      "sha256": "8a0d997d0e677804554fa7efc6604022fa0efee6c2baa9a94d4df9cd4abc8546",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [
+          134.71249477350207,
+          134.67271041243333,
+          10.623106236798948,
+          31.486467210139068
+        ],
+        "es": [
+          27.066625949714457,
+          23.81092364687236,
+          10.254744306710638,
+          27.16788395507476
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105875_41.pt",
+      "sha256": "070952815055706dbc1f6b152b3070af126dab99e5c42b0afcb1981afa8767eb",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [
+          102.73903705780958,
+          102.5556110780591,
+          17.24997065948527,
+          52.70703461439954
+        ],
+        "es": [
+          11.248486566571774,
+          9.352654884164242,
+          5.373079147492972,
+          17.730094491184357
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105886_41.pt",
+      "sha256": "e1ec605a25707755b1050fffacde37ba4d7080a163dd5402c70f33ca04ec972c",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [
+          163.4862850454854,
+          163.38414024548598,
+          13.552016205689709,
+          41.41094743959576
+        ],
+        "es": [
+          11.706189218223269,
+          9.401866776067097,
+          4.810617047999133,
+          15.13201707039477
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_106055_41.pt",
+      "sha256": "c8402ff0eb2e93e41c1d5710a9f01b141ebba69e968536fc897b37cc2f283434",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [
+          140.1108783761306,
+          140.61999498532768,
+          26.676568911662912,
+          78.83231706386597
+        ],
+        "es": [
+          17.11239307472431,
+          17.10330272441044,
+          7.204849221277922,
+          20.613804092518347
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_106113_41.pt",
+      "sha256": "dc039edbff22153a19aea81af74e64e7d187e4ab32e1d52522dba9837f663015",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [
+          166.66910240816975,
+          166.88568139806523,
+          15.574701668742403,
+          47.95202588626539
+        ],
+        "es": [
+          11.662903341094276,
+          8.49294382315981,
+          8.199370594286062,
+          25.93005666680171
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105250_41.pt",
+      "sha256": "0a40e8f2889f23451e97f926b645acc6c0dae86070302a2f2489387003025aaa",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [
+          145.69360425809145,
+          145.26909168111408,
+          8.198071085401834,
+          24.844991180941626
+        ],
+        "es": [
+          14.140372939145127,
+          13.433889603334084,
+          3.1902434589969944,
+          9.73604907755956
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105379_41.pt",
+      "sha256": "0369e69447aa9ce01238d90f816286768e95b770128c54c4578800515f516343",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [
+          122.29907973779794,
+          122.2635848944196,
+          2.7317574637434805,
+          7.9221137471648735
+        ],
+        "es": [
+          2.192090979270689,
+          1.7355435240842305,
+          2.0348297925541607,
+          5.7627007894708475
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105578_41.pt",
+      "sha256": "ac33e91fcbb826769349daa3c8a44d5aef8bbf739805d8a11576e4abdc76112e",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [
+          123.58870154016509,
+          123.59042078027169,
+          5.762565641809791,
+          17.771054994394323
+        ],
+        "es": [
+          3.236183431216083,
+          2.2803626258769127,
+          2.220251890845098,
+          7.258365313927489
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105634_41.pt",
+      "sha256": "40bf2dc251be119180034a645326836d5015a4405980a41f2bf90dad6bed84bf",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [
+          127.9094656646717,
+          128.129673239517,
+          6.588686057890529,
+          20.400115333961587
+        ],
+        "es": [
+          4.933415399628503,
+          4.123859492219677,
+          2.3787632603222453,
+          7.735813606271057
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105937_41.pt",
+      "sha256": "e47aace59b4acb0e22c7ddaa6d3b02a26dccc152e1ce77479b51f7af2dd94132",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [
+          134.1936634105658,
+          134.3565089303489,
+          9.801061711526245,
+          29.60493983254283
+        ],
+        "es": [
+          12.333064072076308,
+          11.037282253954562,
+          4.199556902867169,
+          12.571624322917252
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105454_41.pt",
+      "sha256": "8f68a3ddb8bda3a5b498767bc9aa28d5123eb39a1ff89b4d73d8ea06baeca53c",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [
+          124.44122496617743,
+          124.41446783532878,
+          2.9636135984538976,
+          8.95852979060846
+        ],
+        "es": [
+          1.8004298872193099,
+          1.5575768267189833,
+          1.0358999973571466,
+          3.476386617983445
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105631_41.pt",
+      "sha256": "8002577feed83db1754ac8acf9d9769f77bc688ef5e0f9fc4062713d179373a9",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [
+          141.16918710858866,
+          141.6016288806209,
+          10.144932892849196,
+          31.122825742849393
+        ],
+        "es": [
+          15.807222223789083,
+          13.022676905397066,
+          9.907152449199472,
+          29.7359496269237
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105666_41.pt",
+      "sha256": "11f27207fc547fe930b80b3a51eb62a0ded0a490ebe772cb1f9ee46414424fb1",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [
+          133.7359154521815,
+          133.79259515493052,
+          6.528913701294295,
+          20.099049473147392
+        ],
+        "es": [
+          5.2085493296620555,
+          4.616326051194281,
+          2.249638331644205,
+          7.393553179272848
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105855_41.pt",
+      "sha256": "c387f65cba75220a0a348604fe1028e07ade61e380d2ec6036f67347ef0680d1",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [
+          122.90885078906182,
+          122.94066725201472,
+          2.765451548513613,
+          8.614869522820012
+        ],
+        "es": [
+          1.5710711168309595,
+          1.062583216140259,
+          1.461749992885708,
+          4.6940552966927465
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_106093_41.pt",
+      "sha256": "af941bd110208ad02fb7b8bbb5beb151f3378e0913845d325e8cdd01f63bdeb6",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [
+          135.53635347834438,
+          135.4668580673161,
+          7.6440533700718,
+          23.478162603753
+        ],
+        "es": [
+          5.301005965658699,
+          4.641609549780121,
+          2.339958403156741,
+          7.638405955932147
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105149_73.pt",
+      "sha256": "463ed2eba04e7a5e0a6066fe81e1d962d83f2e07c9619bc7cc35204c0bb80220",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [
+          134.71249477350207,
+          134.67271041243333,
+          10.623106236798948,
+          31.486467210139068
+        ],
+        "es": [
+          27.066625949714457,
+          23.81092364687236,
+          10.254744306710638,
+          27.16788395507476
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105875_73.pt",
+      "sha256": "ce04423931bb13645a833fe542e27a5087b67d4166f1a928cda299c288ec22a8",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [
+          102.73903705780958,
+          102.5556110780591,
+          17.24997065948527,
+          52.70703461439954
+        ],
+        "es": [
+          11.248486566571774,
+          9.352654884164242,
+          5.373079147492972,
+          17.730094491184357
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105886_73.pt",
+      "sha256": "87ebd7f7bc5dc9632e88709acbb03bb49810ed0aad1d489f91b5e7956234b323",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [
+          163.4862850454854,
+          163.38414024548598,
+          13.552016205689709,
+          41.41094743959576
+        ],
+        "es": [
+          11.706189218223269,
+          9.401866776067097,
+          4.810617047999133,
+          15.13201707039477
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_106055_73.pt",
+      "sha256": "07407f4da836757f7a04917a5a2bebb3dfbaa62da6aa1061dd4b6b1738dd4a11",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [
+          140.1108783761306,
+          140.61999498532768,
+          26.676568911662912,
+          78.83231706386597
+        ],
+        "es": [
+          17.11239307472431,
+          17.10330272441044,
+          7.204849221277922,
+          20.613804092518347
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_106113_73.pt",
+      "sha256": "10169598b9faead38b2709e5c5e835f4d0053a8228b14cd2c13c070d57c69fa3",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [
+          166.66910240816975,
+          166.88568139806523,
+          15.574701668742403,
+          47.95202588626539
+        ],
+        "es": [
+          11.662903341094276,
+          8.49294382315981,
+          8.199370594286062,
+          25.93005666680171
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105250_73.pt",
+      "sha256": "2e223a1dc898f37a41629bdfee19eb01b83d31dd0dcbedba2a59e239f4a2de09",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [
+          145.69360425809145,
+          145.26909168111408,
+          8.198071085401834,
+          24.844991180941626
+        ],
+        "es": [
+          14.140372939145127,
+          13.433889603334084,
+          3.1902434589969944,
+          9.73604907755956
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105379_73.pt",
+      "sha256": "0aee8f511ac04a0840d422cb776b8feeab7af15464c077497814b3d465440f94",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [
+          122.29907973779794,
+          122.2635848944196,
+          2.7317574637434805,
+          7.9221137471648735
+        ],
+        "es": [
+          2.192090979270689,
+          1.7355435240842305,
+          2.0348297925541607,
+          5.7627007894708475
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105578_73.pt",
+      "sha256": "e0069c3d4e61de95f5746b93131d82ed2824d8a00237f72b5df1f59e9238bfff",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [
+          123.58870154016509,
+          123.59042078027169,
+          5.762565641809791,
+          17.771054994394323
+        ],
+        "es": [
+          3.236183431216083,
+          2.2803626258769127,
+          2.220251890845098,
+          7.258365313927489
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105634_73.pt",
+      "sha256": "7a3b45571702bcbf60d28c9b56fc0e2bce5bf58edd7261798856cc809e71d773",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [
+          127.9094656646717,
+          128.129673239517,
+          6.588686057890529,
+          20.400115333961587
+        ],
+        "es": [
+          4.933415399628503,
+          4.123859492219677,
+          2.3787632603222453,
+          7.735813606271057
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105937_73.pt",
+      "sha256": "4e946f34150f560a653c116e51ab27ad4bc91a3f7bc4ff5fd87b12f009edbf14",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [
+          134.1936634105658,
+          134.3565089303489,
+          9.801061711526245,
+          29.60493983254283
+        ],
+        "es": [
+          12.333064072076308,
+          11.037282253954562,
+          4.199556902867169,
+          12.571624322917252
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105454_73.pt",
+      "sha256": "ed3b067241152583888c9a442cfebe76ccf28ba5f8a9687d1bc90a42f3dd063b",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [
+          124.44122496617743,
+          124.41446783532878,
+          2.9636135984538976,
+          8.95852979060846
+        ],
+        "es": [
+          1.8004298872193099,
+          1.5575768267189833,
+          1.0358999973571466,
+          3.476386617983445
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105631_73.pt",
+      "sha256": "aefaa96a7b20fb0a2fcca1c8cec393921da2c8b7c9bf3021d5d28a3ccaa95566",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [
+          141.16918710858866,
+          141.6016288806209,
+          10.144932892849196,
+          31.122825742849393
+        ],
+        "es": [
+          15.807222223789083,
+          13.022676905397066,
+          9.907152449199472,
+          29.7359496269237
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105666_73.pt",
+      "sha256": "f7cba554278c69617429850aad233b57c50fbcd6f1670edfadfe18af6f8ce0bb",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [
+          133.7359154521815,
+          133.79259515493052,
+          6.528913701294295,
+          20.099049473147392
+        ],
+        "es": [
+          5.2085493296620555,
+          4.616326051194281,
+          2.249638331644205,
+          7.393553179272848
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_105855_73.pt",
+      "sha256": "ecdfaae11a16270b3c5cc4041632d0940ecd0371d85f822eaed7f9f6d1e0362c",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [
+          122.90885078906182,
+          122.94066725201472,
+          2.765451548513613,
+          8.614869522820012
+        ],
+        "es": [
+          1.5710711168309595,
+          1.062583216140259,
+          1.461749992885708,
+          4.6940552966927465
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "mlp_engineered_local_106093_73.pt",
+      "sha256": "bbed1e3ce27746f2e4675fa9276a189e625723e8559770d701fa71218d29adde",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [
+          135.53635347834438,
+          135.4668580673161,
+          7.6440533700718,
+          23.478162603753
+        ],
+        "es": [
+          5.301005965658699,
+          4.641609549780121,
+          2.339958403156741,
+          7.638405955932147
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "mlp_engineered_global_pooled_17.pt",
+      "sha256": "915bc224db1810e1d14efc809fdc09b53acbbd5e5ef0ad1fad8cdc4fd60acbbf",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          134.61292293778305,
+          134.6629089890163,
+          9.787031383595636,
+          29.680362962429815
+        ],
+        "es": [
+          19.5977323251245,
+          18.804563731717238,
+          8.205688210331362,
+          24.440101760531938
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 41,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "mlp_engineered_global_pooled_41.pt",
+      "sha256": "0df6c9b420c02d1106b5d7e12a80c02184cadc6f5e6a90d498876b347b557307",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          134.61292293778305,
+          134.6629089890163,
+          9.787031383595636,
+          29.680362962429815
+        ],
+        "es": [
+          19.5977323251245,
+          18.804563731717238,
+          8.205688210331362,
+          24.440101760531938
+        ]
+      }
+    },
+    {
+      "family": "MLP",
+      "scenario": "engineered",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 73,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "mlp_engineered_global_pooled_73.pt",
+      "sha256": "d89fecc799e91b98ca2dab3b94be05c0efd98fb0f9681caefc99ac108b3cbdce",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          134.61292293778305,
+          134.6629089890163,
+          9.787031383595636,
+          29.680362962429815
+        ],
+        "es": [
+          19.5977323251245,
+          18.804563731717238,
+          8.205688210331362,
+          24.440101760531938
+        ]
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105149_17.pt",
+      "sha256": "4c5bbe3eef4a8e719c4679445208c46aab6733f078698784625cb3553714b629",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105875_17.pt",
+      "sha256": "001fa9009612c388dd7451ef2ef59fb05bef85c91292a6bbc80b43966656d895",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105886_17.pt",
+      "sha256": "370b33617001241add13608893ce13a6739d2326ab02de1fefefa25a55345408",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_106055_17.pt",
+      "sha256": "019023613a2f3cd78a7782bb311a1e8145ffdf569388a845e93b0ab446d5e982",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_106113_17.pt",
+      "sha256": "13ce2d80f8c753d5ab15b633b25a9da9a45234e8d26ea5112aa70fe016cb43bc",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105250_17.pt",
+      "sha256": "b8fb9dc39496b9908851da18d0bdd2473650c4bd2f609d139935b34401a6a34b",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105379_17.pt",
+      "sha256": "f65087afa12788d7d917ea746a09b2751179c47a01c29a954b1bddcca71a3cc7",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105578_17.pt",
+      "sha256": "0dddb068522832a18c2e6ea38abe8c7d571191b9ffd7e3c987cddb9183665387",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105634_17.pt",
+      "sha256": "5ca16aa98a7e8eabd516087936afe9caf5ab8c3d93e1aab1d2bfde4d42973531",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105937_17.pt",
+      "sha256": "1bd23c44d0105dfa0344c6380c65e9a3be79818b3514078875349031c31f0d27",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105454_17.pt",
+      "sha256": "3d900a9bdad5f72332f600a46a9346f7bab31a2adb48df9fc393656754addc28",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105631_17.pt",
+      "sha256": "b559a3ca4eaeada3ebee1dad916e51228da68add3279b59819e9ba70620196c1",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105666_17.pt",
+      "sha256": "a323506bcf473f858a8427b398e057da6a27c7bd379d3d7d7584db701786f657",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105855_17.pt",
+      "sha256": "2b1a121370a0c84197b77d9b880364bdab3a810fab6924a0d2f7033ee9a25697",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_106093_17.pt",
+      "sha256": "1a25da300ab7fdeae8d4b432e9204ec4c370b7df8efc30a0adedccddc02044c0",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105149_41.pt",
+      "sha256": "63b453ba9dd75633c75744dbd9065cf975e6c9480556c106aea94aee039efec3",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105875_41.pt",
+      "sha256": "4247cd275323550ccfe9b8142ae180c548d8ec5a0172dd0b5b6599a9f7ab4286",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105886_41.pt",
+      "sha256": "792f262a1afbc44f6215207fbfc8c38031449a558dee7d5a1a098e5e934aac90",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_106055_41.pt",
+      "sha256": "340716a553d69a0b0a01cf87f1d50d2bef034c5c4068df0b48706019b511fd7f",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_106113_41.pt",
+      "sha256": "c3aaf39ed068e525d83baf505298dff831276a2f1ff5fb672d79db67821896c3",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105250_41.pt",
+      "sha256": "a079f4b45a9d40ba1f80fc8bf115c13e5c452b2a32e874c1234a0fb06c1193f8",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105379_41.pt",
+      "sha256": "aa9598563ee24691110a429b4ffb8c29ce6b1ac15220c177ae17914838855a08",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105578_41.pt",
+      "sha256": "fdc93390cecd13f17a1e83de5a946b935fe0e4e617a4ba38b80c003bc00c85a8",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105634_41.pt",
+      "sha256": "31cb4c9bae170b0357bac70d36bdc382f1e0e2ac716fc181f1fa26259c4e32e7",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105937_41.pt",
+      "sha256": "b8e379ff544b7137d22475e74938640919e9a011231949ca9d611e46652a4ee3",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105454_41.pt",
+      "sha256": "add065c93bd98ffbc2cce119332be6ef55363a43d371fd49867fb76cbcb0dbf5",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105631_41.pt",
+      "sha256": "7b17f7ccc41834b901f4f92c74538ca5da67cf151e6d9e09b1ae8f701f6b16bb",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105666_41.pt",
+      "sha256": "c786e34c5f52015c2ec488aeeadd70bba304084975774138a99c36ff85e088ae",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105855_41.pt",
+      "sha256": "c91ee6269c41271a1066643dafbba279eb448754403d8c6039867e7e23fc920c",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_106093_41.pt",
+      "sha256": "29a1384f7b68fba2e61a1fd388e77831af18545717f628b4146838fed59df826",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105149_73.pt",
+      "sha256": "7da970b7d988f89c29de42f5f8411dffd9be97bede79f6cf68270a8991642d92",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105875_73.pt",
+      "sha256": "b85a148c3809620d818915fb17971f33e11cea1616097251f5011171a86d5810",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105886_73.pt",
+      "sha256": "93376325f409adb57176eff0cb60ffdd41d09d7c6afebacc9a8c97316e61a7de",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_106055_73.pt",
+      "sha256": "ac725e921c747f27049faed021f9851199fd7d50b0e0c7c3bd7db984a719bc60",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_106113_73.pt",
+      "sha256": "0ebfefc2a3c78eb985fb0cf861c3b601144dbd64bcc22cfeb2e6d5b1de630607",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105250_73.pt",
+      "sha256": "9dbb4f321485f5c9a41a9385f40bc1622b8da09e893bde2f736195a6cbd9ce27",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105379_73.pt",
+      "sha256": "2e182a79ef2020120ed869cc30241dd3cc4fbf3388fd0ec6056c4c1f3aa2bee0",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105578_73.pt",
+      "sha256": "84bd6da4b1995dde30a844851c784fd303cacb416d82e7393044e2806aafe8b8",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105634_73.pt",
+      "sha256": "3eed214574fb73687663206b4c8bb3b2e99be055ca9a7a63344fd1388086743e",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105937_73.pt",
+      "sha256": "0610a1693cafe82d517e326d5bd9f4f19e7b8865c8fcc084a9b0e67d23ca7831",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105454_73.pt",
+      "sha256": "29624efeed9859e3213b86f491ba81a95998ecfbad5b33982ec9ab5fcaf2fb49",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105631_73.pt",
+      "sha256": "3cb7ad4d1fedfd1bafbffff73253f09bf4bc2ccb0d2133c3b23829166dc31a2d",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105666_73.pt",
+      "sha256": "c1fa0bbfe8709745b6233678dfbf3d9eb610116f2b772413c78cfab052393be2",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_105855_73.pt",
+      "sha256": "d44e691f2bdc4d7cfd01178bc01892c4173c698b873784ec14a4bcc081f3b3f7",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 16,
+      "path": "lstm_raw_local_106093_73.pt",
+      "sha256": "7c709b364f91b06141f36dc4fd8079ec302b2cea948d48d6ca606916b8554954",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "lstm_raw_global_pooled_17.pt",
+      "sha256": "cdc5cc827481552151c27c7b81563149e22c458a73bad7a6c3b8765b8695daec",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 41,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "lstm_raw_global_pooled_41.pt",
+      "sha256": "fb1aa9e23a3d7b464ec3c8cb75edaebc6ad6808eedb21c7f8fefa9b7c541f0cd",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 73,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "lstm_raw_global_pooled_73.pt",
+      "sha256": "c5d8235027c903a3e2635887103617d1aad5e1535987db169427d40f8345ef5a",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "lstm_static_global_pooled_17.pt",
+      "sha256": "bb0fe3eba9ca3e4fc9106da6d3a33f24d213718e4274b215bb3d34e0f1aeb62d",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 41,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "lstm_static_global_pooled_41.pt",
+      "sha256": "948af4b40a010243a5bb1cc3eba201d082d945e7b89c20d401baf07c2535b35a",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    },
+    {
+      "family": "LSTM",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 73,
+      "training_rows": 3900,
+      "setting": 16,
+      "path": "lstm_static_global_pooled_73.pt",
+      "sha256": "bedd64f27a10a80341a979ba712a6ff2d516670b0990aa6dfe3a394e5fff86a3",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105149_17.pt",
+      "sha256": "3a2ec9dbd3d02445d0de55bb01834b6228c786defc21c7132d2f62fa93d77e3a",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105875_17.pt",
+      "sha256": "729f5d9113fe72a0bb42ecbcd99436d0b962da9d977b4ee8f4dcaccc4df82ee5",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105886_17.pt",
+      "sha256": "b93404ed90f3ea240f804124140aeebbabe803a788f42b3278e9fd742a3ac995",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_106055_17.pt",
+      "sha256": "ec3e9dac73a58fdc52ee58a1a35499dabcd802a5d0acfd599b47700671c27c89",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_106113_17.pt",
+      "sha256": "6cc40b6e6f3355b298158ab6bcf93e4a639d14e1407a6a60d2df704e0e2c87b3",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105250_17.pt",
+      "sha256": "c57c3b1293483b9a5e1e20b2b30a8e91cc91a3644fc747c352ed9a001729218b",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105379_17.pt",
+      "sha256": "6d065763935cefdfc60b3094ff11cb1daf863aa7500acf8a6c2e8cb39dbe8c08",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105578_17.pt",
+      "sha256": "0b3950fd948ae975ef8717ca5744afdc756ff550ca2deb1e7db66f5b8260f0a2",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105634_17.pt",
+      "sha256": "bdec2aac9f973756f7fd498b6e1ced3a4811d53b7b8e1c7f76dca415d9a5765c",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105937_17.pt",
+      "sha256": "773b142f4c5261e3ec6256e36fb383071e6918aa918d772863789db2e5ee28f0",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105454_17.pt",
+      "sha256": "9fe38880fa39205d7979f911a1a59070ebc063888417933be5c03ed57bb7f0ff",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105631_17.pt",
+      "sha256": "3b07b061b5e8a5df7cb4bff2674ca7a3d20df37367b1de23f976f41d964fca25",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105666_17.pt",
+      "sha256": "578e449ddf1b50ee930eb7e75734dd73b9d18d141e08501a25047b5c2d36da2d",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105855_17.pt",
+      "sha256": "b3582be133753467557f8e302305cd61d01bef917410eade04e752b0518ae2ad",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 17,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_106093_17.pt",
+      "sha256": "d11f5b0d81cab2e0bb96708891158e34c20b9c7b8ee26d81b25217d32cc3413a",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105149_41.pt",
+      "sha256": "50b32f5deda8223c02e9b12e8b6b74351b95dda786f5c2c48d5e3bb2ba4ffda0",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105875_41.pt",
+      "sha256": "b96fd3d55dcaa6ecd07aad55ebd0aca17b98aec244090ff23ce916e2750fc140",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105886_41.pt",
+      "sha256": "2048842633d0930f3d990662c5b793f8cc7899c3d87572c8f27289127b3f159e",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_106055_41.pt",
+      "sha256": "858899b296f19876cbdc38199db883354333b52eee2c414be4f1ce5188086106",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_106113_41.pt",
+      "sha256": "b50dc3897ca6c2bdf3a9af2968a4af40125adef73985aa54a15e2988bda1e0f0",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105250_41.pt",
+      "sha256": "a06e5e9a089e4995b73b6180da5fe7f58a43c2baf17123b8495324eb900be009",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105379_41.pt",
+      "sha256": "a1cdbc4e0a2e314bcf08ffd55e3fa5d6ac2064c3eb9fac2bf5f7073649d3856c",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105578_41.pt",
+      "sha256": "f0d7c47ec9241f98cca106e2a6b252daf1cf45d725b55261ad6104ce2207fc07",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105634_41.pt",
+      "sha256": "a4d6345385bec0beded0880b4eda4da36b1099a2384d569fccb922a8860c416d",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105937_41.pt",
+      "sha256": "d3797f9bba1554eb820719e40ec81c5b1fe9b27e265c1d9a6528f7db30c61251",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105454_41.pt",
+      "sha256": "e9216859ab653a656c992e499519e94a8bf77973e8766ad71633e8d9497970f5",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105631_41.pt",
+      "sha256": "9ac3ecacfe133a29eb0cccef0435530f1331e0a6f4deb6c733ee1c43234d197e",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105666_41.pt",
+      "sha256": "19df691f567517138a77a265e3bfc27a2ca0f6b28cf7eaba2b2d0e4a77556876",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105855_41.pt",
+      "sha256": "d184c04d854f2b0f01c22f7a00bdc1bba0e04d0923f9936e2810c53477c14493",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 41,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_106093_41.pt",
+      "sha256": "69061a505177008f3fcfd0b0960d49ed9bbcda3f8232020bbb0fd60cb0204de8",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105149",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105149_73.pt",
+      "sha256": "67aa3531bebf43b07bc49afe15f0c330e607862786a318cfcd47328025a1981d",
+      "scaler": {
+        "xm": 134.67271041243322,
+        "xs": 30.83420878012617,
+        "ym": 134.51531051156837,
+        "ys": 30.857752539587306,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105875",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105875_73.pt",
+      "sha256": "e510c2aaa3f5553d04836cfe28b4beda05cf94bc392a684c5fdd2f1ee2ca59d5",
+      "scaler": {
+        "xm": 102.55561107805904,
+        "xs": 21.120891553360547,
+        "ym": 103.03784513922756,
+        "ys": 21.514666205393095,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105886",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105886_73.pt",
+      "sha256": "065aea33155c3872db39b058acfd08de38179afd49b7de82c564ff2d15b27d1c",
+      "scaler": {
+        "xm": 163.3841402454859,
+        "xs": 18.473289804571415,
+        "ym": 163.47173482809868,
+        "ys": 18.550932405420216,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106055",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_106055_73.pt",
+      "sha256": "d83668e9d4e84d0b7f1295b85d176c0f5f940c8871291a418439aa65403bab83",
+      "scaler": {
+        "xm": 140.61999498532776,
+        "xs": 32.850613518996184,
+        "ym": 139.7038368793209,
+        "ys": 32.30853538548147,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106113",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_106113_73.pt",
+      "sha256": "bf64a7e03e6f00cacc407f18d99380936b567a164aa95551338a67f68daf9954",
+      "scaler": {
+        "xm": 166.88568139806532,
+        "xs": 20.891012315072715,
+        "ym": 166.43779644955148,
+        "ys": 21.409768439922544,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105250",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105250_73.pt",
+      "sha256": "e2287925114609c28b102cf62e7bb8306064cfa776f301dbb8bb5fd69b76666d",
+      "scaler": {
+        "xm": 145.2690916811141,
+        "xs": 16.593524754460134,
+        "ym": 146.14474127913456,
+        "ys": 16.587350789883992,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105379",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105379_73.pt",
+      "sha256": "acd4219fade06903bf31fbdd6c2d4f560862b973f58c438ec499b0cd37fcc6bd",
+      "scaler": {
+        "xm": 122.26358489441957,
+        "xs": 4.017378152403859,
+        "ym": 122.33576468904018,
+        "ys": 4.104799292098476,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105578",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105578_73.pt",
+      "sha256": "48feee15caf9df1b0db12c13ca6cc4438bc20191ae65c843c6668b7b78ef382a",
+      "scaler": {
+        "xm": 123.59042078027167,
+        "xs": 6.901077544640977,
+        "ym": 123.60297032317119,
+        "ys": 6.932650111860207,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105634",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105634_73.pt",
+      "sha256": "17aea644fcca01881ba4d46b0f8203a558d820875976bb2e74c7e3fa5e0ec8eb",
+      "scaler": {
+        "xm": 128.129673239517,
+        "xs": 8.687885890900573,
+        "ym": 127.84381822668684,
+        "ys": 8.539116115809364,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105937",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105937_73.pt",
+      "sha256": "e7ecb9311328a21669f1dbcd91ba02907197010dbf25e07b8f75846a9ad9f716",
+      "scaler": {
+        "xm": 134.35650893034895,
+        "xs": 16.28282276218918,
+        "ym": 134.05705010502325,
+        "ys": 16.37100055837886,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105454",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105454_73.pt",
+      "sha256": "56f2378de4646de59309d3f0a0f4559eba1d8cc1e54bfc8a7eb3325aefdda7f0",
+      "scaler": {
+        "xm": 124.41446783532878,
+        "xs": 3.6376302388633097,
+        "ym": 124.45891785379013,
+        "ys": 3.6178003569146564,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105631",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105631_73.pt",
+      "sha256": "a6167f69609205385bc4dc6a9e02ef4039e807a416721fbcb61ee3cfb64aa61e",
+      "scaler": {
+        "xm": 141.60162888062086,
+        "xs": 21.050342083833232,
+        "ym": 140.40362102013637,
+        "ys": 22.027791679486352,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105666",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105666_73.pt",
+      "sha256": "e0801272b304b14026cc6b99ade7a464d40235f63e12d3b1b7eb47a802558c96",
+      "scaler": {
+        "xm": 133.79259515493058,
+        "xs": 8.62787403148457,
+        "ym": 133.65495103068204,
+        "ys": 8.672887604512722,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "105855",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_105855_73.pt",
+      "sha256": "0c9138322f89c22da176fae31bf2f77e44094e697ec4593e416ec08651ddbe99",
+      "scaler": {
+        "xm": 122.94066725201469,
+        "xs": 3.5099299145538096,
+        "ym": 122.88637795450153,
+        "ys": 3.497498663000179,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Local",
+      "unit": "106093",
+      "seed": 73,
+      "training_rows": 260,
+      "setting": 8,
+      "path": "cnn_raw_local_106093_73.pt",
+      "sha256": "c7786b7cf290f9aee457dddf928d09fdf54b3adc0a2b708647a704efdbb4b99b",
+      "scaler": {
+        "xm": 135.4668580673161,
+        "xs": 9.584210174339606,
+        "ym": 135.59684575265157,
+        "ys": 9.650401557153696,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 8,
+      "path": "cnn_raw_global_pooled_17.pt",
+      "sha256": "052115f85d41c199bdeaac3f573250fadd1cef64b2d7ec5519692551ed495da2",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 41,
+      "training_rows": 3900,
+      "setting": 8,
+      "path": "cnn_raw_global_pooled_41.pt",
+      "sha256": "bdd5f4b7e50df3575eec9ec9b3eac245d25941cec8780231ae9277ad515839c6",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "raw",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 73,
+      "training_rows": 3900,
+      "setting": 8,
+      "path": "cnn_raw_global_pooled_73.pt",
+      "sha256": "63ac039e4ac9a516013d717cd06ee7fd460203862a8a62e4adf1326bc789a9e6",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [],
+        "es": []
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 17,
+      "training_rows": 3900,
+      "setting": 8,
+      "path": "cnn_static_global_pooled_17.pt",
+      "sha256": "50b4dfb39304439b3a28115d94f50ac9456f1ab4336cee21506687dfda2ae508",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 41,
+      "training_rows": 3900,
+      "setting": 8,
+      "path": "cnn_static_global_pooled_41.pt",
+      "sha256": "f57ad6fa60c4171d71549d53389f2c484d110285411cb91c0dd2d89120bf4420",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    },
+    {
+      "family": "CNN",
+      "scenario": "static",
+      "scope": "Global",
+      "unit": "pooled",
+      "seed": 73,
+      "training_rows": 3900,
+      "setting": 8,
+      "path": "cnn_static_global_pooled_73.pt",
+      "sha256": "863ab4dd78ea56185b3f8c2bbb89a98cc9cc17f62cad13511cb68aee8ac31c6b",
+      "scaler": {
+        "xm": 134.6629089890169,
+        "xs": 23.411634532519745,
+        "ym": 134.54343880283898,
+        "ys": 23.40498136232744,
+        "em": [
+          67.8
+        ],
+        "es": [
+          35.83889879260615
+        ]
+      }
+    }
+  ],
+  "selection_sha256": "69595e23a1a58510a89d6953f4e224df6c6414e058c866c30d3052346da62c6a",
+  "q4_loaded": false
+}

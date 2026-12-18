@@ -1,0 +1,12 @@
+{
+  "prediction_rows": 154440,
+  "fit_instances": 235,
+  "primary_facility_horizon_gains": 225,
+  "q4_sha256": "fd8310d47f4d90f9d587ce75553697eed1c143fcfa509eefbbf7323f4298a74e",
+  "source_inputs_unchanged": true,
+  "no_cross_facility_windows": true,
+  "complete_paired_dates": true,
+  "origin_future_perturbation_passed": true,
+  "point_model_lock_sha256": "0f090b113def7b8a30bc99ffde5480665048bddeaf89a0191164fec0dadab1be",
+  "prediction_sha256": "196fd034097dded2f03416a810c086cffa9e8d2de5a71fe9183ff36c82437042"
+}

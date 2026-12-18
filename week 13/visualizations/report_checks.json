@@ -1,0 +1,43 @@
+{
+  "predictions_reconciled": true,
+  "model_file_hashes_verified": 235,
+  "q3_choices_recomputed": true,
+  "all_primary_gains": 225,
+  "mape_excluded_rows": 0,
+  "case_ids": [
+    "105631",
+    "106113"
+  ],
+  "week12_peer_pairs": 25,
+  "week12_inputs_unchanged": true,
+  "matched_week12_week13_benchmark": {
+    "facilities": 15,
+    "target_dates_per_facility_per_horizon": 88,
+    "target_dates": [
+      "2024-10-03",
+      "2024-12-29"
+    ],
+    "matched_rows_per_model": 3960,
+    "same_origins_and_actuals": true,
+    "equal_facility_weights_and_pooled_mae_match": true,
+    "mae": {
+      "week12_local_arx": [
+        9.107098286204591,
+        9.868878684436442,
+        9.906040849706098
+      ],
+      "week13_global_rf_history": [
+        8.987190248574333,
+        9.773129881393954,
+        9.958785910606965
+      ],
+      "week13_global_rf_census": [
+        8.927866680816544,
+        9.670000580538082,
+        9.83227325629156
+      ]
+    },
+    "week12_prediction_sha256": "0df3e08254ab8ed01378da4bb8a2294ab61ee0a438d8c2c2056ca6559f267d54",
+    "week12_summary_sha256": "1ae2d8194d70d4a69b9e8c0860b00f68c204801f0d2586c8abdb0c0944f0ee38"
+  }
+}
