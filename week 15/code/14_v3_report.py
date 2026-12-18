@@ -190,7 +190,8 @@ Chronos reads all past data, while the other models see the last 14 or 28 days (
     local_best = rec['local best'].value_counts()
     n_chron = int((rec.best == chron).sum())
     lm = rec[(rec.grouping == 'staffing_quality') & rec.group.isin(['Low (1-2 stars)', 'Medium (3 stars)'])].best
-    low_mid_best = ', '.join(sorted({b.split(' | ')[0] for b in lm}))
+    _lm = sorted({b.split(' | ')[0] for b in lm})
+    low_mid_best = ', '.join(_lm[:-1]) + ' or ' + _lm[-1] if len(_lm) > 1 else _lm[0]
     sg = {g: {hz: grp_mae('staffing_quality', g, hz) for hz in (1, 7)} for g in ('Low (1-2 stars)', 'Medium (3 stars)', 'High (4-5 stars)')}
     rural = rec[(rec.group == 'Non-metro')]
     r1 = ranks[(ranks.period == 'P2') & (ranks.horizon == 1)].sort_values('mean_rank')
@@ -295,20 +296,20 @@ Dr. Li asked for a wider comparison on four things (models, error measures, how 
 
 ![Pipeline](../visualizations/figures/v3_00_pipeline.png)
 
-How we used the two 2026 quarters. We made every choice on Oct–Dec 2025 data and saved it (lock v3) before making any 2026 forecasts. Then we refit the models on all of 2025.
+How we used the two 2026 quarters. We chose the settings of the 39 main models on Oct–Dec 2025 data and saved them (lock v3) before making any 2026 forecasts. Then we refit the models on all of 2025.
 
 - Jan–Mar 2026: we did not choose anything on it, so its point errors are a fair test. We also used its errors to set the width of the prediction intervals, so we do not judge intervals on it.
 - Apr–Jun 2026: used to score both point forecasts and intervals. We had already looked at it once, for the 14 Week 15 models, so it is not a fully fresh test.
 - Chronos-Bolt was added after lock v3. We saved its settings in a separate file before making its 2026 forecasts.
-- Added after the 2026 results were seen: the staffing-rating groups, the per-home gain figure and the v3 test of selection rules. They reuse the saved forecasts and the selection rules fixed in Week 15, and change no model.
+- Added after the 2026 results were seen: the staffing-rating groups, the per-home gain figure and the v3 test of selection rules. They reuse the saved forecasts and change no model. The rule test uses the same three kinds of rule as Week 15, but Week 15 grouped homes only by bed size; the other groupings were added in v3.
 
 ## Main points
 
 1. Pooling data across homes is a good starting point. Pooled setups beat local ones in {nb['P2']} of {n_pairs} model-and-horizon pairs in Apr–Jun and {nb['P1']} of {n_pairs} in Jan–Mar. That counts pairs, not homes. Home by home in Apr–Jun, pooled Ridge was better than local Ridge for {int(g.loc[('Ridge', 1)].better)} of {n_ph} homes at 1 day (median gain {g.loc[('Ridge', 1)].median_gain:.2f} minutes, {g.loc[('Ridge', 1)].median_gain_pct:.1f}%), and pooled random forest was better for {int(g.loc[('RF', 1)].better)} (median gain {g.loc[('RF', 1)].median_gain:.2f}, {g.loc[('RF', 1)].median_gain_pct:.1f}%). At 7 days the counts were {int(g.loc[('Ridge', 7)].better)} and {int(g.loc[('RF', 7)].better)}. On validation, the pooled versions had lower mean MAE for {n_val_lp} of {len(val_lp)} model types when both versions used the same CNA-lag inputs and recursive forecasting.
-2. The top pooled models were close. Pooled linear models (OLS, Ridge) were best in Apr–Jun, and pooled tree and boosting models were best in Jan–Mar, with gaps of a few hundredths of a minute.
+2. The top pooled models were close. Among the trained models, pooled linear models (OLS, Ridge) were best in Apr–Jun, and pooled tree and boosting models were best in Jan–Mar, with gaps of a few hundredths of a minute.
 3. Choosing a model by type of home did not clearly help. As in Week 15, we picked models on Oct–Dec 2025 in three ways (one choice for all homes, one per group of homes, one per home) and scored each rule in 2026. Choosing by group (bed size, ownership, overall or staffing rating, region, urban or rural) changed MAE by {d_lo:+.2f} to {d_hi:+.2f} minutes compared with one choice for all homes, and {uniform_txt}. Choosing separately for each home was worse by {ph_lo:.2f} to {ph_hi:.2f}. Week 15 found the same with its 14 models.
 4. Some data choices mattered more than others (validation). Using all six feature groups lowered pooled MAE by about {min(gain):.2f}–{max(gain):.2f} compared with lags alone. Statewide (shared) scaling beat per-home scaling for pooled Ridge, random forest and XGBoost by {min(sc_gap):.2f}–{max(sc_gap):.2f}. Direct forecasts beat recursive ones for {n_direct} of {len(pmods)} pooled models at 3 and 7 days, but only by {min(dg_all):.2f}–{max(dg_all):.2f}.
-5. Chronos-Bolt, a pretrained model used as is, had the lowest MAE as run, but its advantage was sensitive to how much history it was given. Its 1-day MAE was {kf[('P2', 1)][0]:.2f} in Apr–Jun and {kf[('P1', 1)][0]:.2f} in Jan–Mar, compared with {kf[('P2', 1)][2]:.2f} ({disp(kf[('P2', 1)][1])}) and {kf[('P1', 1)][2]:.2f} ({disp(kf[('P1', 1)][1])}) for the best other models, and its 1-day 90% interval score was also the best ({best_iv1.iloc[0].Winkler:.2f} vs {best_iv1.iloc[1].Winkler:.2f}). But the models did not see the same amount of history. Chronos reads each home's whole history. The pooled linear and tree models see at most the last 28 days, and the local linear and tree models and the neural networks the last 14 days (ARIMA, SARIMA and ETS run over each home's whole series). {ctx_sentence}
+5. Chronos-Bolt, a pretrained model used as is, had the lowest MAE as run, but its advantage was sensitive to how much history it was given. Its 1-day MAE was {kf[('P2', 1)][0]:.2f} in Apr–Jun and {kf[('P1', 1)][0]:.2f} in Jan–Mar, compared with {kf[('P2', 1)][2]:.2f} ({disp(kf[('P2', 1)][1])}) and {kf[('P1', 1)][2]:.2f} ({disp(kf[('P1', 1)][1])}) for the best other models, and its 1-day 90% interval score in Apr–Jun was also the best ({best_iv1.iloc[0].Winkler:.2f} vs {best_iv1.iloc[1].Winkler:.2f}). But the models did not see the same amount of history. Chronos reads each home's whole history. The pooled linear and tree models see at most the last 28 days, and the local linear and tree models and the neural networks the last 14 days (ARIMA, SARIMA and ETS run over each home's whole series). {ctx_sentence}
 6. Prediction intervals were close to their target for every model: the 90% intervals covered {cov.loc[0.9, 'min']:.1f}% to {cov.loc[0.9, 'max']:.1f}% of actual values.
 7. Early warning of low-staffing periods remains a possible use of these forecasts. We have not yet measured how well it catches real low-staffing periods or how often it gives false alarms.
 
@@ -357,7 +358,7 @@ The counts above are of model-and-horizon pairs, not homes. The figure and table
 
 ## Does choosing a model by type of home help?
 
-This is the practical question behind the group results: if we pick a model in advance based on the type of home, are later forecasts better? We used the same three kinds of rule as Week 15. For each horizon, we picked the model with the lowest MAE on Oct–Dec 2025 (validation): one choice for all homes, one choice for each group of homes, or one choice for each home. Then we scored each rule on Jan–Mar and Apr–Jun 2026. "Hindsight best per home" picks each home's best model on the test period itself; it cannot be used in practice and only shows a lower limit.
+This is the practical question behind the group results: if we pick a model in advance based on the type of home, are later forecasts better? We used the same three kinds of rule as Week 15; Week 15 grouped homes only by bed size, and v3 also groups them by ownership, rating, region and urban or rural. For each horizon, we picked the model with the lowest MAE on Oct–Dec 2025 (validation): one choice for all homes, one choice for each group of homes, or one choice for each home. Then we scored each rule on Jan–Mar and Apr–Jun 2026. "Hindsight best per home" picks each home's best model on the test period itself; it cannot be used in practice and only shows a lower limit.
 
 Week 15 (v2), 14 models, as reported then:
 
@@ -419,7 +420,7 @@ Checking feature groups. We fitted a pooled XGBoost model (1 day ahead) on Jan�
 
 {markdown(imp_t)}
 
-Checking single features. On the same split, we ranked every feature by (a) its Spearman correlation with the next-day value and (b) how much the error went up when it was shuffled (permutation importance). Going down that list, we dropped a feature if its Spearman correlation with a feature already kept was above 0.95. Then we kept the smallest top set whose error was within 0.5% of using all features. The full list, with a plain meaning for each feature, is in `visualizations/v3/validation/feature_screening.csv`.
+Checking single features. On the same split, we measured for every feature (a) its Spearman correlation with the next-day value and (b) how much the error went up when it was shuffled (permutation importance), and ranked the features by (b). Going down that ranking, we dropped a feature if its Spearman correlation with a feature already kept was above 0.95. Then we kept the smallest top set whose error was within 0.5% of using all features. The full list, with a plain meaning for each feature, is in `visualizations/v3/validation/feature_screening.csv`.
 
 {markdown(t_scr_g)}
 
