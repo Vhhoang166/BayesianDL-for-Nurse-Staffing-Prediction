@@ -1,0 +1,8 @@
+{
+  "completed_utc": "2026-10-17T10:57:27.678680+00:00",
+  "cluster_facilities": 686,
+  "eligible_peers": 680,
+  "number_of_clusters": 25,
+  "cluster_sha256": "84dd0318673c41cafda2edf45c24111d8fef67e05680709eb9124d5daba4c11a",
+  "matrix_sha256": "3fd9b9fab06acb80a6a2dc4674a718a0bab6d888aefadc3713aa717012addea5"
+}

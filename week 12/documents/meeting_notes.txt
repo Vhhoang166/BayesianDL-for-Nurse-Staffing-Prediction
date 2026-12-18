@@ -1,0 +1,85 @@
+1. Buổi họp đã đi qua những gì?
+Nội dung	Thầy hiểu/nhận xét gì?	Ý nghĩa cho công việc tiếp theo
+Bài toán hiện tại	Dự báo CNA minutes per resident-day cho 15 facilities, H1–H3	Giữ nguyên bài toán để so sánh bước tiếp theo
+CNA-only và Expanded	Expanded thêm resident counts và staffing histories của chính facility đó	Thầy đã hiểu sau khi xem chi tiết features
+Feature selection và tuning	Bắt đầu từ candidate predictors, rồi chọn inputs/settings bằng validation; kết quả có thể khác theo facility/model	Thiết kế này được thầy chấp nhận
+Kết quả point forecasts	CNA-only và mô hình đơn giản đang là baseline mạnh; Expanded không cải thiện nhất quán	Chưa có bằng chứng rằng thêm nhiều thông tin luôn tốt hơn
+Train/validation/test heatmaps	Thầy thích cách trình bày cùng facilities, cùng model columns qua các giai đoạn	Nên giữ format này
+Các case studies	Thầy ban đầu tưởng SARIMAX được chọn vì là model tốt nhất	Cần ghi rõ tiêu chí chọn ví dụ
+Prediction intervals	Thầy quan tâm cách tạo intervals, coverage, width và MIS	Cần giải thích bằng công thức và phân biệt aggregate với từng facility
+Bayesian	Thầy giải thích vai trò của parameter uncertainty	Là hướng tương lai; chưa phải ưu tiên hiện tại
+Scale-up	Ban đầu thầy đề xuất toàn Florida, sau đó đổi ưu tiên	Làm information sharing trên 15 targets trước
+Competition	Một việc riêng, thầy sẽ gửi hướng dẫn/data	Chuẩn bị hỗ trợ visualization và preprocessing
+
+
+Thầy không yêu cầu bỏ cách trình bày hiện tại. Ngược lại, thầy nói thích heatmaps và bắt đầu hiểu rõ khi m dẫn từ kết quả tổng thể xuống từng facility. Vấn đề chính là phần phương pháp cần cụ thể hơn để thầy hiểu ngay mà không phải hỏi nhiều vòng.
+2. Những gì thầy thực sự chốt cho research
+Ở cuối buổi, thầy nhấn mạnh ba điều:
+- Vẫn đánh giá trên đúng 15 target facilities hiện tại.
+- Với mỗi target, quay lại clustering trước đây để tìm nursing homes tương tự trong cùng cluster, rồi thử mượn thông tin từ chúng.
+- So sánh với dự báo độc lập hiện tại để xem facility nào được lợi, được lợi bao nhiêu, facility nào không được lợi hoặc bị kém đi.
+Peer facilities có thể nằm ngoài 15 targets. Vì vậy, số facilities dùng làm nguồn dữ liệu có thể tăng, nhưng tập facilities mà m cần báo cáo kết quả chính vẫn là 15.
+Đặc biệt, small/medium/large không tự động có nghĩa là cùng cluster. M phải kiểm tra cluster membership thực tế. Đây chính là điều thầy chưa chắc và yêu cầu m quay lại xác minh.
+Một phân biệt cần đưa lên đầu report:
+Thí nghiệm	Thông tin thêm đến từ đâu?
+CNA-only hiện tại	Lịch sử CNA của chính target facility
+Expanded hiện tại	Resident counts và staffing histories khác của chính target facility
+Information sharing sắp làm	Dữ liệu từ những facility khác, tương tự target và thuộc cùng cluster
+
+
+Expanded ở week 11 chưa phải information sharing mà thầy muốn nghiên cứu.
+3. Week 12 nên thực hiện những việc gì?
+Thầy chốt câu hỏi nghiên cứu, nhưng chưa chỉ định chính xác thuật toán sharing. Kế hoạch dưới đây là cách triển khai mình đề xuất để trả lời đúng câu hỏi đó.
+Bước 1 — Kiểm tra lại clustering và xác định peers.
+Lập một bảng ngắn cho đủ 15 targets:
+Target facility	Size	Cluster	Peers đủ điều kiện	Peers được dùng
+
+
+Cần kiểm tra cluster được xây dựng từ dữ liệu nào, trong giai đoạn nào, và còn đủ dữ liệu của peers hay không. Nếu clustering cũ sử dụng Q4, cần xử lý lại trước khi dùng cho thí nghiệm để tránh đưa thông tin đánh giá vào bước chọn peers.
+Thầy gợi ý tìm một hoặc hai peers cùng cluster; đó là điểm bắt đầu hợp lý, không phải số lượng đã được chốt cứng.
+Bước 2 — Làm một phép so sánh sharing có thể giải thích rõ.
+Nên bắt đầu với baseline mạnh, dễ hiểu như CNA-only ARX:
+- Local: lịch sử CNA của target.
+- Sharing: giữ lịch sử CNA của target, thêm thông tin quá khứ của peers cùng cluster.
+Ví dụ, thêm lagged CNA hoặc rolling averages của peers. Đây là một lựa chọn triển khai, chưa phải phương pháp thầy đã yêu cầu cụ thể.
+Giữ các điều kiện còn lại tương đương để trả lời được: mức thay đổi đến từ việc thêm peer information hay từ việc đồng thời đổi model/settings? Sau khi pipeline này chạy đúng, có thể mở rộng sang các model families hiện tại.
+Bước 3 — Giữ quy trình thời gian rõ ràng.
+- Jan–Jun: initial training.
+- Jul–Sep: chọn peers/features/settings bằng validation.
+- Jan–Sep: refit cấu hình đã chọn.
+- Q4: đánh giá retrospective trên cùng target dates như baseline.
+Không chọn peers vì chúng giúp Q4 đẹp hơn. Trong mỗi đường dự báo H1–H3, cũng không dùng actual tương lai của peers. Report phải nói rõ cách xử lý peer inputs khi chưa biết giá trị tương lai.
+Q4 đã được xem trong các tuần trước, nên kết quả mới vẫn cần được mô tả là retrospective comparison, chưa phải một test set hoàn toàn mới.
+Bước 4 — Đánh giá lợi ích ở từng target.
+Ngoài pooled MAE/MAPE, cần trả lời:
+- Bao nhiêu trong 15 facilities cải thiện?
+- Mức cải thiện có giữ được ở H2 và H3 không?
+- Có facility nào bị giảm chất lượng dự báo đáng kể không?
+- Lợi ích có tập trung vào một số cluster hoặc loại facility không?
+Có thể dùng:
+\[
+\Delta MAE_i
+=
+MAE_{i,\text{local}}
+-
+MAE_{i,\text{sharing}}.
+\]
+Dương nghĩa là sharing giúp; âm nghĩa là sharing làm kém đi. Không cần cố tìm kết quả “sharing luôn tốt”: kết quả khác nhau giữa facilities cũng là điều nghiên cứu cần làm rõ.
+4. Report week 12 nên cho thầy nhìn thấy gì?
+Giữ format thầy đã thích, nhưng dẫn câu chuyện bằng vài hình chính:
+1. Một ví dụ target và peers: target nào đang mượn dữ liệu từ ai, vì sao được coi là tương tự.
+2. Biểu đồ MAE theo H1–H3: local versus sharing trên cùng tập đánh giá.
+3. Heatmap đủ 15 targets: mức tăng/giảm MAE do sharing.
+4. Observed versus predicted: một case cải thiện rõ và một case không cải thiện hoặc xấu đi; ghi rõ cách chọn.
+5. Intervals: so sánh cùng nominal level, chẳng hạn 90%, bằng coverage, width và MIS; có kết quả từng facility để tránh aggregate che mất vấn đề.
+Không cần biến main report thành danh sách mọi file và mọi table. Những thông tin chi tiết về peers, features, settings nên có sẵn trong appendix; main report phải đủ để thầy hiểu đã chia sẻ gì, bằng cách nào, và kết quả ra sao.
+5. Những chỗ trong cuộc họp cần đính chính bằng cách viết rõ hơn
+Đây là các điểm dễ khiến thầy hiểu sai nếu tiếp tục chỉ giải thích bằng lời:
+- Validation là Q3, không phải Q2. Transcript có đoạn thầy nói Q2 và m đồng ý; report cần ghi tháng cụ thể.
+- Calibration dùng October, không phải Q3. M đã giải thích đúng lúc đầu, nhưng sau đó thầy diễn giải lại thành Q3 và m lại đồng ý.
+- Intervals hiện tại dùng quantile của absolute forecast errors, không phải fit normal distribution rồi lấy sigma.
+- MIS không phải coverage chia width. Nó tính độ rộng và phạt khi actual nằm ngoài interval; thấp hơn là tốt hơn khi so cùng nominal level.
+- Các SARIMAX cases được chọn vì mức thay đổi giữa Expanded và CNA-only, không phải vì SARIMAX thắng mọi model.
+- CNA-only có 18 candidate features; Expanded có tổng 90, rồi mới chọn subset. Các con số nói trong transcript có vài chỗ lẫn.
+- Về uncertainty, cách mô tả chính xác là: phương pháp hiện tại chưa mô hình hóa riêng parameter uncertainty. Không nên khẳng định residuals chỉ chứa đúng một nguồn “individual variability”.
+M không cần gửi một email đính chính dài. Đưa các điểm này thành công thức, timeline và captions rõ ràng trong report tiếp theo là hữu ích hơn.

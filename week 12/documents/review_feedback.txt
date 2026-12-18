@@ -1,0 +1,60 @@
+Có, nhưng không cần làm lại toàn bộ. Week 12 đã đi đúng yêu cầu thầy và đủ thành một báo cáo tiến độ tốt. Cần chỉnh chủ yếu ở cách giải thích kết quả, phần trực quan cho từng facility và tính nhất quán của gói code.
+Mình đã đọc main report, appendix, code và tính lại 60 validation candidate scores, clustering assignments, MAE và interval scores từ dữ liệu đã lưu. Các số liệu kiểm tra khớp; chưa thấy lỗi tính toán làm thay đổi kết luận chính.
+1. Phần quan trọng nhất cần bổ sung: validation chọn sharing có đáng tin không?
+Report đang nói gate chọn sharing ở 9/15 targets và H1 MAE giảm từ 9.107 xuống 9.093. Nhưng có một kết quả đáng chú ý chưa được giải thích:
+Trong 9 targets được validation chọn sharing, chỉ 2 targets thực sự cải thiện H1 trên Q4; 7 targets còn lại kém đi. Ngoài ra, gate bỏ qua 4 targets mà sharing thực tế giúp trên Q4.
+Đây là thông tin rất có ích cho thầy: vấn đề không chỉ là peer information có giúp hay không, mà còn là lợi ích quan sát trên Q3 chưa chuyển sang Q4 ổn định.
+Nên thêm một bảng nhỏ:
+Q3 quyết định	Q4 sharing tốt hơn	Q4 sharing kém hơn
+Dùng sharing	2	7
+Giữ local	4	2
+
+
+Sau đó giải thích: mức cải thiện trung bình rất nhỏ của gate không đồng nghĩa với việc nó chọn đúng cho phần lớn facilities. Chưa đủ bằng chứng để kết luận nguyên nhân là overfitting hay thay đổi phân phối dữ liệu.
+2. Cho thầy một ví dụ sharing cụ thể ngay trong main report
+Công thức tổng quát đã có, đây là tiến bộ tốt so với week 11. Nhưng thầy vẫn có thể hỏi: “Vậy một model thực tế nhận những gì?”
+Nên thêm ví dụ 106055, cũng là case cải thiện rõ nhất:
+- Local: 14 CNA lags của target 106055.
+- Sharing: giữ 14 inputs đó, thêm CNA ngày gần nhất của peer 105237.
+- Cả hai giữ Ridge penalty bằng 100.
+- H1 MAE: 18.564 → 17.576, cải thiện khoảng 5.32%.
+Như vậy thầy thấy ngay: m thêm đúng một input từ facility khác, rồi đo tác động. Bảng toàn bộ settings vẫn để appendix.
+3. Giải thích rõ hơn vì sao phải dựng lại clusters
+Đây là thay đổi phương pháp quan trọng. Report đã nói đúng rằng clustering cũ có các lựa chọn phụ thuộc Q4, nên không tái sử dụng nguyên trạng.
+Nhưng cần làm nổi bật hai ý:
+- Đây là clusters mới xây từ Jan–Jun, giữ cách đo khoảng cách trước đây.
+- Cluster IDs mới không tương ứng trực tiếp với IDs cũ.
+Thầy yêu cầu quay lại clustering trước đây, nên có thể hỏi: “Tại sao em đổi clustering?” Câu trả lời cần rõ: giữ ý tưởng similarity, nhưng xây lại partition để tránh dùng Q4 vào việc xác định nguồn sharing.
+Ngoài ra, nên giải thích bằng lời rằng khoảng cách đang đặt trọng số 65% cho mức CNA trung bình, 25% cho DTW và 10% cho correlation. Vì vậy:
+Hai facilities cùng cluster có thể giống nhau về mức staffing, nhưng chưa chắc lịch sử của một facility bổ sung thông tin dự báo hữu ích cho facility kia.
+
+Đó là một khả năng giải thích kết quả, chưa phải nguyên nhân đã được chứng minh.
+4. Phần interval vẫn cần một hình cho đủ 15 targets
+Hiện main report có:
+- Coverage/width/MIS tổng thể.
+- Số facility–horizon combinations có coverage dưới 90%.
+- Một ví dụ prediction bands.
+Như vậy đã tốt hơn, nhưng thầy vẫn phải mở appendix và đọc tables để biết facility nào có interval tốt hoặc kém.
+Nên thêm một hình ba panel, cố định nominal level 90% và H1:
+- Coverage từng target, có đường 90%.
+- Width từng target.
+- MIS từng target.
+Mỗi target có Local và Sharing. H2/H3 để appendix.
+Điều này trả lời trực tiếp câu hỏi thầy đã hỏi trong meeting: “How about interval predictions for individual facilities?”
+5. Report dễ hiểu hơn, nhưng có thể sắp xếp gọn hơn
+Bản PDF hiện 13 trang, không thấy lỗi bố cục lớn. Tuy nhiên:
+- Trang 6 còn khá trống, trong khi heatmap sang trang 7.
+- Trang 13 chỉ có đoạn kết luận ngắn.
+- Nhiều công thức kỹ thuật xuất hiện trước phần kết quả chi tiết.
+Nên giữ công thức target, inputs, local-versus-sharing và forecast mechanism trong main report. Có thể chuyển công thức chuẩn hóa distance, Ridge objective và phần tính metrics chi tiết sang appendix.
+Không cần bỏ công thức — thầy đã yêu cầu chúng. Chỉ cần đưa công thức trả lời câu hỏi chính lên trước, chi tiết triển khai xuống sau.
+6. Gói code cần sửa trước khi giao
+Có lỗi đóng gói cụ thể:
+- Audit ghi đường dẫn theo cấu trúc cũ như code/week 12, visualizations/week12.
+- Archive hiện dùng week 12/code, week 12/visualizations.
+- run_week12.py và config hiện tại khác hashes đã ghi trong audit.
+- Code xử lý đổi cấu trúc cần .project-layout/migration.json, nhưng file đó không có trong archive.
+- Việc rerun đầy đủ còn phụ thuộc raw dataset và outputs của các tuần trước.
+Điều này chưa cho thấy kết quả sai, nhưng người mở archive hiện tại không thể xác minh lại theo README một cách đầy đủ.
+Cần cập nhật hướng dẫn dependencies và đường dẫn; cung cấp migration record nếu tiếp tục dùng cơ chế đó. Giữ nguyên audit gốc, rồi tạo bản kiểm tra gói giao nộp hiện tại; không chỉ thay hashes cũ để làm check pass.
+Về phạm vi nghiên cứu, chưa cần thêm RF/MLP hay Bayesian ngay. Report đã giới hạn kết luận hợp lý: phép thử này chỉ xét thêm một hoặc hai peer histories vào ARX. Những bổ sung cần ưu tiên là phân tích validation gate, ví dụ inputs cụ thể, hình interval cho 15 targets và sửa package code. Kết quả sharing chưa cải thiện nhất quán vẫn hoàn toàn đáng báo cáo với thầy.

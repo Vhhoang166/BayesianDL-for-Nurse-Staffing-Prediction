@@ -1,0 +1,1668 @@
+{
+  "created_utc": "2026-10-17T20:39:31.185501+00:00",
+  "role": "Current reviewed Week 12 delivery; no numerical experiment rerun",
+  "layout": "week N/code, documents, visualizations; shared raw data in root dataset",
+  "original_protocol_sha256": "0fb2a944da197158c1ffd77484b7fb78b84473f8fa3fecce6f9a01b712ac7f60",
+  "original_freeze_sha256": "7944d7899f631808c5f166a74eb8b48b94c7b5ed2adc145a7867c0184cb41a9c",
+  "original_modelling_audit_sha256": "e0464a2893ed5933e149036fd13fef5a23deb0024ac848bcb1cadaa238fbdadf",
+  "files": {
+    ".project-layout/README.md": {
+      "sha256": "1374a42564485a544b8360dcc136abcb5dc6461990ba3e43b46daea02965a5fa",
+      "bytes": 862
+    },
+    ".project-layout/migration.json": {
+      "sha256": "3da6deaf36c0f969487d88525b97323f88f129a402f483f06561789fc41ac470",
+      "bytes": 4053997
+    },
+    ".project-layout/original_text_files.zip": {
+      "sha256": "0fa791e809363cca2f12940a5ea7d1002928e6bf2c92d2dec577f2c71f42bdec",
+      "bytes": 4742764
+    },
+    "dataset/pbj_data_florida_with_rating_q1_2024.csv": {
+      "sha256": "255eef4147389c22aa3451edd19c81402b6e22d585cc637a787156342d4b0bca",
+      "bytes": 12650786
+    },
+    "dataset/pbj_data_florida_with_rating_q2_2024.csv": {
+      "sha256": "1a1ada1702761e132520c61ceebf487d84f6433a5fb3b00313b371896735d6df",
+      "bytes": 12587322
+    },
+    "dataset/pbj_data_florida_with_rating_q3_2024.csv": {
+      "sha256": "373ea8147dc0dd8674ac196aca5c4eb5add544dd4cfbf03fdc0ec671b9042987",
+      "bytes": 12839432
+    },
+    "dataset/pbj_data_florida_with_rating_q4_2024.csv": {
+      "sha256": "fd8310d47f4d90f9d587ce75553697eed1c143fcfa509eefbbf7323f4298a74e",
+      "bytes": 12786168
+    },
+    "week 10/code/build_week10_reports.py": {
+      "sha256": "292df6f3a62385bbe3867940997f58555854144568cc5291f954af091a14f73e",
+      "bytes": 39452
+    },
+    "week 11/code/README.md": {
+      "sha256": "63805eed9f836a933f98963e10793952859a89f3e090f668ad4c7a2482c2c8ac",
+      "bytes": 2835
+    },
+    "week 11/code/build_week11_reports.py": {
+      "sha256": "7818c9fbb74adfe4b6b574ae8617ab06538d6d663a5edaf30058c168c0b9fc74",
+      "bytes": 51051
+    },
+    "week 11/code/config/week11_config.json": {
+      "sha256": "a5c08b2ce8b5480452a994f04a3699ca8b09ee7174c8dd6691537dcfb51d75a1",
+      "bytes": 2951
+    },
+    "week 11/code/export_week11_pdf.cjs": {
+      "sha256": "63241681177093834428e36db24b185af0a4b577669f038b7b13b0839e51f79c",
+      "bytes": 2591
+    },
+    "week 11/code/layout_support.py": {
+      "sha256": "65722b198de688b5e67df6d7cc7db34086e27cb7931b514a13f7a4ae944a3816",
+      "bytes": 1902
+    },
+    "week 11/code/requirements-week11.txt": {
+      "sha256": "65c80f2b29bd91dba4fb028f4016b078060520cbc0b1e6c018f13ffdd29efdae",
+      "bytes": 127
+    },
+    "week 11/code/run_week11.py": {
+      "sha256": "662a026aeb4d19f5f43727abe879eb3dfda22949e08f6c92ba44723e43be1495",
+      "bytes": 20443
+    },
+    "week 11/code/validate_week11.py": {
+      "sha256": "016000253fd2bae3c2c34297ef3d27ade2df0c3c768b96163f1d9406c3692310",
+      "bytes": 15774
+    },
+    "week 11/code/validate_week11_reports.py": {
+      "sha256": "c009267ca3a2eca303828bfc012396d3cfea23a9b6a4d39b5bb1a70324c44be9",
+      "bytes": 12550
+    },
+    "week 11/code/week11_features.py": {
+      "sha256": "4eb2e98fd93ee3d49460069ca7588707951b16f4449261615e358dc4a33ffcbd",
+      "bytes": 4815
+    },
+    "week 11/code/week11_models.py": {
+      "sha256": "ef5b06574f7524901ef38dc765c132b9c20b4096107095eac0c98ef71f181ce2",
+      "bytes": 7180
+    },
+    "week 11/code/week11_plots.py": {
+      "sha256": "6612ef1538e79fb1efcb58950d9e608f03492768cf82009d5920ffe838f6f090",
+      "bytes": 9435
+    },
+    "week 11/code/week11_report_diagnostics.py": {
+      "sha256": "8ce4cb3d86ff1da079800a23762ea954979a9763827da3fecdd1f3db1b31559a",
+      "bytes": 7156
+    },
+    "week 11/documents/00_READ_ME_FIRST.md": {
+      "sha256": "f9fd8a037f2917ed688cc16a815cde39117bc11efca728bab21832790b93fff4",
+      "bytes": 917
+    },
+    "week 11/documents/README.md": {
+      "sha256": "1c2e8d8ad84bef7768a1bce4272cb54a5e8b8ac4a81c99cffbdfdf4dbb3ed07d",
+      "bytes": 1406
+    },
+    "week 11/documents/staffing_forecasting_progress_report.pdf": {
+      "sha256": "a39d221cc7f643d99bb45dd26f6900393c3cb2d2d9ba1c11c575961419d07c78",
+      "bytes": 3141229
+    },
+    "week 11/documents/week11_appendix.html": {
+      "sha256": "902a424965bae68c8e32626353b2990dd09b388c1d4ac1df6caf9bd706ce1a10",
+      "bytes": 14737859
+    },
+    "week 11/documents/week11_appendix.md": {
+      "sha256": "c53e543d79c03fda856bd29b67b47677a05946319bacb0da2d330b9810b1a264",
+      "bytes": 103181
+    },
+    "week 11/documents/week11_code_walkthrough.md": {
+      "sha256": "2154f8eddf7c97dd6a69df7d75bf9b8bb22baee3d62e0c8abb17674bf0b32582",
+      "bytes": 4111
+    },
+    "week 11/documents/week11_main_report.html": {
+      "sha256": "79eef230bfeb7b2d70f847ba14bc443837483ec5e5a86f4d08c2b9219e105dc9",
+      "bytes": 4136313
+    },
+    "week 11/documents/week11_main_report.md": {
+      "sha256": "20eb4c10af827e0834bfeef73d0da4b93fd841d51c7c25aeb39250459739e19a",
+      "bytes": 25448
+    },
+    "week 11/documents/week11_main_report.pdf": {
+      "sha256": "6371834d1d61c3dbe1f46603fb15b9c56dda70af14a3471bc973d155738cf6a7",
+      "bytes": 3140753
+    },
+    "week 11/documents/week11_technical_report.md": {
+      "sha256": "b1ef6fd7a624f083cb1016a7208c9e5afaae4792a06be53778214f2b3b6fe0ce",
+      "bytes": 8006
+    },
+    "week 11/visualizations/README.md": {
+      "sha256": "b47fe465a4247ccce55a2bda980e12040a05940789ef440d19cc5b8f11bff092",
+      "bytes": 1273
+    },
+    "week 11/visualizations/audit/compatibility_repair.json": {
+      "sha256": "e96e5e90e3f1fe261eabf9b0c369193507e9c8fdba84bbc06c085935deff2b5d",
+      "bytes": 44012
+    },
+    "week 11/visualizations/audit/forecast_path_replay.csv": {
+      "sha256": "a6c0872457b57a39e8860277fb8c1caccfae4da29ce8a201d71f198ff9943874",
+      "bytes": 11527
+    },
+    "week 11/visualizations/audit/pdf_export.json": {
+      "sha256": "e453b0d493aa26d7ca0b5691bdd225a93d34857f412666cf25ea4f4182c5b808",
+      "bytes": 498
+    },
+    "week 11/visualizations/audit/point_setup_frozen.json": {
+      "sha256": "b6d4030e353351ad73620d7a51d027305f57bcabf5e10c4a067370eb0b2815cb",
+      "bytes": 12895
+    },
+    "week 11/visualizations/audit/protocol.json": {
+      "sha256": "be8e8745af43ff00d7145d58deef40a0ff836da081d692dabef274b684e3c0a2",
+      "bytes": 29407
+    },
+    "week 11/visualizations/audit/q4_evaluation.json": {
+      "sha256": "83f7b5c727e74c8c1731abaef4fe7cebc2279c367dbdfeb755fb1fc22c7dd56d",
+      "bytes": 311
+    },
+    "week 11/visualizations/audit/report_diagnostics_checks.json": {
+      "sha256": "c9ab609ddc029a4b9470320e71271dc73c511a4d50c4513bc607a816a15d73db",
+      "bytes": 35483
+    },
+    "week 11/visualizations/audit/validation_checks.json": {
+      "sha256": "a49c3f848ab92168b1ae94fba61393c3d38fb8398101b70942899dbdc2be7401",
+      "bytes": 46503
+    },
+    "week 11/visualizations/audit/validation_score_replay.csv": {
+      "sha256": "8bda33915bb5b52cf9113fe83169a2c2696636c5c74f634ee269c131107a530d",
+      "bytes": 6961
+    },
+    "week 11/visualizations/diagnostics/105149_development_predictions.csv": {
+      "sha256": "6e7cf5dd3d69d16ad166d07f54da41a70f0409dc9ac3e5ff72898b20d5e821e0",
+      "bytes": 208857
+    },
+    "week 11/visualizations/diagnostics/105250_development_predictions.csv": {
+      "sha256": "0e94cfb9a96291bd326655b42ab49d4154dd88d88c756aa548edee0750a51380",
+      "bytes": 207836
+    },
+    "week 11/visualizations/diagnostics/105379_development_predictions.csv": {
+      "sha256": "83fd7b305f59fab8400cf4779ffa82d1a4373ca1dace5a60edf2062e7a6e790c",
+      "bytes": 208453
+    },
+    "week 11/visualizations/diagnostics/105454_development_predictions.csv": {
+      "sha256": "abcdab1a8a23b5b0cca8b9436b24fa84a1e2b41b8254c8d57c6a13a35cb2b86a",
+      "bytes": 209312
+    },
+    "week 11/visualizations/diagnostics/105578_development_predictions.csv": {
+      "sha256": "cd1e1d6027a33d38c1e13bc7a778cba20e69d2ac1a9abf930179cff2e8cd8545",
+      "bytes": 207983
+    },
+    "week 11/visualizations/diagnostics/105631_development_predictions.csv": {
+      "sha256": "2b9915e9aab5b0a7f001cdeeb6e7953e3dd968ac78f7c905db68aa644a539f4b",
+      "bytes": 207935
+    },
+    "week 11/visualizations/diagnostics/105634_development_predictions.csv": {
+      "sha256": "342c71c6013c4cb459fccb51559db09e23db76ee3477f264debc6a9e61d727cc",
+      "bytes": 205201
+    },
+    "week 11/visualizations/diagnostics/105666_development_predictions.csv": {
+      "sha256": "c30805d5e7fdb28a6ac6d2bdd5a90c136e2188d8c82c7e1557141d05f45f6f9c",
+      "bytes": 206056
+    },
+    "week 11/visualizations/diagnostics/105855_development_predictions.csv": {
+      "sha256": "ab1001e0b8089e1fa096affbc460221feb13b2c57675e83fa144572b17da0216",
+      "bytes": 207089
+    },
+    "week 11/visualizations/diagnostics/105875_development_predictions.csv": {
+      "sha256": "4cc428bacca180e547956175b2d4cdafdf99f7f94ca9dae997c17fdcb10bd616",
+      "bytes": 203429
+    },
+    "week 11/visualizations/diagnostics/105886_development_predictions.csv": {
+      "sha256": "dd97e5b114d835c3d0dd248ee0c4166169957235959ac079eeb060d12543c21e",
+      "bytes": 203749
+    },
+    "week 11/visualizations/diagnostics/105937_development_predictions.csv": {
+      "sha256": "819f8f001db76446e9fc408d7b62306bee2ba670daccac6740c75316f31cdc18",
+      "bytes": 208040
+    },
+    "week 11/visualizations/diagnostics/106055_development_predictions.csv": {
+      "sha256": "8a4e39e9b167d8245ca38cccf78c5592744d79c2cb6931db6e829c5187b269b1",
+      "bytes": 202253
+    },
+    "week 11/visualizations/diagnostics/106093_development_predictions.csv": {
+      "sha256": "68a00493d3bbf7b3634a9706b8422161e6fb865a54d42a776806aa09831126f9",
+      "bytes": 208264
+    },
+    "week 11/visualizations/diagnostics/106113_development_predictions.csv": {
+      "sha256": "92894c348127ce8316a3708f3e43f9f47ded8fba29033c12bba26e4448d9e683",
+      "bytes": 198675
+    },
+    "week 11/visualizations/diagnostics/candidate_feature_dictionary.csv": {
+      "sha256": "50df43da8d5a5543276c8372175600ea8d2a43d77c7789c1f81465e550851866",
+      "bytes": 14670
+    },
+    "week 11/visualizations/diagnostics/cohort.csv": {
+      "sha256": "a80014f635fadfb958d2830b6c48c6b5b6b644d5f96578ce7c488b04a364058e",
+      "bytes": 4262
+    },
+    "week 11/visualizations/diagnostics/development_source_audit.csv": {
+      "sha256": "527cd66349f6dbbb325622037d0dc7486b7a778888a2c77c63c881ef468e6d3b",
+      "bytes": 4606
+    },
+    "week 11/visualizations/diagnostics/h1_period_metrics.csv": {
+      "sha256": "a05fe87bcbd03c6811579d8b0e5ca4a6d2015b0665df4bfbcba78d8889759337",
+      "bytes": 59964
+    },
+    "week 11/visualizations/diagnostics/interval_calibration_quantiles.csv": {
+      "sha256": "587d334885d81339e7280be5276253b05bfbeba31b97ef1b60ba1e03bf960c6c",
+      "bytes": 67594
+    },
+    "week 11/visualizations/diagnostics/report_diagnostics.json": {
+      "sha256": "cb615bbdda77f4f206700178e8c5fb77b94f61ff38baf37f488b145cd124fffc",
+      "bytes": 724
+    },
+    "week 11/visualizations/diagnostics/report_examples.json": {
+      "sha256": "4352db2f6d0d7c8d4b9bfb52c3ef1e2b14cdf3d00280b6d8e7ee8c0273061f54",
+      "bytes": 752
+    },
+    "week 11/visualizations/diagnostics/selected_features_long.csv": {
+      "sha256": "9668486bd2817e882ed6cc3a4e454cc97370a35622127f7c345d195cb532ce36",
+      "bytes": 38928
+    },
+    "week 11/visualizations/figures/01_point_forecast_comparison.png": {
+      "sha256": "80812dc0fdc786ab9aea5fc5d3b4823ccb87b51730060834d4ab1dd0997d82e6",
+      "bytes": 209357
+    },
+    "week 11/visualizations/figures/02_h1_information_gain.png": {
+      "sha256": "72d201a7b0a3ea7e770df4592c0b6ed705e8ba7ea5dd3e672cd521352bd8289d",
+      "bytes": 159439
+    },
+    "week 11/visualizations/figures/02_h2_information_gain.png": {
+      "sha256": "73ff5e5a2fcc2f6dd236c215b05bad2dba0aee4dd3d4f16cb2e875f8d22a9256",
+      "bytes": 158453
+    },
+    "week 11/visualizations/figures/02_h3_information_gain.png": {
+      "sha256": "71714a7344436afaa135e42f7bef144752ae9345025929a33caa0288494a757a",
+      "bytes": 156170
+    },
+    "week 11/visualizations/figures/03_largest_deterioration_105937_SARIMAX.png": {
+      "sha256": "42377ef17ba6b8d46fd92f72c18f87c76fbe85bd9de5f2c6ba03330976e979e3",
+      "bytes": 342068
+    },
+    "week 11/visualizations/figures/03_largest_improvement_105886_SARIMAX.png": {
+      "sha256": "8bd12cf0887d40c1062ba7d919af3c69c5f9ddf78c9b66489e1051023857b6bc",
+      "bytes": 296897
+    },
+    "week 11/visualizations/figures/03_rf_example_106055_RF.png": {
+      "sha256": "4af62f1d096d9a3a54a6d4b427c965168d9d02f07564da5b754d69de14c99271",
+      "bytes": 365435
+    },
+    "week 11/visualizations/figures/04_interval_coverage_and_width.png": {
+      "sha256": "a16e098a53075b0a4186bcfa9a424e1b68f1dd4aaf62831f54638a8a51b5db48",
+      "bytes": 189253
+    },
+    "week 11/visualizations/figures/05_h1_q4_absolute_mae.png": {
+      "sha256": "fcbdae5c0e6885f3eebaeaf7a1d406d15224e35392e7f739dd2e5a8be7d5c757",
+      "bytes": 199479
+    },
+    "week 11/visualizations/figures/05_h1_training_absolute_mae.png": {
+      "sha256": "a03becf56451350e523cc450d7dd7d4570a58cfe9514cc5420238a6ce4b15131",
+      "bytes": 194950
+    },
+    "week 11/visualizations/figures/05_h1_validation_absolute_mae.png": {
+      "sha256": "cae302c5ab503e8b78528aeee1dcb2dc9ff95e28d5e12d5fdca8263c984a87e2",
+      "bytes": 195221
+    },
+    "week 11/visualizations/figures/06_expanded_ARX_MLP_105250.png": {
+      "sha256": "be280beab0b7f6f5cc0522aa021e9346cd2eb35c105c009437c58e21c27fdaef",
+      "bytes": 370173
+    },
+    "week 11/visualizations/figures/06_expanded_ARX_MLP_105631.png": {
+      "sha256": "4bfcd0897f2b6487972b18c2f6221f7f75991a452fde4a1dbe2afe423a8ae123",
+      "bytes": 270437
+    },
+    "week 11/visualizations/figures/07_facility_90_percent_interval.png": {
+      "sha256": "9e2f15cec762d26421e45f225c3c84bf10d279c21aa36fcad955149d29a029f9",
+      "bytes": 280918
+    },
+    "week 11/visualizations/figures/appendix/105149_nonlinear.png": {
+      "sha256": "de603cc68804e3340797211885dcfa6fceebf065381179f07bfeee3702ebcd88",
+      "bytes": 248574
+    },
+    "week 11/visualizations/figures/appendix/105149_statistical.png": {
+      "sha256": "6615e7980a120e65e6c0a692d237b700453ad73933acc6eb50d464ad82fcc96e",
+      "bytes": 283374
+    },
+    "week 11/visualizations/figures/appendix/105250_nonlinear.png": {
+      "sha256": "26631eff7b67dd521c68f34f3cb5983e7e9adbb70e4160052dbe240a5a76dd39",
+      "bytes": 401288
+    },
+    "week 11/visualizations/figures/appendix/105250_statistical.png": {
+      "sha256": "be1df44a020405b75dfccfbdc9dafa0866bff704182ffdcf73c83a611fd96088",
+      "bytes": 351561
+    },
+    "week 11/visualizations/figures/appendix/105379_nonlinear.png": {
+      "sha256": "616e814f5938ff5779bcc426b670da377e75ece0c1460314a96e76eca92144de",
+      "bytes": 365893
+    },
+    "week 11/visualizations/figures/appendix/105379_statistical.png": {
+      "sha256": "eea0327fb37160bc6e6c87143c00764156158546aa29c8e701c4520390f0d3bd",
+      "bytes": 334895
+    },
+    "week 11/visualizations/figures/appendix/105454_nonlinear.png": {
+      "sha256": "5b856f2aab7ab99f499d83c5cf29dcb2131fece99536b78af6844ed126bcb96b",
+      "bytes": 396493
+    },
+    "week 11/visualizations/figures/appendix/105454_statistical.png": {
+      "sha256": "a8db93232b382ee4c052a2cf905b84d45e8d6edff6a8eba443138af834f852e8",
+      "bytes": 359224
+    },
+    "week 11/visualizations/figures/appendix/105578_nonlinear.png": {
+      "sha256": "c662278f10cdb26aa5319e8096ffd6a111605c6dda1215740eef700d95289454",
+      "bytes": 358664
+    },
+    "week 11/visualizations/figures/appendix/105578_statistical.png": {
+      "sha256": "afa3f6bf333567fb302fea7021f00b5889254fa8e690fe9b5118d8363c13c019",
+      "bytes": 344590
+    },
+    "week 11/visualizations/figures/appendix/105631_nonlinear.png": {
+      "sha256": "055b8668901c2f151c8a6eea818ced303e319ccbf214c5616174d86fb65970ba",
+      "bytes": 280462
+    },
+    "week 11/visualizations/figures/appendix/105631_statistical.png": {
+      "sha256": "00e3334f07e70e5b82980a6351d2f61ba4d20a4cf32fc4dfe5b607d0d962586e",
+      "bytes": 283392
+    },
+    "week 11/visualizations/figures/appendix/105634_nonlinear.png": {
+      "sha256": "2470d8ba27d873fcf94979db50109aa39d45ff2fe35bfa84b856b687f9acab9d",
+      "bytes": 317494
+    },
+    "week 11/visualizations/figures/appendix/105634_statistical.png": {
+      "sha256": "a592fcfe812eb8842f8539b537288dd6495c8a2a2d52c426738fcd0c6467b6e9",
+      "bytes": 310793
+    },
+    "week 11/visualizations/figures/appendix/105666_nonlinear.png": {
+      "sha256": "c1cb4c6fed2f8a45c9bd83c028e5411705e8989ca59a65ee21e5e5803ad26955",
+      "bytes": 454184
+    },
+    "week 11/visualizations/figures/appendix/105666_statistical.png": {
+      "sha256": "4ff5f4083a98b156d28fbab2b93cf239ee4d77dc80bea0025fdb35310bd6e948",
+      "bytes": 453798
+    },
+    "week 11/visualizations/figures/appendix/105855_nonlinear.png": {
+      "sha256": "03dbe7265716aad00a24611c084c21fba9cf158d8f7a7db503096ef136d829e1",
+      "bytes": 339175
+    },
+    "week 11/visualizations/figures/appendix/105855_statistical.png": {
+      "sha256": "bd1058a3b724e52f43d9891a39bf28404c9b6e51ad4cad3cccd2063fd743d1eb",
+      "bytes": 318561
+    },
+    "week 11/visualizations/figures/appendix/105875_nonlinear.png": {
+      "sha256": "91330e2b16b06fbed783439acb72f5c27a26af85bacc80b7297e529b43bc6842",
+      "bytes": 392193
+    },
+    "week 11/visualizations/figures/appendix/105875_statistical.png": {
+      "sha256": "fa9b920702afcb88693b1cd88211866e65df6c9ff53dfd604163fc9634ff4980",
+      "bytes": 387682
+    },
+    "week 11/visualizations/figures/appendix/105886_nonlinear.png": {
+      "sha256": "4d20f33780891a6b00be02ee5cc4b8a7ad3c0fc60a5001325122eb9b8579a2cb",
+      "bytes": 314525
+    },
+    "week 11/visualizations/figures/appendix/105886_statistical.png": {
+      "sha256": "f81701503b6e5caad4849218434c6f70f852a4192fa9b33c4a32359cf43c1c7a",
+      "bytes": 336403
+    },
+    "week 11/visualizations/figures/appendix/105937_nonlinear.png": {
+      "sha256": "e1281a65f3d3ac31aecffbd83a7b3de9a593955ff23d753fe77cd265671bad26",
+      "bytes": 414812
+    },
+    "week 11/visualizations/figures/appendix/105937_statistical.png": {
+      "sha256": "5c48e12eddbc0455e5ad608fd5e0e7c273238a399a355dd826e508064c9c8244",
+      "bytes": 410872
+    },
+    "week 11/visualizations/figures/appendix/106055_nonlinear.png": {
+      "sha256": "a12a3da795eefe7be93afe99b9e84362bc3df2a609e8332a65d2d238eb5db31e",
+      "bytes": 448976
+    },
+    "week 11/visualizations/figures/appendix/106055_statistical.png": {
+      "sha256": "b4926bc048b90d81c402fb53e92686dd875321117c99d40280069530fc3c013e",
+      "bytes": 491385
+    },
+    "week 11/visualizations/figures/appendix/106093_nonlinear.png": {
+      "sha256": "7433cbd5a26695edd13804c7af9bc8ee8a7bfe82f9dbfcf9c33f1e02ce543ba0",
+      "bytes": 394010
+    },
+    "week 11/visualizations/figures/appendix/106093_statistical.png": {
+      "sha256": "eb74c9d67071b1ee5c018bc6bc82c9f569bd53b42a60cb780830ee7bac50de1d",
+      "bytes": 351660
+    },
+    "week 11/visualizations/figures/appendix/106113_nonlinear.png": {
+      "sha256": "9d69074b18038c41413fbecf69c4b26f9d3824d6e28be74715fc2cf4060318ef",
+      "bytes": 234561
+    },
+    "week 11/visualizations/figures/appendix/106113_statistical.png": {
+      "sha256": "a8074cb476427dc8a129bea2b578377875067dbe8cc4062ed390789d6c740869",
+      "bytes": 230745
+    },
+    "week 11/visualizations/metrics/all_origins_facility.csv": {
+      "sha256": "b7dabaf05b440b0d586f543517e6d78af5f88cef41a42221aa6d456f94242fd0",
+      "bytes": 56599
+    },
+    "week 11/visualizations/metrics/all_origins_horizon.csv": {
+      "sha256": "548aeda57b9521252a2730bb20d074f38dcbcdc968715cf259adfac02b87443a",
+      "bytes": 3577
+    },
+    "week 11/visualizations/metrics/all_origins_overall.csv": {
+      "sha256": "a76c6a5eef1bbf9eee4e8493323995882a53e44ab5f02df3e89d8c9d364ad101",
+      "bytes": 1233
+    },
+    "week 11/visualizations/metrics/common_targets_facility.csv": {
+      "sha256": "0a752663299aee0b755d8c8f290b78b72fcc7e123b363b358cc0b861c8c8cc94",
+      "bytes": 56572
+    },
+    "week 11/visualizations/metrics/common_targets_horizon.csv": {
+      "sha256": "00b9c03438462437b7818efc46f7a940a83f2be45d4fb80ba8d2d2a27be63559",
+      "bytes": 3578
+    },
+    "week 11/visualizations/metrics/common_targets_overall.csv": {
+      "sha256": "8e8dc9b14945139b3f763ef617f445149c1bc678f4218ad62b546847ea8f2b8d",
+      "bytes": 1228
+    },
+    "week 11/visualizations/metrics/expanded_selected_feature_counts.csv": {
+      "sha256": "f1def65b3a2c0cb9edebda65a2a1c3cfc6c81f88ecd8e6f2a4b6d17aad46fb28",
+      "bytes": 142
+    },
+    "week 11/visualizations/metrics/h1_information_gain_summary.csv": {
+      "sha256": "dec349c6d891b6d5585dc68d9804fa455b4690f26a96a02a1c7520e25f6492a6",
+      "bytes": 178
+    },
+    "week 11/visualizations/metrics/interval_facility.csv": {
+      "sha256": "97fd53ffe1ce36015653e3f68aee80d4cf910dd08d7f9a464dbf5fa39880b405",
+      "bytes": 87980
+    },
+    "week 11/visualizations/metrics/interval_horizon.csv": {
+      "sha256": "30a0e7b5bced103f2b22b3c58c1898d2b5a8a1a74d6b95390188b04a8ec430cb",
+      "bytes": 5800
+    },
+    "week 11/visualizations/metrics/interval_overall.csv": {
+      "sha256": "cd4ce23f12e94dfd5bfb1552c4b14d481a8f683c13b092181a19eaaa74ab627c",
+      "bytes": 1943
+    },
+    "week 11/visualizations/metrics/paired_information_gain.csv": {
+      "sha256": "27f557ae629a26c99fb9a2dc879573f1007fd4cd09c27a0e709c3f25028b9541",
+      "bytes": 12151
+    },
+    "week 11/visualizations/models/105149_ARX_cna.joblib": {
+      "sha256": "8a801bf3839cd33c6d2679e6cae2b4d09fc860dd24530e7d13337da739f57e2d",
+      "bytes": 968
+    },
+    "week 11/visualizations/models/105149_ARX_expanded.joblib": {
+      "sha256": "8a801bf3839cd33c6d2679e6cae2b4d09fc860dd24530e7d13337da739f57e2d",
+      "bytes": 968
+    },
+    "week 11/visualizations/models/105149_MLP_cna.joblib": {
+      "sha256": "6bb4e9c8cf73d5f9ac43f89a2f27c074182413ec925820c1854243ec39bc472a",
+      "bytes": 5815
+    },
+    "week 11/visualizations/models/105149_MLP_expanded.joblib": {
+      "sha256": "6bb4e9c8cf73d5f9ac43f89a2f27c074182413ec925820c1854243ec39bc472a",
+      "bytes": 5815
+    },
+    "week 11/visualizations/models/105149_RF_cna.joblib": {
+      "sha256": "c5d55af540f27f5c0b499d61133da7791dfbc12d7d1a8bdff5137730832fd5cb",
+      "bytes": 33324
+    },
+    "week 11/visualizations/models/105149_RF_expanded.joblib": {
+      "sha256": "c5d55af540f27f5c0b499d61133da7791dfbc12d7d1a8bdff5137730832fd5cb",
+      "bytes": 33324
+    },
+    "week 11/visualizations/models/105149_SARIMAX_cna.joblib": {
+      "sha256": "09af19fe6c1036986f594cb3f32e4608b39ac9cffe08a881d2f8a8ff954404a5",
+      "bytes": 150957
+    },
+    "week 11/visualizations/models/105149_SARIMAX_expanded.joblib": {
+      "sha256": "09af19fe6c1036986f594cb3f32e4608b39ac9cffe08a881d2f8a8ff954404a5",
+      "bytes": 150957
+    },
+    "week 11/visualizations/models/105250_ARX_cna.joblib": {
+      "sha256": "b4a2cae44360c95f0bd63337f0ba078a17bd00ef48b6c6e8447d442150f909bd",
+      "bytes": 1350
+    },
+    "week 11/visualizations/models/105250_ARX_expanded.joblib": {
+      "sha256": "b4a2cae44360c95f0bd63337f0ba078a17bd00ef48b6c6e8447d442150f909bd",
+      "bytes": 1350
+    },
+    "week 11/visualizations/models/105250_MLP_cna.joblib": {
+      "sha256": "177baaaa5414048f2ba8fca1437d4e626312d176cf6402743517dac8a60cc1a2",
+      "bytes": 40860
+    },
+    "week 11/visualizations/models/105250_MLP_expanded.joblib": {
+      "sha256": "b93c6c323373094f691e6e976c35835f6920a6825d669ba3f91c2775ae3ffa24",
+      "bytes": 8026
+    },
+    "week 11/visualizations/models/105250_RF_cna.joblib": {
+      "sha256": "2c03144a7fedf475c25ca5e0ec970211c6bd23f8340b92914a130af4f3ce2899",
+      "bytes": 97305
+    },
+    "week 11/visualizations/models/105250_RF_expanded.joblib": {
+      "sha256": "2c03144a7fedf475c25ca5e0ec970211c6bd23f8340b92914a130af4f3ce2899",
+      "bytes": 97305
+    },
+    "week 11/visualizations/models/105250_SARIMAX_cna.joblib": {
+      "sha256": "df14d3837d3e70ad5d5f4a67063a43d3a6b46f5f293159b75fe901e6053e34a1",
+      "bytes": 435178
+    },
+    "week 11/visualizations/models/105250_SARIMAX_expanded.joblib": {
+      "sha256": "df14d3837d3e70ad5d5f4a67063a43d3a6b46f5f293159b75fe901e6053e34a1",
+      "bytes": 435178
+    },
+    "week 11/visualizations/models/105379_ARX_cna.joblib": {
+      "sha256": "37aa7fa552f99e154237bd1dc831f84f147e3b2cba47647388871ff4963d9e84",
+      "bytes": 1453
+    },
+    "week 11/visualizations/models/105379_ARX_expanded.joblib": {
+      "sha256": "37aa7fa552f99e154237bd1dc831f84f147e3b2cba47647388871ff4963d9e84",
+      "bytes": 1453
+    },
+    "week 11/visualizations/models/105379_MLP_cna.joblib": {
+      "sha256": "8aceb87d7b3fc3fca8e817066d49053476cf5a24911fdcbd6a1cb1d720391996",
+      "bytes": 27327
+    },
+    "week 11/visualizations/models/105379_MLP_expanded.joblib": {
+      "sha256": "af751c547270f476fed0baacd17187b52798205a8a662a437465ec7a7752af6f",
+      "bytes": 11207
+    },
+    "week 11/visualizations/models/105379_RF_cna.joblib": {
+      "sha256": "1e6c964cdb7427fa01c3abfd84aa768c1555d596dba52fc6fdf889251a9e2c97",
+      "bytes": 32733
+    },
+    "week 11/visualizations/models/105379_RF_expanded.joblib": {
+      "sha256": "c138d63dba677576d9073d2606ee8e03e3ca96d1b057f1fd0639fec061d404dc",
+      "bytes": 100487
+    },
+    "week 11/visualizations/models/105379_SARIMAX_cna.joblib": {
+      "sha256": "b046df611d932dcd25bb4d13bcc4c13e34d184e209e5462374a83b7cfdadc450",
+      "bytes": 76173
+    },
+    "week 11/visualizations/models/105379_SARIMAX_expanded.joblib": {
+      "sha256": "b046df611d932dcd25bb4d13bcc4c13e34d184e209e5462374a83b7cfdadc450",
+      "bytes": 76173
+    },
+    "week 11/visualizations/models/105454_ARX_cna.joblib": {
+      "sha256": "af36e3880275a896c587c3db43ae389dd02e545b9b42d54f809866968d5dfca4",
+      "bytes": 1027
+    },
+    "week 11/visualizations/models/105454_ARX_expanded.joblib": {
+      "sha256": "402c558ccbaf671b924d28d24d0a3d67b90dac723990af1cc5e21db3b8777842",
+      "bytes": 1763
+    },
+    "week 11/visualizations/models/105454_MLP_cna.joblib": {
+      "sha256": "9aef4fd633280d81a7cc6be611a29c6aaee14b94e369cba77c6ffbf854aa7131",
+      "bytes": 36623
+    },
+    "week 11/visualizations/models/105454_MLP_expanded.joblib": {
+      "sha256": "0a717a8cd4ebb04dac3d2cd74cded479ed9942af6ff1edd9d7e8a5cc025ad899",
+      "bytes": 35709
+    },
+    "week 11/visualizations/models/105454_RF_cna.joblib": {
+      "sha256": "7919db7adb5024a4b3d8d3b2f8b8e328ed77debcf389444e4e83ad37587e50d2",
+      "bytes": 143281
+    },
+    "week 11/visualizations/models/105454_RF_expanded.joblib": {
+      "sha256": "d699c759bf174071757ace76c4a3dfb3d91bf80d78e6dd1bfd54f2b72228236e",
+      "bytes": 45258
+    },
+    "week 11/visualizations/models/105454_SARIMAX_cna.joblib": {
+      "sha256": "cf9bc6187066545fc7a8efd6f81bf48ea52360fc9fed016291da833e81bba2c3",
+      "bytes": 169788
+    },
+    "week 11/visualizations/models/105454_SARIMAX_expanded.joblib": {
+      "sha256": "cf9bc6187066545fc7a8efd6f81bf48ea52360fc9fed016291da833e81bba2c3",
+      "bytes": 169788
+    },
+    "week 11/visualizations/models/105578_ARX_cna.joblib": {
+      "sha256": "3eb55492973b280a40758f0394e184855edabdff54456ccdc80e08545509b9f8",
+      "bytes": 1452
+    },
+    "week 11/visualizations/models/105578_ARX_expanded.joblib": {
+      "sha256": "3eb55492973b280a40758f0394e184855edabdff54456ccdc80e08545509b9f8",
+      "bytes": 1452
+    },
+    "week 11/visualizations/models/105578_MLP_cna.joblib": {
+      "sha256": "1cae0e01d4dd02cab0c3f4253ac5a8603b856708e75e8786f115fb92e176dba8",
+      "bytes": 5969
+    },
+    "week 11/visualizations/models/105578_MLP_expanded.joblib": {
+      "sha256": "1cae0e01d4dd02cab0c3f4253ac5a8603b856708e75e8786f115fb92e176dba8",
+      "bytes": 5969
+    },
+    "week 11/visualizations/models/105578_RF_cna.joblib": {
+      "sha256": "3851516a5d5cdb6ccd3c773d41218ba49f02e6c10b24e12dd400f0823705a836",
+      "bytes": 127876
+    },
+    "week 11/visualizations/models/105578_RF_expanded.joblib": {
+      "sha256": "3851516a5d5cdb6ccd3c773d41218ba49f02e6c10b24e12dd400f0823705a836",
+      "bytes": 127876
+    },
+    "week 11/visualizations/models/105578_SARIMAX_cna.joblib": {
+      "sha256": "06c3204dc55036a4ab923dc3b7a1973b9339552e517b69d49aa169e92a4b6925",
+      "bytes": 400106
+    },
+    "week 11/visualizations/models/105578_SARIMAX_expanded.joblib": {
+      "sha256": "06c3204dc55036a4ab923dc3b7a1973b9339552e517b69d49aa169e92a4b6925",
+      "bytes": 400106
+    },
+    "week 11/visualizations/models/105631_ARX_cna.joblib": {
+      "sha256": "888b27c46f87668e0a3ceb0b36ff8ac22b814a7f2aa4f637328434acabf1f672",
+      "bytes": 1318
+    },
+    "week 11/visualizations/models/105631_ARX_expanded.joblib": {
+      "sha256": "888b27c46f87668e0a3ceb0b36ff8ac22b814a7f2aa4f637328434acabf1f672",
+      "bytes": 1318
+    },
+    "week 11/visualizations/models/105631_MLP_cna.joblib": {
+      "sha256": "859c4ebb5c85eacb8824e776b3f294a34b8e023eae4159878d383369ce90c0f5",
+      "bytes": 28263
+    },
+    "week 11/visualizations/models/105631_MLP_expanded.joblib": {
+      "sha256": "859c4ebb5c85eacb8824e776b3f294a34b8e023eae4159878d383369ce90c0f5",
+      "bytes": 28263
+    },
+    "week 11/visualizations/models/105631_RF_cna.joblib": {
+      "sha256": "75a31a8769085bb610b18c822191c781a60fc76d75e2b7421d15d3fce58d1acc",
+      "bytes": 95074
+    },
+    "week 11/visualizations/models/105631_RF_expanded.joblib": {
+      "sha256": "75a31a8769085bb610b18c822191c781a60fc76d75e2b7421d15d3fce58d1acc",
+      "bytes": 95074
+    },
+    "week 11/visualizations/models/105631_SARIMAX_cna.joblib": {
+      "sha256": "caa5070f7d504e2e83c3be788d13c99fdcaed75ef6c69133ac1eb7023f47319b",
+      "bytes": 176418
+    },
+    "week 11/visualizations/models/105631_SARIMAX_expanded.joblib": {
+      "sha256": "caa5070f7d504e2e83c3be788d13c99fdcaed75ef6c69133ac1eb7023f47319b",
+      "bytes": 176418
+    },
+    "week 11/visualizations/models/105634_ARX_cna.joblib": {
+      "sha256": "c9291668bae90b3f3e4700ad7dbf1f7001cec56c761f48eb9128475fef4f3b63",
+      "bytes": 962
+    },
+    "week 11/visualizations/models/105634_ARX_expanded.joblib": {
+      "sha256": "e227c1c8dd46d29ad219f1c431f8f338a56c7a030e1f0ce64b6c22bcccc5a860",
+      "bytes": 943
+    },
+    "week 11/visualizations/models/105634_MLP_cna.joblib": {
+      "sha256": "a6621e257e0012b909b8a745084137373fbbeb1d348edee28460ccc58c72b1c0",
+      "bytes": 8718
+    },
+    "week 11/visualizations/models/105634_MLP_expanded.joblib": {
+      "sha256": "f3e5fe7a797ef44d6a1f9469e0c8455d3994e40043aeecbc82d58f6c1226b864",
+      "bytes": 12389
+    },
+    "week 11/visualizations/models/105634_RF_cna.joblib": {
+      "sha256": "7918b43ff81275d72829261f6a6b9fa8ead04ade765f74dee3febc6991cb54de",
+      "bytes": 43171
+    },
+    "week 11/visualizations/models/105634_RF_expanded.joblib": {
+      "sha256": "7918b43ff81275d72829261f6a6b9fa8ead04ade765f74dee3febc6991cb54de",
+      "bytes": 43171
+    },
+    "week 11/visualizations/models/105634_SARIMAX_cna.joblib": {
+      "sha256": "ba0f1ab85c0632b269be3d2412f76f392873db299e7b59743f164930156e9097",
+      "bytes": 344979
+    },
+    "week 11/visualizations/models/105634_SARIMAX_expanded.joblib": {
+      "sha256": "ba0f1ab85c0632b269be3d2412f76f392873db299e7b59743f164930156e9097",
+      "bytes": 344979
+    },
+    "week 11/visualizations/models/105666_ARX_cna.joblib": {
+      "sha256": "73ce913caf8541c6a177a1c41e4ffc0b4fd50d1b20991544b4668d81185c7701",
+      "bytes": 1021
+    },
+    "week 11/visualizations/models/105666_ARX_expanded.joblib": {
+      "sha256": "a137ebb51fa2989386fa59b3688b8ccaa729addcd43de3865fb782f267e07a24",
+      "bytes": 1749
+    },
+    "week 11/visualizations/models/105666_MLP_cna.joblib": {
+      "sha256": "1d473bd5653469c2b08a715ffb6764bb7b7ba8fbf88c0e1e29b8ee471daaca7b",
+      "bytes": 15249
+    },
+    "week 11/visualizations/models/105666_MLP_expanded.joblib": {
+      "sha256": "e741fa6a29648ad9ba077e4bcd5b5904a4e7201d821496f9bb9fd565127821ed",
+      "bytes": 41848
+    },
+    "week 11/visualizations/models/105666_RF_cna.joblib": {
+      "sha256": "775097bd74d86fafbd6cffb7e8af50b5ee78d71543d66597401ee9adecb9c076",
+      "bytes": 132815
+    },
+    "week 11/visualizations/models/105666_RF_expanded.joblib": {
+      "sha256": "a0095405f967d056d4f83ed82e598a6c0aa918311549c75f7a6c9d57f99342b9",
+      "bytes": 143771
+    },
+    "week 11/visualizations/models/105666_SARIMAX_cna.joblib": {
+      "sha256": "c965c96ffcb8a12257a6da0e683e685d4238cebd7366698ad98b061e06d59580",
+      "bytes": 343282
+    },
+    "week 11/visualizations/models/105666_SARIMAX_expanded.joblib": {
+      "sha256": "160ba140b8fd93ad1e912744460008d78ac7ba82342cecba884f987774a692fb",
+      "bytes": 543472
+    },
+    "week 11/visualizations/models/105855_ARX_cna.joblib": {
+      "sha256": "467ba88457346ac9768be641662f3cd74d7c643669d5e1f5ec616ce61cc92e6f",
+      "bytes": 774
+    },
+    "week 11/visualizations/models/105855_ARX_expanded.joblib": {
+      "sha256": "79c3b208be0a5499e3294959e89f2b3d67f1094753cdef54333f3ab62762452e",
+      "bytes": 929
+    },
+    "week 11/visualizations/models/105855_MLP_cna.joblib": {
+      "sha256": "f2c2ad47afca7c243de1fab59ceb7d20f5b031b049a806a6db8242215e94e2eb",
+      "bytes": 36479
+    },
+    "week 11/visualizations/models/105855_MLP_expanded.joblib": {
+      "sha256": "731f6a87114ae63695da7cb5d936d84d574de734f2118c83cea9e2fede3d0e80",
+      "bytes": 41561
+    },
+    "week 11/visualizations/models/105855_RF_cna.joblib": {
+      "sha256": "136479a25beee273f2ee8aadd0d73b8bf7a9f48038d9d6288fb6df260fbaf1f4",
+      "bytes": 36196
+    },
+    "week 11/visualizations/models/105855_RF_expanded.joblib": {
+      "sha256": "136479a25beee273f2ee8aadd0d73b8bf7a9f48038d9d6288fb6df260fbaf1f4",
+      "bytes": 36196
+    },
+    "week 11/visualizations/models/105855_SARIMAX_cna.joblib": {
+      "sha256": "0803ee970ace22dee702bc10bd575db19dda2b87efb055f49f652cd7bc83eb30",
+      "bytes": 129609
+    },
+    "week 11/visualizations/models/105855_SARIMAX_expanded.joblib": {
+      "sha256": "0803ee970ace22dee702bc10bd575db19dda2b87efb055f49f652cd7bc83eb30",
+      "bytes": 129609
+    },
+    "week 11/visualizations/models/105875_ARX_cna.joblib": {
+      "sha256": "e702729e7267da8943fdabd6d48a6ed912770ac083ca5b32f2ca483ee57fddc0",
+      "bytes": 1476
+    },
+    "week 11/visualizations/models/105875_ARX_expanded.joblib": {
+      "sha256": "e702729e7267da8943fdabd6d48a6ed912770ac083ca5b32f2ca483ee57fddc0",
+      "bytes": 1476
+    },
+    "week 11/visualizations/models/105875_MLP_cna.joblib": {
+      "sha256": "c55cf334cca174cb041832f1f8000163b13e2737662bcf0ad39d2e2c0059b797",
+      "bytes": 37199
+    },
+    "week 11/visualizations/models/105875_MLP_expanded.joblib": {
+      "sha256": "c55cf334cca174cb041832f1f8000163b13e2737662bcf0ad39d2e2c0059b797",
+      "bytes": 37199
+    },
+    "week 11/visualizations/models/105875_RF_cna.joblib": {
+      "sha256": "ce5d8c1262b1acb03ddad2d13fa8f76bdcbb79c5a9a3882f114697d56f4a3798",
+      "bytes": 44548
+    },
+    "week 11/visualizations/models/105875_RF_expanded.joblib": {
+      "sha256": "ce5d8c1262b1acb03ddad2d13fa8f76bdcbb79c5a9a3882f114697d56f4a3798",
+      "bytes": 44548
+    },
+    "week 11/visualizations/models/105875_SARIMAX_cna.joblib": {
+      "sha256": "cc0fdcca6c1d5c1bef980c53cfeabdac947fb1b67485598d767def6ec716f9a3",
+      "bytes": 401110
+    },
+    "week 11/visualizations/models/105875_SARIMAX_expanded.joblib": {
+      "sha256": "cc0fdcca6c1d5c1bef980c53cfeabdac947fb1b67485598d767def6ec716f9a3",
+      "bytes": 401110
+    },
+    "week 11/visualizations/models/105886_ARX_cna.joblib": {
+      "sha256": "41bae23431bccb8a064f089a71b0a34717804c193a6245bbf705b4c1e5a04bce",
+      "bytes": 761
+    },
+    "week 11/visualizations/models/105886_ARX_expanded.joblib": {
+      "sha256": "4917abbe8d048a3780678338c3f44e540f6763fbf1fc13c08ce0e332037616a8",
+      "bytes": 920
+    },
+    "week 11/visualizations/models/105886_MLP_cna.joblib": {
+      "sha256": "7b633feebc2b303345d73516114fa074932bf1786aaf8bb80724c32ecea8a91f",
+      "bytes": 6691
+    },
+    "week 11/visualizations/models/105886_MLP_expanded.joblib": {
+      "sha256": "7b633feebc2b303345d73516114fa074932bf1786aaf8bb80724c32ecea8a91f",
+      "bytes": 6691
+    },
+    "week 11/visualizations/models/105886_RF_cna.joblib": {
+      "sha256": "5a986a268bd965a33e7cc4889244b95a4201e613936823e62d88a2f832a9b12f",
+      "bytes": 93776
+    },
+    "week 11/visualizations/models/105886_RF_expanded.joblib": {
+      "sha256": "5a986a268bd965a33e7cc4889244b95a4201e613936823e62d88a2f832a9b12f",
+      "bytes": 93776
+    },
+    "week 11/visualizations/models/105886_SARIMAX_cna.joblib": {
+      "sha256": "fe390ad64742c25edbaf2335b9c358017891b40e2e646d93d4187836b1b805fa",
+      "bytes": 343851
+    },
+    "week 11/visualizations/models/105886_SARIMAX_expanded.joblib": {
+      "sha256": "30d924d291d2de09f8e26a3597193d8b332a606d5a5f804e36efe7c2ff33742c",
+      "bytes": 303866
+    },
+    "week 11/visualizations/models/105937_ARX_cna.joblib": {
+      "sha256": "dac0caad1c37b1739eb0f69ba3bcc06798ab0d86da908bb3a24d9079de572258",
+      "bytes": 1032
+    },
+    "week 11/visualizations/models/105937_ARX_expanded.joblib": {
+      "sha256": "2f080bee5c168f325243b376347f7faa60d132685a897287d50c97ef834a1838",
+      "bytes": 1469
+    },
+    "week 11/visualizations/models/105937_MLP_cna.joblib": {
+      "sha256": "9ccd341ca537eeadd3a4e681cc39386a2545b26d5f5a896889ad0cb509977f7c",
+      "bytes": 27323
+    },
+    "week 11/visualizations/models/105937_MLP_expanded.joblib": {
+      "sha256": "6216daec18a47ce61ac50c2382d8213c31210dc508ae3bf65d01e57b132b50bc",
+      "bytes": 15387
+    },
+    "week 11/visualizations/models/105937_RF_cna.joblib": {
+      "sha256": "c28fbc2ae1170dcce1292c685ef7ef0788ccafe0a6b6484bb9810853dff113f3",
+      "bytes": 97972
+    },
+    "week 11/visualizations/models/105937_RF_expanded.joblib": {
+      "sha256": "c28fbc2ae1170dcce1292c685ef7ef0788ccafe0a6b6484bb9810853dff113f3",
+      "bytes": 97972
+    },
+    "week 11/visualizations/models/105937_SARIMAX_cna.joblib": {
+      "sha256": "895b64873968169d2591d021714e5acc31edc85fc61b9d87cb2b4c98dd1d8fb7",
+      "bytes": 203069
+    },
+    "week 11/visualizations/models/105937_SARIMAX_expanded.joblib": {
+      "sha256": "ab1971e6f572d705426ea4486ee75a3888e58f0d387b9a4e73e027c2b60ab88d",
+      "bytes": 132679
+    },
+    "week 11/visualizations/models/106055_ARX_cna.joblib": {
+      "sha256": "3ecfab065fceae6f7ec312a5c66a098bc686702cb13d496a88e1bd267d8f9d73",
+      "bytes": 1283
+    },
+    "week 11/visualizations/models/106055_ARX_expanded.joblib": {
+      "sha256": "6faea9b27b39d9e6df58a883be2942d411e3e4000237b65cb3f7885da15c86d5",
+      "bytes": 942
+    },
+    "week 11/visualizations/models/106055_MLP_cna.joblib": {
+      "sha256": "9cc2b9fad20af531dc459f6394649b1c1a8761a47861578845fcd4db235578b2",
+      "bytes": 37467
+    },
+    "week 11/visualizations/models/106055_MLP_expanded.joblib": {
+      "sha256": "21b38b7f8d9cbd199f440069231f851ab2f14ba52579b42deb425e5c300b2b21",
+      "bytes": 41250
+    },
+    "week 11/visualizations/models/106055_RF_cna.joblib": {
+      "sha256": "257cea3e08a958f06520ee2b7fecd6d151944b47ac28030d2627f1fb0f261837",
+      "bytes": 99048
+    },
+    "week 11/visualizations/models/106055_RF_expanded.joblib": {
+      "sha256": "90b7a649950aff22186a7df67784c371c4b498b5e76a5018b7a363409650045f",
+      "bytes": 98573
+    },
+    "week 11/visualizations/models/106055_SARIMAX_cna.joblib": {
+      "sha256": "c969c4c7f6110d62e4f132edc7997f1748c72e82d02c567963eb6271d4d8dca1",
+      "bytes": 306479
+    },
+    "week 11/visualizations/models/106055_SARIMAX_expanded.joblib": {
+      "sha256": "e07604d355936a6c577ae49fafa7c7822e3b76e96afc7152f520d1ea1d2aa43d",
+      "bytes": 349816
+    },
+    "week 11/visualizations/models/106093_ARX_cna.joblib": {
+      "sha256": "ad178c872b889005b01afebb129035121e0c4789db2b259288c63f13eb2e6368",
+      "bytes": 965
+    },
+    "week 11/visualizations/models/106093_ARX_expanded.joblib": {
+      "sha256": "ad178c872b889005b01afebb129035121e0c4789db2b259288c63f13eb2e6368",
+      "bytes": 965
+    },
+    "week 11/visualizations/models/106093_MLP_cna.joblib": {
+      "sha256": "0e1fd6547f9274fb90e4dcf1749798c4860ceb8088420e6fcfc77e4189417f93",
+      "bytes": 27667
+    },
+    "week 11/visualizations/models/106093_MLP_expanded.joblib": {
+      "sha256": "1b34871346bceabbe7898815c25bf69f0c42f72e2cde385fb539e369643f8549",
+      "bytes": 8514
+    },
+    "week 11/visualizations/models/106093_RF_cna.joblib": {
+      "sha256": "32c506b4d7a72c4f013da6ed8a0cc7062f1a3b829e7327fb66d6aa6a5ac9c46b",
+      "bytes": 98527
+    },
+    "week 11/visualizations/models/106093_RF_expanded.joblib": {
+      "sha256": "32c506b4d7a72c4f013da6ed8a0cc7062f1a3b829e7327fb66d6aa6a5ac9c46b",
+      "bytes": 98527
+    },
+    "week 11/visualizations/models/106093_SARIMAX_cna.joblib": {
+      "sha256": "abd3046de017b52c14047f4a17487563395f3b6e82412ca2d4192a1455472c9d",
+      "bytes": 277609
+    },
+    "week 11/visualizations/models/106093_SARIMAX_expanded.joblib": {
+      "sha256": "abd3046de017b52c14047f4a17487563395f3b6e82412ca2d4192a1455472c9d",
+      "bytes": 277609
+    },
+    "week 11/visualizations/models/106113_ARX_cna.joblib": {
+      "sha256": "9940d24a2b99f9d488961e0797794c5b26dd39facf548247f278a3676656bfef",
+      "bytes": 767
+    },
+    "week 11/visualizations/models/106113_ARX_expanded.joblib": {
+      "sha256": "9940d24a2b99f9d488961e0797794c5b26dd39facf548247f278a3676656bfef",
+      "bytes": 767
+    },
+    "week 11/visualizations/models/106113_MLP_cna.joblib": {
+      "sha256": "21f7101ff1a1709be4653dcea293283f2e85b79e0f5ed0bd9e027efff1c68e9d",
+      "bytes": 6668
+    },
+    "week 11/visualizations/models/106113_MLP_expanded.joblib": {
+      "sha256": "21f7101ff1a1709be4653dcea293283f2e85b79e0f5ed0bd9e027efff1c68e9d",
+      "bytes": 6668
+    },
+    "week 11/visualizations/models/106113_RF_cna.joblib": {
+      "sha256": "ec4b09ee38ad6a5e1b84802917f3cc1bf2434ec27fec50ea6a1f91f9bc4e4c5a",
+      "bytes": 41409
+    },
+    "week 11/visualizations/models/106113_RF_expanded.joblib": {
+      "sha256": "ec4b09ee38ad6a5e1b84802917f3cc1bf2434ec27fec50ea6a1f91f9bc4e4c5a",
+      "bytes": 41409
+    },
+    "week 11/visualizations/models/106113_SARIMAX_cna.joblib": {
+      "sha256": "2be0aaac9f3adf4c67bacb253c8dfac0a806b0d9e7578eab5f1e4ac67748ddb3",
+      "bytes": 118357
+    },
+    "week 11/visualizations/models/106113_SARIMAX_expanded.joblib": {
+      "sha256": "2be0aaac9f3adf4c67bacb253c8dfac0a806b0d9e7578eab5f1e4ac67748ddb3",
+      "bytes": 118357
+    },
+    "week 11/visualizations/predictions/prediction_intervals.csv": {
+      "sha256": "a237ac0bed9c68b02ae9b8fac63ec8d6bbe31c33e606cde59669cf885fc32f2b",
+      "bytes": 10735451
+    },
+    "week 11/visualizations/predictions/q4_daily_predictions.csv": {
+      "sha256": "58c252e73cfe88b7ded69fcf582c7f120025d64fb6ea9b61847aff535b193996",
+      "bytes": 9059197
+    },
+    "week 11/visualizations/selection/105149_candidates.json": {
+      "sha256": "e7f4b066b10694c082cefa9d07fc43a5d2b4207b6d976f400162e20b14ab1f1d",
+      "bytes": 106047
+    },
+    "week 11/visualizations/selection/105149_selected.json": {
+      "sha256": "7e26a3aefca4874ea28c997338771b2d29c82d4c4c4303792eab02c57d6ce1a4",
+      "bytes": 6156
+    },
+    "week 11/visualizations/selection/105149_training_feature_scores.csv": {
+      "sha256": "737360be6bc8f5084789efbcb563f41f12baa955e3c729b2aeace2177bf2c801",
+      "bytes": 20107
+    },
+    "week 11/visualizations/selection/105250_candidates.json": {
+      "sha256": "7e2328f76a46160473e233ce3848eb6c4fdece5b5090e58f7e3bace9b1c44e99",
+      "bytes": 107967
+    },
+    "week 11/visualizations/selection/105250_selected.json": {
+      "sha256": "5b4c7b2447030f1d14bfce6ae0e4d850f0a0e8ff5932d2a70d144f4a6274b141",
+      "bytes": 7259
+    },
+    "week 11/visualizations/selection/105250_training_feature_scores.csv": {
+      "sha256": "82e73fd526779048f801f07f7a169ecd1a5d770de662ae64b306057dcedf3812",
+      "bytes": 20065
+    },
+    "week 11/visualizations/selection/105379_candidates.json": {
+      "sha256": "ea5b149faa054e87806bd2114731b7a1f3e9d4b23d5350441d5d66069b0a8a5d",
+      "bytes": 107247
+    },
+    "week 11/visualizations/selection/105379_selected.json": {
+      "sha256": "bda5820b4e02e9e2b43abc8328d8215a8c68641e9932d5fc5b711b1593d3082e",
+      "bytes": 7224
+    },
+    "week 11/visualizations/selection/105379_training_feature_scores.csv": {
+      "sha256": "8596d935e9c5647b32aac4601516274fd514c8bd6900bb798f016581b165a414",
+      "bytes": 20338
+    },
+    "week 11/visualizations/selection/105454_candidates.json": {
+      "sha256": "57021da679d8927f34f080da7cc00fe184a28a22d0672e0c3e9e136e9ab9368e",
+      "bytes": 107201
+    },
+    "week 11/visualizations/selection/105454_selected.json": {
+      "sha256": "a4d6ab77d3ebfca663b4344ba5b8c38da0b823c88ee1851a1ae60b3a064b47e0",
+      "bytes": 7314
+    },
+    "week 11/visualizations/selection/105454_training_feature_scores.csv": {
+      "sha256": "464aea2e43c4250f7a4af07c38f104b27258580ffc57bda60669c755eb5191f3",
+      "bytes": 20650
+    },
+    "week 11/visualizations/selection/105578_candidates.json": {
+      "sha256": "f8546d8207fa4d37bce5e4d4a9be33e7f5050350be59252628bbef8baabcb421",
+      "bytes": 107208
+    },
+    "week 11/visualizations/selection/105578_selected.json": {
+      "sha256": "fe06f9ea2702ab446eb209a695489aa1a2502f38f87121bf343f56c4caee202e",
+      "bytes": 7342
+    },
+    "week 11/visualizations/selection/105578_training_feature_scores.csv": {
+      "sha256": "1b8b7bebbd78c2644cd514ee2ebe2b7178306eb9ed11e774436f327ae49d1e6e",
+      "bytes": 20182
+    },
+    "week 11/visualizations/selection/105631_candidates.json": {
+      "sha256": "fffb9450d354036b33d1b0ac2f13a393781aceb4f4e9ebb31cf8f2761d13b49e",
+      "bytes": 108013
+    },
+    "week 11/visualizations/selection/105631_selected.json": {
+      "sha256": "bdcc4071e599e75f7f0fc90e7038f8ec9e155b023235d3607552d18086ce3586",
+      "bytes": 6566
+    },
+    "week 11/visualizations/selection/105631_training_feature_scores.csv": {
+      "sha256": "9fb2a5d03e2ee8800234809caec32c04a0395bd82349575492b242990d1ebdc1",
+      "bytes": 21219
+    },
+    "week 11/visualizations/selection/105634_candidates.json": {
+      "sha256": "93b377b32e066540fd56a3bc5e1f148e60c2fb77b4f9ed582ce7685ef53349fc",
+      "bytes": 106974
+    },
+    "week 11/visualizations/selection/105634_selected.json": {
+      "sha256": "e57b6106719c647bb8ed0ca4aabc190ba36ad3d893f4e9846769a69423ecb8bb",
+      "bytes": 6337
+    },
+    "week 11/visualizations/selection/105634_training_feature_scores.csv": {
+      "sha256": "0f60af244310150daa187f85a56b0ce35531b306d222ea6b633d18b221de956c",
+      "bytes": 20502
+    },
+    "week 11/visualizations/selection/105666_candidates.json": {
+      "sha256": "0e69f0dd762461cb0a124fc04e226e61b53712b96b0d414e00f6ed9d85fe9991",
+      "bytes": 107599
+    },
+    "week 11/visualizations/selection/105666_selected.json": {
+      "sha256": "1c922f50c612492438dbe37b085fdd11311afec902ddc894f9a4892a4c9a2cd5",
+      "bytes": 8124
+    },
+    "week 11/visualizations/selection/105666_training_feature_scores.csv": {
+      "sha256": "e1fd10271d46c91a71747cb19dc3aa61f006b67c60a58c88636048bb6db9c845",
+      "bytes": 20402
+    },
+    "week 11/visualizations/selection/105855_candidates.json": {
+      "sha256": "d662bb2aac4122513a3284d4f1d21cae49de270a52311cd8b22213865236e0ce",
+      "bytes": 107533
+    },
+    "week 11/visualizations/selection/105855_selected.json": {
+      "sha256": "30d7432043040cde054399bb8a12701221cb4a04586fbace8563ca4d05c412f9",
+      "bytes": 6581
+    },
+    "week 11/visualizations/selection/105855_training_feature_scores.csv": {
+      "sha256": "f955376daaf5a5534ecaf3ab3b1b249f338230caa90b62b1f059b29b9eb70ec7",
+      "bytes": 20595
+    },
+    "week 11/visualizations/selection/105875_candidates.json": {
+      "sha256": "f9bee5f8223cc12604766731bf063ed0f8abb4e12399e3d59d5e269421162997",
+      "bytes": 108076
+    },
+    "week 11/visualizations/selection/105875_selected.json": {
+      "sha256": "64bee428501ef7f615df6edf2006fa1aeac97f676ae0b71d244c962863e8ff69",
+      "bytes": 7956
+    },
+    "week 11/visualizations/selection/105875_training_feature_scores.csv": {
+      "sha256": "46ebfa06dfd9b8fe2c15eef8e58d352c434f72f9ae8dfbd5b3d2bfbe910f84da",
+      "bytes": 19855
+    },
+    "week 11/visualizations/selection/105886_candidates.json": {
+      "sha256": "b1bab013471313f728ed4261768c22c4793b64545705b8e8e0df5f7e1b5ca965",
+      "bytes": 107719
+    },
+    "week 11/visualizations/selection/105886_selected.json": {
+      "sha256": "e20be9933d2c86c8254ed2dea45e332370a8b24dcc270aec77207c3b540a23b4",
+      "bytes": 5824
+    },
+    "week 11/visualizations/selection/105886_training_feature_scores.csv": {
+      "sha256": "6e40e0f536c772199d7c812f3f5b23572fed8c3ebad4fb10d99b3bd2f65a841b",
+      "bytes": 19482
+    },
+    "week 11/visualizations/selection/105937_candidates.json": {
+      "sha256": "09fa2b343418ca60afea17626882fd81ac715df0e6d9c325aa6ee1371ed67978",
+      "bytes": 107867
+    },
+    "week 11/visualizations/selection/105937_selected.json": {
+      "sha256": "ca1f4b32984c2fac9e0aad7fc9f45cf328acea4dd56612297775f8a6256923a5",
+      "bytes": 7214
+    },
+    "week 11/visualizations/selection/105937_training_feature_scores.csv": {
+      "sha256": "9d48736d6cac6b04ca5fa18a0f48cb2a7f759ae0d2c30779c880a71114c76d8b",
+      "bytes": 20534
+    },
+    "week 11/visualizations/selection/106055_candidates.json": {
+      "sha256": "dab1cc0d6207c5c86b55ce840521f31f1d8ba91a88a4d82dcce6a1574b149955",
+      "bytes": 106963
+    },
+    "week 11/visualizations/selection/106055_selected.json": {
+      "sha256": "013a04778ab3a5abd0de9e721af2e70cf2e6b267d6caae4d1d7c02de4d63d1f1",
+      "bytes": 7616
+    },
+    "week 11/visualizations/selection/106055_training_feature_scores.csv": {
+      "sha256": "5b539131feb318667588f7f87241a9218cceb17c79bedc04b406e36c8722484a",
+      "bytes": 19895
+    },
+    "week 11/visualizations/selection/106093_candidates.json": {
+      "sha256": "87e14bf0f5eb525c46bb7a0e436f3ce09a7a66be6d4eb3c06dd8cc1a92c5ef88",
+      "bytes": 107283
+    },
+    "week 11/visualizations/selection/106093_selected.json": {
+      "sha256": "0d53c7624511cf725e112a960b24dedd00dd753fa770f1c39b9b602acbbd52b4",
+      "bytes": 6642
+    },
+    "week 11/visualizations/selection/106093_training_feature_scores.csv": {
+      "sha256": "600d17121fc16bf2aa8851b2641956ff66c31e4a18949c956565f7b8898f70cf",
+      "bytes": 20265
+    },
+    "week 11/visualizations/selection/106113_candidates.json": {
+      "sha256": "d9f8a30a4f86176fa3f56e39c72a79c2347e98c0b70905c015574ae2997864a6",
+      "bytes": 107512
+    },
+    "week 11/visualizations/selection/106113_selected.json": {
+      "sha256": "1ca151b9f363a925817f853962e2faf75904daa8180d356ed412bf45acc74488",
+      "bytes": 5838
+    },
+    "week 11/visualizations/selection/106113_training_feature_scores.csv": {
+      "sha256": "ddb30011c7872a6a9dec49a89482e1cb5f88ad9847df84104a7cb98d6094e44f",
+      "bytes": 18988
+    },
+    "week 11/visualizations/selection/selected_model_summary.csv": {
+      "sha256": "20466ddd714c0788bdfd4e7b04d1bd765b802fe4af007a98c0d66616cb89f54e",
+      "bytes": 29069
+    },
+    "week 11/visualizations/selection/selected_models.json": {
+      "sha256": "efe3ef2108387c2416943a6c69f26552c8ee7082e58a1bfff2b6f4666a79b3e4",
+      "bytes": 103965
+    },
+    "week 12/README.md": {
+      "sha256": "c938bf4b7faa290e7d3b6d2d5e5ec3ea6380c3e1cde3609c03ce86327bdc66b6",
+      "bytes": 938
+    },
+    "week 12/code/README.md": {
+      "sha256": "91c24a2702425afe532e9e03285d39ad5391172cac776e3a67c827df9f4a3af7",
+      "bytes": 4239
+    },
+    "week 12/code/build_week12_reports.py": {
+      "sha256": "45be6437fbbebdecfe449603c74ed0e3de7fc25910f89bfde310e8989d1ee1cb",
+      "bytes": 39648
+    },
+    "week 12/code/config/week12_config.json": {
+      "sha256": "fc55a60e73794c679a0167259e130cc434a6e2ccf7a3115d8b7244ff3f8f2013",
+      "bytes": 1506
+    },
+    "week 12/code/export_week12_pdf.cjs": {
+      "sha256": "061c4adbf83330be415218e0b07e5dbfa67aff4ae58728e74488077d9df985d0",
+      "bytes": 1978
+    },
+    "week 12/code/layout_support.py": {
+      "sha256": "65722b198de688b5e67df6d7cc7db34086e27cb7931b514a13f7a4ae944a3816",
+      "bytes": 1902
+    },
+    "week 12/code/package_week12.py": {
+      "sha256": "57f556d79e403bd9fbb06d3eef9262f9b217e6fe89ac4bd5fe0a852b35a2285d",
+      "bytes": 8550
+    },
+    "week 12/code/requirements-week12.txt": {
+      "sha256": "b1f14e677cecd6bb8ef1dd7ef822b88c516919f624ba929498f5c5d4b46b81db",
+      "bytes": 178
+    },
+    "week 12/code/run_week12.py": {
+      "sha256": "61ccace47b3702754e26539fd1c64734d0c040a88c04a40bf5b225309390868b",
+      "bytes": 19101
+    },
+    "week 12/code/validate_week12.py": {
+      "sha256": "b9961eb814864f01a8f8339e0ddf75644912dcc8512a53821112be6fcca7ff6c",
+      "bytes": 23515
+    },
+    "week 12/code/verify_week12_delivery.py": {
+      "sha256": "b9492203657b3e1d83dfcf28015db786e1ebd4f59e325f5b406208fe54ee826a",
+      "bytes": 2861
+    },
+    "week 12/code/week12_core.py": {
+      "sha256": "80d681edb08f15cbb58083e3748d56f90189687900ec3d9bdc3e81a440b87b62",
+      "bytes": 4485
+    },
+    "week 12/code/week12_plots.py": {
+      "sha256": "1b5a1085c09e13046be69b879dd8073761a053ccd21bc69da6f016ee161accd4",
+      "bytes": 17550
+    },
+    "week 12/documents/README.md": {
+      "sha256": "92508ec06dd6d23265a9e178bb2bb5b7f04919830d21ce3cf8ad83e067c7a9ad",
+      "bytes": 856
+    },
+    "week 12/documents/meeting_notes.txt": {
+      "sha256": "c3b9982a7aecd1d2b29bd9d8093efa7ef4585c95eabf019585abee8a6d48af26",
+      "bytes": 8940
+    },
+    "week 12/documents/review_feedback.txt": {
+      "sha256": "ca154eabc381555e9a26db77a936534a43d638c514996892fd3d7f04b39a039f",
+      "bytes": 6403
+    },
+    "week 12/documents/week12_appendix.html": {
+      "sha256": "76fc1da5ea4bf62ffa0d038634ae6409cfac16e96dde5c5db8b4e6e92611fbe0",
+      "bytes": 8239260
+    },
+    "week 12/documents/week12_appendix.md": {
+      "sha256": "3ac6601954d45a763a48faa30fdf89839060843bd4853c06c06a5af2d679e231",
+      "bytes": 53370
+    },
+    "week 12/documents/week12_code_walkthrough.md": {
+      "sha256": "8a22f6b4c055aa95556fde4790c0c805aa7c7bbe6212dfaa7c9120a598cbea5b",
+      "bytes": 2444
+    },
+    "week 12/documents/week12_main_report.html": {
+      "sha256": "9f735338338c9d8e8dcd46eb2f4596fea0f6860aa1ce6be296aff53040000cd5",
+      "bytes": 2833707
+    },
+    "week 12/documents/week12_main_report.md": {
+      "sha256": "0937790fbc5962f88b60777a04ad1c35232d3afc957a9cd27379328bf083698d",
+      "bytes": 18230
+    },
+    "week 12/documents/week12_main_report.pdf": {
+      "sha256": "9e4adfc3ce9a347f885433e0f62047f8bc03b7f1574bf22a0f16140b244a9fe0",
+      "bytes": 2073624
+    },
+    "week 12/documents/week12_technical_report.md": {
+      "sha256": "3b8258a309e0a799fa4169f89e332bb49c00fadc7533ffc1ccd2a5f97f1f8d67",
+      "bytes": 6101
+    },
+    "week 12/visualizations/README.md": {
+      "sha256": "426dcaac6c3c96c5f4272db975c28468411b93c1145545fe6c155a8f9d4be94c",
+      "bytes": 854
+    },
+    "week 12/visualizations/audit/interval_evaluation.json": {
+      "sha256": "5412136620beb447935b6344548ecaef42763d9209ae019c584302e3dc3b8ad0",
+      "bytes": 225
+    },
+    "week 12/visualizations/audit/layout_polish_checks.json": {
+      "sha256": "fac1166a6b1c0107263528e6c5359ae4c67bd6b03b47832c3f8922fe7fb87d7e",
+      "bytes": 17647
+    },
+    "week 12/visualizations/audit/local_development_replay.csv": {
+      "sha256": "47998240adcacc6dd3bfb24346f1ad79d88d73905a47bb3dfb0864a616e6c9ec",
+      "bytes": 778
+    },
+    "week 12/visualizations/audit/local_q4_replay.csv": {
+      "sha256": "a692113fea87e552a52b7f3458bee3ff88ca3245b12c4c5bb901a0c93967c78c",
+      "bytes": 534
+    },
+    "week 12/visualizations/audit/path_traces.json": {
+      "sha256": "d81ff952ae47f4d0af5decf58942b7335c8c4c6fdcd8b5e967f906a60472c8d7",
+      "bytes": 53423
+    },
+    "week 12/visualizations/audit/pdf_export.json": {
+      "sha256": "304305dc6609b5aac1e7e3a15607a6481e9d8f9b5ef9b9018dd7130fb2c1cc56",
+      "bytes": 370
+    },
+    "week 12/visualizations/audit/point_setup_frozen.json": {
+      "sha256": "7944d7899f631808c5f166a74eb8b48b94c7b5ed2adc145a7867c0184cb41a9c",
+      "bytes": 3588
+    },
+    "week 12/visualizations/audit/prepare_complete.json": {
+      "sha256": "240ba73f02b512b1e9370eb96c805f2aec0f4f832687d0db87594e36b4075a24",
+      "bytes": 315
+    },
+    "week 12/visualizations/audit/protocol.json": {
+      "sha256": "0fb2a944da197158c1ffd77484b7fb78b84473f8fa3fecce6f9a01b712ac7f60",
+      "bytes": 40097
+    },
+    "week 12/visualizations/audit/q4_evaluation.json": {
+      "sha256": "f8f4edc12387f8e285129ac334ed75a501626f95725b6a4509625121702b406b",
+      "bytes": 221
+    },
+    "week 12/visualizations/audit/review_changes.json": {
+      "sha256": "e17f143a195168d3c552c9f1a732cf0738e13c0b9cbf7f77b84519c00c0e5d34",
+      "bytes": 17384
+    },
+    "week 12/visualizations/audit/review_validation_checks.json": {
+      "sha256": "5e285b951481a7b3ec077ac195bd35046bb6ccae580bc7fcde4e616b6355bb96",
+      "bytes": 97496
+    },
+    "week 12/visualizations/audit/validation_checks.json": {
+      "sha256": "e0464a2893ed5933e149036fd13fef5a23deb0024ac848bcb1cadaa238fbdadf",
+      "bytes": 94666
+    },
+    "week 12/visualizations/clustering/assignments.csv": {
+      "sha256": "84dd0318673c41cafda2edf45c24111d8fef67e05680709eb9124d5daba4c11a",
+      "bytes": 12241
+    },
+    "week 12/visualizations/clustering/composite.npy": {
+      "sha256": "3fd9b9fab06acb80a6a2dc4674a718a0bab6d888aefadc3713aa717012addea5",
+      "bytes": 3764896
+    },
+    "week 12/visualizations/clustering/correlation.npy": {
+      "sha256": "faec81b798a89a7ebdff141f3806d0bcea7e463104e1bbf56ad641f6c6cddf3d",
+      "bytes": 3764896
+    },
+    "week 12/visualizations/clustering/dtw.npy": {
+      "sha256": "df09c45ec96a93c8721bf6fc1bfe060f51146eee39be12b4dab6c727ca54d967",
+      "bytes": 3764896
+    },
+    "week 12/visualizations/clustering/eligible_peer_memberships.csv": {
+      "sha256": "a7369acaf444be2988817443b7c23a5ec32520c0a6d161b6c9b1ce09c06daeb2",
+      "bytes": 77610
+    },
+    "week 12/visualizations/clustering/level.npy": {
+      "sha256": "5e841fa3c9b7671155deb47c6a45ecacd6451c24b91ee47b57090095d4e78fdb",
+      "bytes": 3764896
+    },
+    "week 12/visualizations/clustering/target_membership.csv": {
+      "sha256": "4191443b9e7034eeae8769e32be93f141ec5e061996c867e35b8cb14517a8986",
+      "bytes": 709
+    },
+    "week 12/visualizations/diagnostics/calibration_quantiles.csv": {
+      "sha256": "77c08872cf4102fc29a2f514fed80cccb0419a3edb5d1b2726e3e9d93c50c335",
+      "bytes": 23851
+    },
+    "week 12/visualizations/diagnostics/cohort.csv": {
+      "sha256": "a80014f635fadfb958d2830b6c48c6b5b6b644d5f96578ce7c488b04a364058e",
+      "bytes": 4262
+    },
+    "week 12/visualizations/diagnostics/development_cna.csv": {
+      "sha256": "dfb6a9a522d5f81b44b08646bf595d61bc5d77d21be092176dbede13021a868d",
+      "bytes": 3325571
+    },
+    "week 12/visualizations/diagnostics/development_eligibility.csv": {
+      "sha256": "6eae10e1a93afbcc02f87de06375b8b023babac67f246562a7c5c38023379aae",
+      "bytes": 18913
+    },
+    "week 12/visualizations/diagnostics/development_predictions.csv": {
+      "sha256": "643395be5da38fc4db48f60772a5a24e1060b73c8e2b3d05adaeddd98c7dfe9c",
+      "bytes": 1186587
+    },
+    "week 12/visualizations/diagnostics/gate_target_outcomes.csv": {
+      "sha256": "3e342073684d5138e2430e3f32dacb4ba25cedb590dae7c70bef985cf0b57e3c",
+      "bytes": 1721
+    },
+    "week 12/visualizations/diagnostics/peer_q4_missingness.csv": {
+      "sha256": "9146f93f758541fa05a272aa10d4fbf744b87c7b8c75a3e6f6270ccbc306a838",
+      "bytes": 2711
+    },
+    "week 12/visualizations/diagnostics/report_examples.json": {
+      "sha256": "d197e53ab64f9ce58910aa6b55775b7981a32013fa9f75faa82c129d18dd1d0e",
+      "bytes": 600
+    },
+    "week 12/visualizations/figures/01_horizon_comparison.png": {
+      "sha256": "b35f81d99665e027fa25982bd915ab56310889c2e29b9db62a28b7c36ffc8983",
+      "bytes": 134399
+    },
+    "week 12/visualizations/figures/02_target_horizon_gains.png": {
+      "sha256": "d1365786439b3dc7db8d6bcfc3899ceea67351534e5ce068df54f9348cf6f61a",
+      "bytes": 201625
+    },
+    "week 12/visualizations/figures/03_training_validation_q4.png": {
+      "sha256": "117a542eb4eec6e17464301ac0786c7b7b68c9bfd574b0104858360635225426",
+      "bytes": 237036
+    },
+    "week 12/visualizations/figures/04_target_and_peers.png": {
+      "sha256": "caec26eec110ad151774759552d61627bfac67373d446d235d17bdd391b9efb5",
+      "bytes": 381648
+    },
+    "week 12/visualizations/figures/05_interval_comparison.png": {
+      "sha256": "34bc92d2d0b53f2346a9aab96834b099147d2fb5d9a219d8440cc4d3cfc57948",
+      "bytes": 131317
+    },
+    "week 12/visualizations/figures/06_local_sharing_prediction_bands.png": {
+      "sha256": "d216a8dd83c5ec9c7d8c6231e58a554ccfd844fdd189becf4c640a76f48df08a",
+      "bytes": 335595
+    },
+    "week 12/visualizations/figures/07_interval_targets_h1.png": {
+      "sha256": "8ba0fd6be0a09179b766bf0766c0f8109604bb55398e66bf5d67a6ec6f12455a",
+      "bytes": 156972
+    },
+    "week 12/visualizations/figures/07_interval_targets_h2.png": {
+      "sha256": "776114edd7719d234019e23ea53ef7661bfec0a59bfaf772ebfa7e2e26bdebeb",
+      "bytes": 157555
+    },
+    "week 12/visualizations/figures/07_interval_targets_h3.png": {
+      "sha256": "2fdb5bf0837cfe0507ea34a1deddf4aa37ac0befa1220ef9f27e1a7fffd41ac2",
+      "bytes": 156911
+    },
+    "week 12/visualizations/figures/08_interval_targets_h1_readable.png": {
+      "sha256": "1cc7a4116c254af80e59c4dc61e4f725a49ec3e5ba691e50296c981f265f8e3f",
+      "bytes": 152541
+    },
+    "week 12/visualizations/figures/appendix/105149_periods.png": {
+      "sha256": "0dde2d061660be27296c1810ba1eef8612f958945fc7fb5704b752f687396862",
+      "bytes": 268189
+    },
+    "week 12/visualizations/figures/appendix/105250_periods.png": {
+      "sha256": "53ca03c1d7dc2c3d47bb0e291381e008557d5ee9416148c7909ab1c5acbbf873",
+      "bytes": 384915
+    },
+    "week 12/visualizations/figures/appendix/105379_periods.png": {
+      "sha256": "b8c3e6fa84420c4d33515cceb5558677d8babcc7e5f06db03775a0b2f021a36e",
+      "bytes": 317517
+    },
+    "week 12/visualizations/figures/appendix/105454_periods.png": {
+      "sha256": "0b14588a918e086d3addf84972f9f0402aa9f1724fdc74ca64f70f3a39a0c9c0",
+      "bytes": 342113
+    },
+    "week 12/visualizations/figures/appendix/105578_periods.png": {
+      "sha256": "cf88e71a5dcac73eb1983c0a3777ac2ed4a8c11f429714386580cc3317870e6a",
+      "bytes": 360962
+    },
+    "week 12/visualizations/figures/appendix/105631_periods.png": {
+      "sha256": "3ce04801a83f218ca1d338768916b226f447d0f35f396cbb960eb02a637699ad",
+      "bytes": 283468
+    },
+    "week 12/visualizations/figures/appendix/105634_periods.png": {
+      "sha256": "c3b3b43c2fd593e9d5f428b5646750a668160a0ace535c66c09702b9a2aa70d4",
+      "bytes": 290562
+    },
+    "week 12/visualizations/figures/appendix/105666_periods.png": {
+      "sha256": "1f0210567c627f911b18be048571fab8a14266c316fc021ed010c7ffd2ead904",
+      "bytes": 400245
+    },
+    "week 12/visualizations/figures/appendix/105855_periods.png": {
+      "sha256": "2334d470181e295689bd2853b58eae1945b1f76954c7d31b4b26d9305937c08c",
+      "bytes": 299612
+    },
+    "week 12/visualizations/figures/appendix/105875_periods.png": {
+      "sha256": "1631ec8fa046422766e0fd6af00164538f35686d29c6b51cb9ccae7d4d35153c",
+      "bytes": 406256
+    },
+    "week 12/visualizations/figures/appendix/105886_periods.png": {
+      "sha256": "16b530e1cf5b1a541f91b8dc511a0cc53b780a20293760afd2d15c7cbfc15736",
+      "bytes": 318611
+    },
+    "week 12/visualizations/figures/appendix/105937_periods.png": {
+      "sha256": "43a8160daa88fd2e10c1b1fab0604a489ecb6eb6473ddf81ab25472fddd7ffd0",
+      "bytes": 345529
+    },
+    "week 12/visualizations/figures/appendix/106055_periods.png": {
+      "sha256": "1f872effc1e9c83f6cbc56446420ad826dd7563c13c54ddf10aa043eb14b342b",
+      "bytes": 400280
+    },
+    "week 12/visualizations/figures/appendix/106093_periods.png": {
+      "sha256": "00cdfe08c803f6e937bb934459d111caf5ed16b47adc1d453f3e5e6bbcd6fc5f",
+      "bytes": 365420
+    },
+    "week 12/visualizations/figures/appendix/106113_periods.png": {
+      "sha256": "436b81a02d1913c5740c7b8a7e90bd513ef0d43d0ba3f21982b78b61b66311bc",
+      "bytes": 229170
+    },
+    "week 12/visualizations/metrics/benefit_counts.csv": {
+      "sha256": "007927468403101366393872d35e9735924cffd3e66a6dea7d645f3771e4fdcc",
+      "bytes": 175
+    },
+    "week 12/visualizations/metrics/gains_by_cluster.csv": {
+      "sha256": "8f0e808aa0aa41f060d8c5f92cf758d5401d649019d8392450177f329f6e84fc",
+      "bytes": 2979
+    },
+    "week 12/visualizations/metrics/gains_by_size_group.csv": {
+      "sha256": "d241803843cf0bac3fa876e76b18b24dfdd5951553581bb8ae39b0c5d1c457ae",
+      "bytes": 904
+    },
+    "week 12/visualizations/metrics/gate_decision_table.csv": {
+      "sha256": "41769fefb4e4e5d33f73a89906bba2cd5b9f2de45c5e150eaedb8d3ac09b923c",
+      "bytes": 72
+    },
+    "week 12/visualizations/metrics/interval_facility.csv": {
+      "sha256": "d534f718f4e24d8de14f0cb3ea5ed14108b31c1abc50b58912ec9358a0f8ec13",
+      "bytes": 31554
+    },
+    "week 12/visualizations/metrics/interval_horizon.csv": {
+      "sha256": "afd99b9229d993993c75908ea6b2a7bbce5aeee89366b7a713c3c1b57541c0eb",
+      "bytes": 2095
+    },
+    "week 12/visualizations/metrics/interval_overall.csv": {
+      "sha256": "9656cd73b34921f7968c0c5b55d8a449283964c39b1efa95173473ae2cffbef3",
+      "bytes": 711
+    },
+    "week 12/visualizations/metrics/paired_gains.csv": {
+      "sha256": "10d5b6ffbd364e1c99968468c36e067979701d0de8bc0a4aedc2cb1eb53abcb6",
+      "bytes": 5668
+    },
+    "week 12/visualizations/metrics/period_h1.csv": {
+      "sha256": "5270465e54c7f46bc58a0d64e62fe1742bcaf43bd2dd3f512b0d6d332e38ddb3",
+      "bytes": 15528
+    },
+    "week 12/visualizations/metrics/point_facility.csv": {
+      "sha256": "2f9962b653ae4050ca1097f6bb10fdb6de29f4ce37e30658bdb24a3f4b2dd0ce",
+      "bytes": 14588
+    },
+    "week 12/visualizations/metrics/point_horizon.csv": {
+      "sha256": "1ae2d8194d70d4a69b9e8c0860b00f68c204801f0d2586c8abdb0c0944f0ee38",
+      "bytes": 936
+    },
+    "week 12/visualizations/metrics/point_overall.csv": {
+      "sha256": "1c534e7ec0fe44e22ac6c2e2e0f429a0830ee954ab8ba61f3e2253270b57cb02",
+      "bytes": 335
+    },
+    "week 12/visualizations/models/105149_local.joblib": {
+      "sha256": "55df9e2babb75d7094c6df7b608e5500f3c543cb96a1848b1b94f518da4fd1d2",
+      "bytes": 820
+    },
+    "week 12/visualizations/models/105149_sharing.joblib": {
+      "sha256": "e30c192b21cdfcb3f8cc11b2fd1c6660088dbfe7ce7edbd0b323e7c609a03624",
+      "bytes": 864
+    },
+    "week 12/visualizations/models/105250_local.joblib": {
+      "sha256": "51f584c1e95de4ae6ede9fbd77a6d32001b7af5288ac965f2c69b1fe2d9513d6",
+      "bytes": 1133
+    },
+    "week 12/visualizations/models/105250_sharing.joblib": {
+      "sha256": "fa3a2fa21e8e5dce981eee52144f0bfcba2dad9c755c08289324d3ae03009e92",
+      "bytes": 1256
+    },
+    "week 12/visualizations/models/105379_local.joblib": {
+      "sha256": "e3a76bb343520c17db8a39d91b27141e24d91f742208bd1f544149ea1a6f1662",
+      "bytes": 1250
+    },
+    "week 12/visualizations/models/105379_sharing.joblib": {
+      "sha256": "5fbef1ec8c025ff236953e25d969f2dfe009c623d95cbab23387432be3f4d2e6",
+      "bytes": 1277
+    },
+    "week 12/visualizations/models/105454_local.joblib": {
+      "sha256": "158ab43b4d4ffa9df2d5c94ce838d89fc0747da95014a62811bb08febc8a6042",
+      "bytes": 894
+    },
+    "week 12/visualizations/models/105454_sharing.joblib": {
+      "sha256": "413ddf2605b6fcb4ff09aabfc4fb346e042ac3bf4dc8fe2a5b7c7f2012ce70fa",
+      "bytes": 961
+    },
+    "week 12/visualizations/models/105578_local.joblib": {
+      "sha256": "cfa00efb55c36786cd8414213fa2cafb2c3beac08bbb4ccbb788b7f363c79e1e",
+      "bytes": 1255
+    },
+    "week 12/visualizations/models/105578_sharing.joblib": {
+      "sha256": "b4d461abc4fd4d293cd7ca6be7f461ce4ffd85fca5cdf580cb259018355e4fe8",
+      "bytes": 1388
+    },
+    "week 12/visualizations/models/105631_local.joblib": {
+      "sha256": "bdf25ce387ed8f083ab4d7d6d0c0204cd97db290ea0cfde12fa60f8accd3f34b",
+      "bytes": 1123
+    },
+    "week 12/visualizations/models/105631_sharing.joblib": {
+      "sha256": "3e37cdad0b14904ebeebce554bb4de76279665963dc9d9895f5d57edd84ce8cc",
+      "bytes": 1187
+    },
+    "week 12/visualizations/models/105634_local.joblib": {
+      "sha256": "907a224f8e779443656b29b504d62b9dfd1af37813a552c06f1f01f0fd9d8a4d",
+      "bytes": 815
+    },
+    "week 12/visualizations/models/105634_sharing.joblib": {
+      "sha256": "8c386edc96b7b205a2441b524455f2eb27acc6bda2ac815aef5e84ba7ae7bb51",
+      "bytes": 898
+    },
+    "week 12/visualizations/models/105666_local.joblib": {
+      "sha256": "28ff15aba97825022c09f71e7284d3c318fd8a38d4e8afb2d878602df4fed7ae",
+      "bytes": 892
+    },
+    "week 12/visualizations/models/105666_sharing.joblib": {
+      "sha256": "bcbd97f9a1d88d06add6f1fd87bacb1f192e5ff74e4121e417465cc88ff70968",
+      "bytes": 1024
+    },
+    "week 12/visualizations/models/105855_local.joblib": {
+      "sha256": "97e73842b4435a21909e8e334958a4c8388dc081fc5617f8a738dc8a07ab91e3",
+      "bytes": 671
+    },
+    "week 12/visualizations/models/105855_sharing.joblib": {
+      "sha256": "7cf197818e4189a6da4df1059e6b2591814c47dc2943030076438d5a2fdb10d7",
+      "bytes": 825
+    },
+    "week 12/visualizations/models/105875_local.joblib": {
+      "sha256": "cc3ecef78e2fcf1d291499418b8fcad50ff01c2d55b133bc7fbc3c4f3a7bfd91",
+      "bytes": 1263
+    },
+    "week 12/visualizations/models/105875_sharing.joblib": {
+      "sha256": "b6e018e351c5e586713479def6f9764e39f6ec3a5f51e21d4b4ccd7f4df17161",
+      "bytes": 1324
+    },
+    "week 12/visualizations/models/105886_local.joblib": {
+      "sha256": "6108f2628aac4b9929ea43714e74902f4a140216655774435810c07fb29ce245",
+      "bytes": 667
+    },
+    "week 12/visualizations/models/105886_sharing.joblib": {
+      "sha256": "dec680504c4e7021debb629c9b3a457b1d1e28657b9aa4f2a73d352112c2f12f",
+      "bytes": 828
+    },
+    "week 12/visualizations/models/105937_local.joblib": {
+      "sha256": "1088f4de96bd35fa1f5301f1f0be6b71816b5533619b2c8dc3568c94a33d92a2",
+      "bytes": 895
+    },
+    "week 12/visualizations/models/105937_sharing.joblib": {
+      "sha256": "505e01c8879fc07fb02357199999eca326e03493e0f24c54d01ca34445783cff",
+      "bytes": 963
+    },
+    "week 12/visualizations/models/106055_local.joblib": {
+      "sha256": "9a8d5aba7d1462a52841b56ee89d7dd9346d108435adb37e9a676c185d17f847",
+      "bytes": 1122
+    },
+    "week 12/visualizations/models/106055_sharing.joblib": {
+      "sha256": "19a135d9b2c1357ff25f271090c8b6d2ca346f063e21dff74364137524e340e9",
+      "bytes": 1149
+    },
+    "week 12/visualizations/models/106093_local.joblib": {
+      "sha256": "7d0620cd9a36802fd9656e593e1fb2254b600ff36dc367c802612eb19e4328db",
+      "bytes": 815
+    },
+    "week 12/visualizations/models/106093_sharing.joblib": {
+      "sha256": "1c9f83c3c82411209fcd02a152be21a50feddb832d8a79b6e3e7fec82304cb19",
+      "bytes": 899
+    },
+    "week 12/visualizations/models/106113_local.joblib": {
+      "sha256": "1928fb4423cc32bbbe78a4255051180f5ef61e3f87266da894460e7a4089ab88",
+      "bytes": 670
+    },
+    "week 12/visualizations/models/106113_sharing.joblib": {
+      "sha256": "b3e469d011de7cc2bc70ff6f02a1ca10a2d6e3b7628050085c85ef34d765f115",
+      "bytes": 714
+    },
+    "week 12/visualizations/predictions/daily_predictions.csv": {
+      "sha256": "0df3e08254ab8ed01378da4bb8a2294ab61ee0a438d8c2c2056ca6559f267d54",
+      "bytes": 1279995
+    },
+    "week 12/visualizations/predictions/interval_predictions.csv": {
+      "sha256": "b7360110540ff54adefa909e47eb7628bc606c86470848def8bc7ca2af41649f",
+      "bytes": 3686352
+    },
+    "week 12/visualizations/selection/candidates.json": {
+      "sha256": "050406c4042062a05e057e7143ddc5be06d4cbde8efcc5e7441b35e8f5b426d5",
+      "bytes": 34633
+    },
+    "week 12/visualizations/selection/selected.json": {
+      "sha256": "279a6df9da275c264befce2478b0e58ec61113b2640010f7368c671bbdcd0797",
+      "bytes": 11189
+    },
+    "week 9/visualizations/rolling_origin_2024/cluster_assignments_candidates.csv": {
+      "sha256": "c57ecac600619fc07a4ef8fc113a1b8fcf70758ec1783d5936c7bd5640c93320",
+      "bytes": 163949
+    },
+    "week 9/visualizations/rolling_origin_2024/similarity_matrices/cna_jul_sep_2024_composite.npy": {
+      "sha256": "2cba7ea6c8753994c13a4e2ab2e898ca75ff77e2379640f79d114f71b434d84d",
+      "bytes": 3623560
+    }
+  },
+  "guide_sha256": "c250748fd3ebb3cda17f1d6f82e3beb970d4bde456d988168168eac290742016",
+  "exclusions": "Original delivery ZIPs, unrelated weeks/data, caches and .git. The manifest itself is not self-hashed."
+}

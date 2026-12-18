@@ -1,0 +1,20 @@
+{
+  "point_cases": [
+    {
+      "kind": "largest_h1_gain",
+      "target": "106055",
+      "gain": 0.9879824796343044
+    },
+    {
+      "kind": "largest_h1_loss",
+      "target": "105149",
+      "gain": -0.6184999659996091
+    }
+  ],
+  "peer_example_target": "105886",
+  "peer_example_selection": "Largest Q3 H1 MAE improvement, not Q4",
+  "point_case_selection": "Largest and smallest Q4 H1 Local-minus-Sharing MAE gain, not best model family",
+  "band_target": "105149",
+  "band_selection": "Same target as the largest Q4 H1 loss case; descriptive",
+  "shared_heatmap_vmax": 18.564295125330748
+}

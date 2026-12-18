@@ -1,0 +1,1834 @@
+{
+  "checked_utc": "2026-10-17T20:39:52.892972+00:00",
+  "all_passed": true,
+  "files_verified": 414,
+  "checks": [
+    {
+      "check": "file:.project-layout/README.md",
+      "passed": true
+    },
+    {
+      "check": "file:.project-layout/migration.json",
+      "passed": true
+    },
+    {
+      "check": "file:.project-layout/original_text_files.zip",
+      "passed": true
+    },
+    {
+      "check": "file:dataset/pbj_data_florida_with_rating_q1_2024.csv",
+      "passed": true
+    },
+    {
+      "check": "file:dataset/pbj_data_florida_with_rating_q2_2024.csv",
+      "passed": true
+    },
+    {
+      "check": "file:dataset/pbj_data_florida_with_rating_q3_2024.csv",
+      "passed": true
+    },
+    {
+      "check": "file:dataset/pbj_data_florida_with_rating_q4_2024.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 10/code/build_week10_reports.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/README.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/build_week11_reports.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/config/week11_config.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/export_week11_pdf.cjs",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/layout_support.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/requirements-week11.txt",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/run_week11.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/validate_week11.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/validate_week11_reports.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/week11_features.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/week11_models.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/week11_plots.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/code/week11_report_diagnostics.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/documents/00_READ_ME_FIRST.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/documents/README.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/documents/staffing_forecasting_progress_report.pdf",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/documents/week11_appendix.html",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/documents/week11_appendix.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/documents/week11_code_walkthrough.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/documents/week11_main_report.html",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/documents/week11_main_report.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/documents/week11_main_report.pdf",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/documents/week11_technical_report.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/README.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/audit/compatibility_repair.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/audit/forecast_path_replay.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/audit/pdf_export.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/audit/point_setup_frozen.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/audit/protocol.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/audit/q4_evaluation.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/audit/report_diagnostics_checks.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/audit/validation_checks.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/audit/validation_score_replay.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105149_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105250_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105379_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105454_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105578_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105631_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105634_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105666_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105855_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105875_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105886_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/105937_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/106055_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/106093_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/106113_development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/candidate_feature_dictionary.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/cohort.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/development_source_audit.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/h1_period_metrics.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/interval_calibration_quantiles.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/report_diagnostics.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/report_examples.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/diagnostics/selected_features_long.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/01_point_forecast_comparison.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/02_h1_information_gain.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/02_h2_information_gain.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/02_h3_information_gain.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/03_largest_deterioration_105937_SARIMAX.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/03_largest_improvement_105886_SARIMAX.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/03_rf_example_106055_RF.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/04_interval_coverage_and_width.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/05_h1_q4_absolute_mae.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/05_h1_training_absolute_mae.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/05_h1_validation_absolute_mae.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/06_expanded_ARX_MLP_105250.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/06_expanded_ARX_MLP_105631.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/07_facility_90_percent_interval.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105149_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105149_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105250_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105250_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105379_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105379_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105454_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105454_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105578_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105578_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105631_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105631_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105634_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105634_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105666_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105666_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105855_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105855_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105875_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105875_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105886_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105886_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105937_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/105937_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/106055_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/106055_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/106093_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/106093_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/106113_nonlinear.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/figures/appendix/106113_statistical.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/all_origins_facility.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/all_origins_horizon.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/all_origins_overall.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/common_targets_facility.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/common_targets_horizon.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/common_targets_overall.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/expanded_selected_feature_counts.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/h1_information_gain_summary.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/interval_facility.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/interval_horizon.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/interval_overall.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/metrics/paired_information_gain.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105149_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105149_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105149_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105149_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105149_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105149_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105149_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105149_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105250_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105250_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105250_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105250_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105250_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105250_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105250_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105250_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105379_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105379_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105379_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105379_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105379_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105379_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105379_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105379_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105454_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105454_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105454_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105454_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105454_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105454_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105454_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105454_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105578_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105578_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105578_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105578_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105578_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105578_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105578_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105578_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105631_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105631_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105631_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105631_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105631_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105631_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105631_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105631_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105634_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105634_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105634_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105634_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105634_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105634_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105634_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105634_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105666_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105666_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105666_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105666_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105666_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105666_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105666_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105666_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105855_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105855_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105855_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105855_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105855_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105855_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105855_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105855_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105875_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105875_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105875_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105875_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105875_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105875_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105875_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105875_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105886_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105886_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105886_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105886_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105886_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105886_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105886_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105886_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105937_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105937_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105937_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105937_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105937_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105937_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105937_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/105937_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106055_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106055_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106055_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106055_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106055_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106055_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106055_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106055_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106093_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106093_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106093_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106093_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106093_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106093_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106093_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106093_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106113_ARX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106113_ARX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106113_MLP_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106113_MLP_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106113_RF_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106113_RF_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106113_SARIMAX_cna.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/models/106113_SARIMAX_expanded.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/predictions/prediction_intervals.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/predictions/q4_daily_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105149_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105149_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105149_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105250_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105250_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105250_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105379_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105379_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105379_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105454_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105454_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105454_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105578_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105578_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105578_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105631_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105631_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105631_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105634_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105634_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105634_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105666_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105666_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105666_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105855_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105855_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105855_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105875_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105875_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105875_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105886_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105886_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105886_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105937_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105937_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/105937_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/106055_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/106055_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/106055_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/106093_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/106093_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/106093_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/106113_candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/106113_selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/106113_training_feature_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/selected_model_summary.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 11/visualizations/selection/selected_models.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/README.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/README.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/build_week12_reports.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/config/week12_config.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/export_week12_pdf.cjs",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/layout_support.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/package_week12.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/requirements-week12.txt",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/run_week12.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/validate_week12.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/verify_week12_delivery.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/week12_core.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/code/week12_plots.py",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/documents/README.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/documents/meeting_notes.txt",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/documents/review_feedback.txt",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/documents/week12_appendix.html",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/documents/week12_appendix.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/documents/week12_code_walkthrough.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/documents/week12_main_report.html",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/documents/week12_main_report.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/documents/week12_main_report.pdf",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/documents/week12_technical_report.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/README.md",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/interval_evaluation.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/layout_polish_checks.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/local_development_replay.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/local_q4_replay.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/path_traces.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/pdf_export.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/point_setup_frozen.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/prepare_complete.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/protocol.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/q4_evaluation.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/review_changes.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/review_validation_checks.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/audit/validation_checks.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/clustering/assignments.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/clustering/composite.npy",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/clustering/correlation.npy",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/clustering/dtw.npy",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/clustering/eligible_peer_memberships.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/clustering/level.npy",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/clustering/target_membership.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/diagnostics/calibration_quantiles.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/diagnostics/cohort.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/diagnostics/development_cna.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/diagnostics/development_eligibility.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/diagnostics/development_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/diagnostics/gate_target_outcomes.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/diagnostics/peer_q4_missingness.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/diagnostics/report_examples.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/01_horizon_comparison.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/02_target_horizon_gains.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/03_training_validation_q4.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/04_target_and_peers.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/05_interval_comparison.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/06_local_sharing_prediction_bands.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/07_interval_targets_h1.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/07_interval_targets_h2.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/07_interval_targets_h3.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/08_interval_targets_h1_readable.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105149_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105250_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105379_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105454_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105578_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105631_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105634_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105666_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105855_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105875_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105886_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/105937_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/106055_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/106093_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/figures/appendix/106113_periods.png",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/benefit_counts.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/gains_by_cluster.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/gains_by_size_group.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/gate_decision_table.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/interval_facility.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/interval_horizon.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/interval_overall.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/paired_gains.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/period_h1.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/point_facility.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/point_horizon.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/metrics/point_overall.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105149_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105149_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105250_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105250_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105379_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105379_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105454_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105454_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105578_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105578_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105631_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105631_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105634_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105634_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105666_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105666_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105855_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105855_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105875_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105875_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105886_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105886_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105937_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/105937_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/106055_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/106055_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/106093_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/106093_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/106113_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/models/106113_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/predictions/daily_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/predictions/interval_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/selection/candidates.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 12/visualizations/selection/selected.json",
+      "passed": true
+    },
+    {
+      "check": "file:week 9/visualizations/rolling_origin_2024/cluster_assignments_candidates.csv",
+      "passed": true
+    },
+    {
+      "check": "file:week 9/visualizations/rolling_origin_2024/similarity_matrices/cna_jul_sep_2024_composite.npy",
+      "passed": true
+    },
+    {
+      "check": "standalone_delivery_guide",
+      "passed": true
+    },
+    {
+      "check": "original_audit:protocol.json",
+      "passed": true
+    },
+    {
+      "check": "original_audit:point_setup_frozen.json",
+      "passed": true
+    },
+    {
+      "check": "original_audit:validation_checks.json",
+      "passed": true
+    },
+    {
+      "check": "original_method_and_explicit_layout_change",
+      "passed": true
+    },
+    {
+      "check": "original_previous_week_hashes",
+      "passed": true
+    },
+    {
+      "check": "original_raw_data_hashes",
+      "passed": true
+    },
+    {
+      "check": "original_peer_and_feature_selection",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105149_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105149_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105250_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105250_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105379_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105379_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105454_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105454_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105578_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105578_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105631_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105631_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105634_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105634_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105666_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105666_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105855_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105855_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105875_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105875_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105886_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105886_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105937_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:105937_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:106055_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:106055_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:106093_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:106093_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:106113_local.joblib",
+      "passed": true
+    },
+    {
+      "check": "frozen_model:106113_sharing.joblib",
+      "passed": true
+    },
+    {
+      "check": "dependency:cohort",
+      "passed": true
+    },
+    {
+      "check": "dependency:baseline_selections",
+      "passed": true
+    },
+    {
+      "check": "rejects_unrecorded_method_hash",
+      "passed": true
+    }
+  ],
+  "package": "week 12/week12_delivery.zip",
+  "package_sha256": "8c3dcc9146d41fc3792ef45f215898b2c9d72773a9c7f6f49ed4c2744f74a98e",
+  "package_bytes": 94729757,
+  "fresh_extraction_science_checks": 899,
+  "fresh_extraction_science_all_passed": true,
+  "pdf_pages": 11,
+  "visual_review": "All 11 rendered pages inspected. Section 2 begins on page 2; gain heatmap precedes absolute errors; each case table, graph and interpretation stay on one page; H1 intervals use a larger dedicated-page figure."
+}

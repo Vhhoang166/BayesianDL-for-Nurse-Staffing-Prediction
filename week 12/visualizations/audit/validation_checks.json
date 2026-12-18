@@ -1,0 +1,3673 @@
+{
+  "checked_utc": "2026-10-17T11:58:01.794324+00:00",
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "protocol_method_data_and_previous_week_hashes",
+      "passed": true
+    },
+    {
+      "check": "selection_matches_frozen_hash",
+      "passed": true
+    },
+    {
+      "check": "all_30_fitted_models_unchanged",
+      "passed": true
+    },
+    {
+      "check": "same_15_targets_and_size_order",
+      "passed": true
+    },
+    {
+      "check": "clustering_outputs_unchanged_since_prepare",
+      "passed": true
+    },
+    {
+      "check": "development_snapshot_matches_q1_q3_raw_data",
+      "passed": true
+    },
+    {
+      "check": "cluster_eligibility_uses_jan_jun_only",
+      "passed": true
+    },
+    {
+      "check": "peer_eligibility_uses_jan_sep_only",
+      "passed": true
+    },
+    {
+      "check": "distance_finite_symmetric_zero_diagonal",
+      "passed": true
+    },
+    {
+      "check": "correlation_component_replay",
+      "passed": true
+    },
+    {
+      "check": "level_component_replay",
+      "passed": true
+    },
+    {
+      "check": "composite_replays_earlier_fixed_weights",
+      "passed": true
+    },
+    {
+      "check": "dtw_scalar_reference_0_1",
+      "passed": true
+    },
+    {
+      "check": "dtw_scalar_reference_2_80",
+      "passed": true
+    },
+    {
+      "check": "dtw_scalar_reference_100_120",
+      "passed": true
+    },
+    {
+      "check": "dtw_scalar_reference_250_400",
+      "passed": true
+    },
+    {
+      "check": "dtw_scalar_reference_600_650",
+      "passed": true
+    },
+    {
+      "check": "25_cluster_memberships_replay",
+      "passed": true
+    },
+    {
+      "check": "15_selections_60_sharing_candidates",
+      "passed": true
+    },
+    {
+      "check": "development_predictions_11700_rows",
+      "passed": true
+    },
+    {
+      "check": "development_fit_end_june_30",
+      "passed": true
+    },
+    {
+      "check": "development_inputs_strictly_before_target",
+      "passed": true
+    },
+    {
+      "check": "105149_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105149_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105149_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105149_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105875_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105875_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105875_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105875_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105886_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105886_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105886_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105886_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "106055_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "106055_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "106055_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "106055_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "106113_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "106113_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "106113_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "106113_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105250_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105250_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105250_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105250_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105379_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105379_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105379_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105379_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105578_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105578_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105578_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105578_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105634_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105634_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105634_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105634_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105937_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105937_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105937_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105937_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105454_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105454_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105454_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105454_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105631_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105631_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105631_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105631_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105666_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105666_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105666_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105666_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105855_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "105855_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "105855_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "105855_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "106093_same_target_columns_and_alpha",
+      "passed": true
+    },
+    {
+      "check": "106093_same_cluster_nearest_eligible_peers",
+      "passed": true
+    },
+    {
+      "check": "106093_q3_only_candidate_selection",
+      "passed": true
+    },
+    {
+      "check": "106093_validation_gate_rule",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_training_validation_replay",
+      "passed": true
+    },
+    {
+      "check": "all_60_candidate_scores_replayed",
+      "passed": true
+    },
+    {
+      "check": "freeze_precedes_new_q4_completion",
+      "passed": true
+    },
+    {
+      "check": "12150_unique_three_method_q4_predictions",
+      "passed": true
+    },
+    {
+      "check": "origin_horizon_target_dates_match",
+      "passed": true
+    },
+    {
+      "check": "all_actual_inputs_at_or_before_origin",
+      "passed": true
+    },
+    {
+      "check": "q4_parameters_refit_only_jan_sep",
+      "passed": true
+    },
+    {
+      "check": "predictions_finite_nonnegative",
+      "passed": true
+    },
+    {
+      "check": "point_facility_mae_rmse_mape_bias_replay",
+      "passed": true
+    },
+    {
+      "check": "point_horizon_mae_rmse_mape_bias_replay",
+      "passed": true
+    },
+    {
+      "check": "point_overall_mae_rmse_mape_bias_replay",
+      "passed": true
+    },
+    {
+      "check": "88_matched_target_days_per_target_method_horizon",
+      "passed": true
+    },
+    {
+      "check": "every_target_actual_matches_raw_pbj_date",
+      "passed": true
+    },
+    {
+      "check": "all_4050_local_q4_predictions_match_previous_arx",
+      "passed": true
+    },
+    {
+      "check": "paired_gain_sign_and_magnitude",
+      "passed": true
+    },
+    {
+      "check": "prior_baseline_local_development_replay.csv",
+      "passed": true
+    },
+    {
+      "check": "prior_baseline_local_q4_replay.csv",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105149_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105149_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105149_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105875_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105875_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105875_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105886_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105886_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105886_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106055_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106055_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106055_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106113_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106113_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106113_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105250_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105250_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105250_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105379_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105379_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105379_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105578_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105578_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105578_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105634_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105634_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105634_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105937_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105937_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105937_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105454_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105454_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105454_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105631_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105631_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105631_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105666_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105666_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105666_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105855_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105855_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "105855_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-09-30_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-09-30_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-09-30_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106093_2024-09-30_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-11-10_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-11-10_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-11-10_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106093_2024-11-10_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-12-28_own_prediction_recursion",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-12-28_unknown_peers_persist",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2024-12-28_future_perturbation_invariance",
+      "passed": true
+    },
+    {
+      "check": "106093_2024-12-28_gate_path_replay",
+      "passed": true
+    },
+    {
+      "check": "all_270_sampled_local_sharing_forecasts_replay",
+      "passed": true
+    },
+    {
+      "check": "23085_interval_assessment_rows",
+      "passed": true
+    },
+    {
+      "check": "calibration_available_at_all_assessment_origins",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105149_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105250_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105379_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105454_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105578_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105631_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105634_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105666_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105855_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105875_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105886_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "105937_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106055_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106093_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Local_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Sharing_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Validation gate_1_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Validation gate_1_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Validation gate_1_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Validation gate_2_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Validation gate_2_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Validation gate_2_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Validation gate_3_0.8_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Validation gate_3_0.9_quantile",
+      "passed": true
+    },
+    {
+      "check": "106113_Validation gate_3_0.95_quantile",
+      "passed": true
+    },
+    {
+      "check": "all_interval_bounds_replay",
+      "passed": true
+    },
+    {
+      "check": "all_interval_coverage_width_mis_replay",
+      "passed": true
+    },
+    {
+      "check": "all_7695_local_intervals_match_previous_arx",
+      "passed": true
+    },
+    {
+      "check": "interval_facility_aggregate_replay",
+      "passed": true
+    },
+    {
+      "check": "interval_horizon_aggregate_replay",
+      "passed": true
+    },
+    {
+      "check": "interval_overall_aggregate_replay",
+      "passed": true
+    },
+    {
+      "check": "135_period_error_cells",
+      "passed": true
+    },
+    {
+      "check": "Training_period_counts",
+      "passed": true
+    },
+    {
+      "check": "Validation_period_counts",
+      "passed": true
+    },
+    {
+      "check": "Q4_period_counts",
+      "passed": true
+    },
+    {
+      "check": "all_period_mae_cells_replay",
+      "passed": true
+    },
+    {
+      "check": "main_no_hyperlinks_or_external_dependencies",
+      "passed": true
+    },
+    {
+      "check": "at_least_20_embedded_equations",
+      "passed": true
+    },
+    {
+      "check": "appendix_internal_navigation_only",
+      "passed": true
+    },
+    {
+      "check": "105149_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105875_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105886_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "106055_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "106113_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105250_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105379_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105578_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105634_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105937_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105454_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105631_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105666_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "105855_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "106093_appendix_and_plot_present",
+      "passed": true
+    },
+    {
+      "check": "pdf_export_matches_current_html_and_pdf",
+      "passed": true
+    },
+    {
+      "check": "pdf_no_link_actions",
+      "passed": true
+    },
+    {
+      "check": "pdf_has_main_findings_and_cases",
+      "passed": true
+    },
+    {
+      "check": "pdf_no_machine_paths",
+      "passed": true
+    },
+    {
+      "check": "previous_week_still_unchanged",
+      "passed": true
+    }
+  ],
+  "pdf_pages": 13,
+  "versions": {
+    "python": "3.13.2 (v3.13.2:4f8bb3947cf, Feb  4 2025, 11:51:10) [Clang 15.0.0 (clang-1500.3.9.4)]",
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.7",
+    "joblib": "1.5.2"
+  },
+  "source_hashes": {
+    "week12_core.py": "80d681edb08f15cbb58083e3748d56f90189687900ec3d9bdc3e81a440b87b62",
+    "run_week12.py": "82cf39f56abcf5941954f3a78d3a100ca2ab35a0a6542c564cb151367e16227c",
+    "config/week12_config.json": "10c680b2c7e84c4a92d705beaf0e187f736f96621c4b8d00b2173a3e9bcab0b2"
+  },
+  "code_hashes": {
+    "code/week 12/week12_plots.py": "8dfeb930eebe2eeadad68c1f28f2bc7698d0bd23724ad01d946ae3f9dc704c45",
+    "code/week 12/build_week12_reports.py": "4d81eca9ac5811bb73779aca6919692dccc2fcaa45a31ffcec8dbb28a25e3951",
+    "code/week 12/run_week12.py": "82cf39f56abcf5941954f3a78d3a100ca2ab35a0a6542c564cb151367e16227c",
+    "code/week 12/validate_week12.py": "b8aeec5af251200215989bbe844438f914744148595d18dd13b386bdcd89e452",
+    "code/week 12/export_week12_pdf.cjs": "861716ec6b7cea966f71bc6cd6422cb584c6cd847704ba909cf19c9f4484ab69",
+    "code/week 12/README.md": "7823281fed2f63a65e4e03ac56e20e1aa375c015c9832256e70cda2a2bb0dec1",
+    "code/week 12/week12_core.py": "80d681edb08f15cbb58083e3748d56f90189687900ec3d9bdc3e81a440b87b62",
+    "code/week 12/requirements-week12.txt": "b1f14e677cecd6bb8ef1dd7ef822b88c516919f624ba929498f5c5d4b46b81db",
+    "code/week 12/config/week12_config.json": "10c680b2c7e84c4a92d705beaf0e187f736f96621c4b8d00b2173a3e9bcab0b2"
+  },
+  "output_hashes": {
+    "visualizations/week12/README.md": "426dcaac6c3c96c5f4272db975c28468411b93c1145545fe6c155a8f9d4be94c",
+    "visualizations/week12/metrics/benefit_counts.csv": "007927468403101366393872d35e9735924cffd3e66a6dea7d645f3771e4fdcc",
+    "visualizations/week12/metrics/gains_by_cluster.csv": "8f0e808aa0aa41f060d8c5f92cf758d5401d649019d8392450177f329f6e84fc",
+    "visualizations/week12/metrics/paired_gains.csv": "10d5b6ffbd364e1c99968468c36e067979701d0de8bc0a4aedc2cb1eb53abcb6",
+    "visualizations/week12/metrics/period_h1.csv": "5270465e54c7f46bc58a0d64e62fe1742bcaf43bd2dd3f512b0d6d332e38ddb3",
+    "visualizations/week12/metrics/interval_overall.csv": "9656cd73b34921f7968c0c5b55d8a449283964c39b1efa95173473ae2cffbef3",
+    "visualizations/week12/metrics/interval_horizon.csv": "afd99b9229d993993c75908ea6b2a7bbce5aeee89366b7a713c3c1b57541c0eb",
+    "visualizations/week12/metrics/gains_by_size_group.csv": "d241803843cf0bac3fa876e76b18b24dfdd5951553581bb8ae39b0c5d1c457ae",
+    "visualizations/week12/metrics/interval_facility.csv": "d534f718f4e24d8de14f0cb3ea5ed14108b31c1abc50b58912ec9358a0f8ec13",
+    "visualizations/week12/metrics/point_facility.csv": "2f9962b653ae4050ca1097f6bb10fdb6de29f4ce37e30658bdb24a3f4b2dd0ce",
+    "visualizations/week12/metrics/point_overall.csv": "1c534e7ec0fe44e22ac6c2e2e0f429a0830ee954ab8ba61f3e2253270b57cb02",
+    "visualizations/week12/metrics/point_horizon.csv": "1ae2d8194d70d4a69b9e8c0860b00f68c204801f0d2586c8abdb0c0944f0ee38",
+    "visualizations/week12/clustering/correlation.npy": "faec81b798a89a7ebdff141f3806d0bcea7e463104e1bbf56ad641f6c6cddf3d",
+    "visualizations/week12/clustering/level.npy": "5e841fa3c9b7671155deb47c6a45ecacd6451c24b91ee47b57090095d4e78fdb",
+    "visualizations/week12/clustering/dtw.npy": "df09c45ec96a93c8721bf6fc1bfe060f51146eee39be12b4dab6c727ca54d967",
+    "visualizations/week12/clustering/assignments.csv": "84dd0318673c41cafda2edf45c24111d8fef67e05680709eb9124d5daba4c11a",
+    "visualizations/week12/clustering/target_membership.csv": "4191443b9e7034eeae8769e32be93f141ec5e061996c867e35b8cb14517a8986",
+    "visualizations/week12/clustering/eligible_peer_memberships.csv": "a7369acaf444be2988817443b7c23a5ec32520c0a6d161b6c9b1ce09c06daeb2",
+    "visualizations/week12/clustering/composite.npy": "3fd9b9fab06acb80a6a2dc4674a718a0bab6d888aefadc3713aa717012addea5",
+    "visualizations/week12/models/106113_sharing.joblib": "b3e469d011de7cc2bc70ff6f02a1ca10a2d6e3b7628050085c85ef34d765f115",
+    "visualizations/week12/models/105454_local.joblib": "158ab43b4d4ffa9df2d5c94ce838d89fc0747da95014a62811bb08febc8a6042",
+    "visualizations/week12/models/105937_sharing.joblib": "505e01c8879fc07fb02357199999eca326e03493e0f24c54d01ca34445783cff",
+    "visualizations/week12/models/105631_sharing.joblib": "3e37cdad0b14904ebeebce554bb4de76279665963dc9d9895f5d57edd84ce8cc",
+    "visualizations/week12/models/106093_local.joblib": "7d0620cd9a36802fd9656e593e1fb2254b600ff36dc367c802612eb19e4328db",
+    "visualizations/week12/models/105855_sharing.joblib": "7cf197818e4189a6da4df1059e6b2591814c47dc2943030076438d5a2fdb10d7",
+    "visualizations/week12/models/105634_sharing.joblib": "8c386edc96b7b205a2441b524455f2eb27acc6bda2ac815aef5e84ba7ae7bb51",
+    "visualizations/week12/models/105631_local.joblib": "bdf25ce387ed8f083ab4d7d6d0c0204cd97db290ea0cfde12fa60f8accd3f34b",
+    "visualizations/week12/models/105578_sharing.joblib": "b4d461abc4fd4d293cd7ca6be7f461ce4ffd85fca5cdf580cb259018355e4fe8",
+    "visualizations/week12/models/105855_local.joblib": "97e73842b4435a21909e8e334958a4c8388dc081fc5617f8a738dc8a07ab91e3",
+    "visualizations/week12/models/105937_local.joblib": "1088f4de96bd35fa1f5301f1f0be6b71816b5533619b2c8dc3568c94a33d92a2",
+    "visualizations/week12/models/106093_sharing.joblib": "1c9f83c3c82411209fcd02a152be21a50feddb832d8a79b6e3e7fec82304cb19",
+    "visualizations/week12/models/105250_sharing.joblib": "fa3a2fa21e8e5dce981eee52144f0bfcba2dad9c755c08289324d3ae03009e92",
+    "visualizations/week12/models/105875_sharing.joblib": "b6e018e351c5e586713479def6f9764e39f6ec3a5f51e21d4b4ccd7f4df17161",
+    "visualizations/week12/models/105454_sharing.joblib": "413ddf2605b6fcb4ff09aabfc4fb346e042ac3bf4dc8fe2a5b7c7f2012ce70fa",
+    "visualizations/week12/models/105578_local.joblib": "cfa00efb55c36786cd8414213fa2cafb2c3beac08bbb4ccbb788b7f363c79e1e",
+    "visualizations/week12/models/105379_local.joblib": "e3a76bb343520c17db8a39d91b27141e24d91f742208bd1f544149ea1a6f1662",
+    "visualizations/week12/models/105875_local.joblib": "cc3ecef78e2fcf1d291499418b8fcad50ff01c2d55b133bc7fbc3c4f3a7bfd91",
+    "visualizations/week12/models/105634_local.joblib": "907a224f8e779443656b29b504d62b9dfd1af37813a552c06f1f01f0fd9d8a4d",
+    "visualizations/week12/models/105666_local.joblib": "28ff15aba97825022c09f71e7284d3c318fd8a38d4e8afb2d878602df4fed7ae",
+    "visualizations/week12/models/106055_local.joblib": "9a8d5aba7d1462a52841b56ee89d7dd9346d108435adb37e9a676c185d17f847",
+    "visualizations/week12/models/105379_sharing.joblib": "5fbef1ec8c025ff236953e25d969f2dfe009c623d95cbab23387432be3f4d2e6",
+    "visualizations/week12/models/105666_sharing.joblib": "bcbd97f9a1d88d06add6f1fd87bacb1f192e5ff74e4121e417465cc88ff70968",
+    "visualizations/week12/models/105886_sharing.joblib": "dec680504c4e7021debb629c9b3a457b1d1e28657b9aa4f2a73d352112c2f12f",
+    "visualizations/week12/models/106113_local.joblib": "1928fb4423cc32bbbe78a4255051180f5ef61e3f87266da894460e7a4089ab88",
+    "visualizations/week12/models/105886_local.joblib": "6108f2628aac4b9929ea43714e74902f4a140216655774435810c07fb29ce245",
+    "visualizations/week12/models/106055_sharing.joblib": "19a135d9b2c1357ff25f271090c8b6d2ca346f063e21dff74364137524e340e9",
+    "visualizations/week12/models/105149_local.joblib": "55df9e2babb75d7094c6df7b608e5500f3c543cb96a1848b1b94f518da4fd1d2",
+    "visualizations/week12/models/105149_sharing.joblib": "e30c192b21cdfcb3f8cc11b2fd1c6660088dbfe7ce7edbd0b323e7c609a03624",
+    "visualizations/week12/models/105250_local.joblib": "51f584c1e95de4ae6ede9fbd77a6d32001b7af5288ac965f2c69b1fe2d9513d6",
+    "visualizations/week12/audit/prepare_complete.json": "240ba73f02b512b1e9370eb96c805f2aec0f4f832687d0db87594e36b4075a24",
+    "visualizations/week12/audit/local_q4_replay.csv": "a692113fea87e552a52b7f3458bee3ff88ca3245b12c4c5bb901a0c93967c78c",
+    "visualizations/week12/audit/local_development_replay.csv": "47998240adcacc6dd3bfb24346f1ad79d88d73905a47bb3dfb0864a616e6c9ec",
+    "visualizations/week12/audit/path_traces.json": "d81ff952ae47f4d0af5decf58942b7335c8c4c6fdcd8b5e967f906a60472c8d7",
+    "visualizations/week12/audit/point_setup_frozen.json": "7944d7899f631808c5f166a74eb8b48b94c7b5ed2adc145a7867c0184cb41a9c",
+    "visualizations/week12/audit/protocol.json": "0fb2a944da197158c1ffd77484b7fb78b84473f8fa3fecce6f9a01b712ac7f60",
+    "visualizations/week12/audit/pdf_export.json": "50207a1938c07cf892e53799b382f7d9d5c7a2efc320cac7969148866d40f018",
+    "visualizations/week12/audit/q4_evaluation.json": "f8f4edc12387f8e285129ac334ed75a501626f95725b6a4509625121702b406b",
+    "visualizations/week12/audit/interval_evaluation.json": "5412136620beb447935b6344548ecaef42763d9209ae019c584302e3dc3b8ad0",
+    "visualizations/week12/figures/04_target_and_peers.png": "caec26eec110ad151774759552d61627bfac67373d446d235d17bdd391b9efb5",
+    "visualizations/week12/figures/03_training_validation_q4.png": "117a542eb4eec6e17464301ac0786c7b7b68c9bfd574b0104858360635225426",
+    "visualizations/week12/figures/01_horizon_comparison.png": "b35f81d99665e027fa25982bd915ab56310889c2e29b9db62a28b7c36ffc8983",
+    "visualizations/week12/figures/05_interval_comparison.png": "34bc92d2d0b53f2346a9aab96834b099147d2fb5d9a219d8440cc4d3cfc57948",
+    "visualizations/week12/figures/02_target_horizon_gains.png": "d1365786439b3dc7db8d6bcfc3899ceea67351534e5ce068df54f9348cf6f61a",
+    "visualizations/week12/figures/06_local_sharing_prediction_bands.png": "d216a8dd83c5ec9c7d8c6231e58a554ccfd844fdd189becf4c640a76f48df08a",
+    "visualizations/week12/diagnostics/development_eligibility.csv": "6eae10e1a93afbcc02f87de06375b8b023babac67f246562a7c5c38023379aae",
+    "visualizations/week12/diagnostics/development_cna.csv": "dfb6a9a522d5f81b44b08646bf595d61bc5d77d21be092176dbede13021a868d",
+    "visualizations/week12/diagnostics/development_predictions.csv": "643395be5da38fc4db48f60772a5a24e1060b73c8e2b3d05adaeddd98c7dfe9c",
+    "visualizations/week12/diagnostics/peer_q4_missingness.csv": "9146f93f758541fa05a272aa10d4fbf744b87c7b8c75a3e6f6270ccbc306a838",
+    "visualizations/week12/diagnostics/report_examples.json": "d197e53ab64f9ce58910aa6b55775b7981a32013fa9f75faa82c129d18dd1d0e",
+    "visualizations/week12/diagnostics/cohort.csv": "a80014f635fadfb958d2830b6c48c6b5b6b644d5f96578ce7c488b04a364058e",
+    "visualizations/week12/diagnostics/calibration_quantiles.csv": "77c08872cf4102fc29a2f514fed80cccb0419a3edb5d1b2726e3e9d93c50c335",
+    "visualizations/week12/selection/candidates.json": "050406c4042062a05e057e7143ddc5be06d4cbde8efcc5e7441b35e8f5b426d5",
+    "visualizations/week12/selection/selected.json": "279a6df9da275c264befce2478b0e58ec61113b2640010f7368c671bbdcd0797",
+    "visualizations/week12/predictions/interval_predictions.csv": "b7360110540ff54adefa909e47eb7628bc606c86470848def8bc7ca2af41649f",
+    "visualizations/week12/predictions/daily_predictions.csv": "0df3e08254ab8ed01378da4bb8a2294ab61ee0a438d8c2c2056ca6559f267d54",
+    "visualizations/week12/figures/appendix/106113_periods.png": "436b81a02d1913c5740c7b8a7e90bd513ef0d43d0ba3f21982b78b61b66311bc",
+    "visualizations/week12/figures/appendix/106093_periods.png": "00cdfe08c803f6e937bb934459d111caf5ed16b47adc1d453f3e5e6bbcd6fc5f",
+    "visualizations/week12/figures/appendix/106055_periods.png": "1f872effc1e9c83f6cbc56446420ad826dd7563c13c54ddf10aa043eb14b342b",
+    "visualizations/week12/figures/appendix/105875_periods.png": "1631ec8fa046422766e0fd6af00164538f35686d29c6b51cb9ccae7d4d35153c",
+    "visualizations/week12/figures/appendix/105634_periods.png": "c3b3b43c2fd593e9d5f428b5646750a668160a0ace535c66c09702b9a2aa70d4",
+    "visualizations/week12/figures/appendix/105631_periods.png": "3ce04801a83f218ca1d338768916b226f447d0f35f396cbb960eb02a637699ad",
+    "visualizations/week12/figures/appendix/105666_periods.png": "1f0210567c627f911b18be048571fab8a14266c316fc021ed010c7ffd2ead904",
+    "visualizations/week12/figures/appendix/105578_periods.png": "cf88e71a5dcac73eb1983c0a3777ac2ed4a8c11f429714386580cc3317870e6a",
+    "visualizations/week12/figures/appendix/105454_periods.png": "0b14588a918e086d3addf84972f9f0402aa9f1724fdc74ca64f70f3a39a0c9c0",
+    "visualizations/week12/figures/appendix/105886_periods.png": "16b530e1cf5b1a541f91b8dc511a0cc53b780a20293760afd2d15c7cbfc15736",
+    "visualizations/week12/figures/appendix/105937_periods.png": "43a8160daa88fd2e10c1b1fab0604a489ecb6eb6473ddf81ab25472fddd7ffd0",
+    "visualizations/week12/figures/appendix/105855_periods.png": "2334d470181e295689bd2853b58eae1945b1f76954c7d31b4b26d9305937c08c",
+    "visualizations/week12/figures/appendix/105379_periods.png": "b8c3e6fa84420c4d33515cceb5558677d8babcc7e5f06db03775a0b2f021a36e",
+    "visualizations/week12/figures/appendix/105250_periods.png": "53ca03c1d7dc2c3d47bb0e291381e008557d5ee9416148c7909ab1c5acbbf873",
+    "visualizations/week12/figures/appendix/105149_periods.png": "0dde2d061660be27296c1810ba1eef8612f958945fc7fb5704b752f687396862",
+    "reports and documents/week 12/week12_main_report.pdf": "8f8f4659c734f0b352eda66cf5faf6b67c893e9362939d673bf0b99706ad9e8c",
+    "reports and documents/week 12/week12_main_report.md": "9922809f5a85a4164309932294530f583204ba9f194801ee496be2429bbcf10c",
+    "reports and documents/week 12/week12_technical_report.md": "723d36dde1cce1a5c2e54f2fe6805028d1bc3565bef3e464c1bf36c81e07c346",
+    "reports and documents/week 12/week12_code_walkthrough.md": "7f29a75713a6cdb782cde31c71c5557f79db1b88272b8d8ec8e426dd57e81d63",
+    "reports and documents/week 12/week12_appendix.md": "8670c0ca44bed7e527cd202ef31d9ba0eb07a5e19d1bacd5d121aa539a368af8",
+    "reports and documents/week 12/week12_main_report.html": "b00a5038f3984f220cc7b23515420d7f8ce17f063a457bba31389aeea6caa304",
+    "reports and documents/week 12/README.md": "3a5a0b001c4d2495312b5f90c5c9181d23811fcfaa744760c0ba33a41cff3054",
+    "reports and documents/week 12/meeting_notes.txt": "c3b9982a7aecd1d2b29bd9d8093efa7ef4585c95eabf019585abee8a6d48af26",
+    "reports and documents/week 12/week12_appendix.html": "54b42e91921314f2ac0c65540868bbfacd3d94469b38c8708abe5f9a61406e10"
+  }
+}

@@ -1,0 +1,4 @@
+horizon,better,same,worse,mean_gain,gate_better,gate_same,gate_worse
+1,6,0,9,-0.015594655112783894,2,6,7
+2,7,0,8,-0.03897995636501316,4,6,5
+3,7,0,8,-0.14367997398556978,4,6,5
