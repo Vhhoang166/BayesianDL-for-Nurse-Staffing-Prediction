@@ -1,0 +1,61 @@
+{
+  "study": "Week 11 common candidate histories; retrospective Q4 2024 evaluation",
+  "seed": 202611,
+  "cohort_source": "week 10.5/visualizations/diagnostics/cohort.csv",
+  "fit_end": "2024-06-30",
+  "selection_start": "2024-07-01",
+  "selection_end": "2024-09-30",
+  "final_refit_end": "2024-09-30",
+  "maximum_horizon": 3,
+  "origin_start": "2024-09-30",
+  "origin_end": "2024-12-28",
+  "common_target_start": "2024-10-03",
+  "common_target_end": "2024-12-29",
+  "mape_actual_threshold": 1.0,
+  "mape_rule": "Exclude actual <= 1 CNA minute per resident-day from MAPE only; retain every finite actual in MAE",
+  "history_fill": "Causal forward fill raw histories, then fit-only feature medians; no backward fill",
+  "future_covariates": "Persist each non-CNA source at its last observed origin value; update CNA recursively from predictions inside paths",
+  "candidate_pool_count": 90,
+  "cna_lags": [1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+  "other_lags": [1,2,3,7,14],
+  "summaries": ["mean7", "mean14", "std7", "range7"],
+  "p_candidates": [1,7,14],
+  "recipes": ["lags_only", "cna_summaries", "ranked4", "ranked12"],
+  "information_sets": ["CNA-only", "Expanded"],
+  "selectors": {"ARX":"training Spearman absolute association", "SARIMAX":"training Spearman absolute association", "RF":"training-only forest impurity importance", "MLP":"training-only mutual information"},
+  "ARX": [{"alpha":0.1},{"alpha":10.0},{"alpha":100.0}],
+  "SARIMAX": [
+    {"order":[0,0,0],"seasonal_order":[0,0,0,0]},
+    {"order":[0,0,1],"seasonal_order":[0,0,0,0]},
+    {"order":[0,0,1],"seasonal_order":[1,0,0,7]}
+  ],
+  "sarimax_maxiter": 150,
+  "sarimax_final_maxiter": 500,
+  "sarimax_rank_tolerance": 1e-10,
+  "RF": [
+    {"n_estimators":120,"max_depth":3,"min_samples_leaf":4,"max_features":1.0},
+    {"n_estimators":120,"max_depth":6,"min_samples_leaf":4,"max_features":1.0},
+    {"n_estimators":120,"max_depth":null,"min_samples_leaf":8,"max_features":0.7}
+  ],
+  "MLP": [
+    {"hidden_layer_sizes":[16],"activation":"relu","alpha":0.01,"learning_rate_init":0.001},
+    {"hidden_layer_sizes":[16],"activation":"tanh","alpha":0.1,"learning_rate_init":0.001},
+    {"hidden_layer_sizes":[32,16],"activation":"relu","alpha":1.0,"learning_rate_init":0.001}
+  ],
+  "mlp_max_epochs":120,
+  "mlp_check_every":5,
+  "mlp_patience_checks":4,
+  "mlp_min_delta":0.0001,
+  "intervals": {
+    "method":"Facility- and horizon-specific absolute-residual split conformal-style intervals",
+    "levels":[0.8,0.9,0.95],
+    "calibration_target_start":"2024-10-03",
+    "calibration_target_end":"2024-10-31",
+    "evaluation_target_start":"2024-11-03",
+    "evaluation_target_end":"2024-12-29",
+    "minimum_evaluation_origin":"2024-10-31",
+    "quantile":"ceil((n+1)*level) order statistic; infinite if rank > n",
+    "lower_bound":"max(0, point minus quantile)",
+    "claim":"Empirical time-ordered coverage only; no automatic exchangeability guarantee for dependent series"
+  }
+}

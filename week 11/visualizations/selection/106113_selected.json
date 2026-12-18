@@ -1,0 +1,278 @@
+[
+  {
+    "facility": "106113",
+    "family": "ARX",
+    "seed": 1263741,
+    "p": 1,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1"
+    ],
+    "feature_count": 1,
+    "setting": {
+      "alpha": 0.1
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 16.349926610646442,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "106113_ARX_cna",
+    "final_feature_rank": 1,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "106113",
+    "family": "ARX",
+    "seed": 1263741,
+    "p": 1,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1"
+    ],
+    "feature_count": 1,
+    "setting": {
+      "alpha": 0.1
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 16.349926610646442,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "106113_ARX_expanded",
+    "final_feature_rank": 1,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "106113",
+    "family": "SARIMAX",
+    "seed": 1263742,
+    "p": 1,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1"
+    ],
+    "feature_count": 1,
+    "setting": {
+      "order": [
+        0,
+        0,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "setting_index": 1,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 16.349605014729047,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "106113_SARIMAX_cna",
+    "final_feature_rank": 1,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "106113",
+    "family": "SARIMAX",
+    "seed": 1263742,
+    "p": 1,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1"
+    ],
+    "feature_count": 1,
+    "setting": {
+      "order": [
+        0,
+        0,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "setting_index": 1,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 16.349605014729047,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "106113_SARIMAX_expanded",
+    "final_feature_rank": 1,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "106113",
+    "family": "RF",
+    "seed": 1263743,
+    "p": 1,
+    "recipe": "cna_summaries",
+    "feature_names": [
+      "cna_lag1",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_std7",
+      "cna_range7"
+    ],
+    "feature_count": 5,
+    "setting": {
+      "n_estimators": 120,
+      "max_depth": 3,
+      "min_samples_leaf": 4,
+      "max_features": 1.0
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 16.501613794016038,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "106113_RF_cna",
+    "final_feature_rank": 5,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "106113",
+    "family": "RF",
+    "seed": 1263743,
+    "p": 1,
+    "recipe": "cna_summaries",
+    "feature_names": [
+      "cna_lag1",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_std7",
+      "cna_range7"
+    ],
+    "feature_count": 5,
+    "setting": {
+      "n_estimators": 120,
+      "max_depth": 3,
+      "min_samples_leaf": 4,
+      "max_features": 1.0
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 16.501613794016038,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "106113_RF_expanded",
+    "final_feature_rank": 5,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "106113",
+    "family": "MLP",
+    "seed": 1263744,
+    "p": 1,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1"
+    ],
+    "feature_count": 1,
+    "setting": {
+      "hidden_layer_sizes": [
+        16
+      ],
+      "activation": "relu",
+      "alpha": 0.01,
+      "learning_rate_init": 0.001
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 16.361332551116508,
+    "selected_epochs": 120,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "106113_MLP_cna",
+    "final_feature_rank": 1,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "106113",
+    "family": "MLP",
+    "seed": 1263744,
+    "p": 1,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1"
+    ],
+    "feature_count": 1,
+    "setting": {
+      "hidden_layer_sizes": [
+        16
+      ],
+      "activation": "relu",
+      "alpha": 0.01,
+      "learning_rate_init": 0.001
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 16.361332551116508,
+    "selected_epochs": 120,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "106113_MLP_expanded",
+    "final_feature_rank": 1,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  }
+]

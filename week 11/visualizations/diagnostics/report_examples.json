@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "largest_improvement",
+    "facility": "105886",
+    "family": "SARIMAX",
+    "gain": 0.8245662337208319,
+    "cna_mae": 16.4050787100094,
+    "expanded_mae": 15.580512476288568,
+    "figure": "03_largest_improvement_105886_SARIMAX.png"
+  },
+  {
+    "kind": "largest_deterioration",
+    "facility": "105937",
+    "family": "SARIMAX",
+    "gain": -11.53145472845943,
+    "cna_mae": 8.78138714885543,
+    "expanded_mae": 20.31284187731486,
+    "figure": "03_largest_deterioration_105937_SARIMAX.png"
+  },
+  {
+    "kind": "rf_example",
+    "facility": "106055",
+    "family": "RF",
+    "gain": 0.385471400352511,
+    "cna_mae": 18.226332186475886,
+    "expanded_mae": 17.840860786123375,
+    "figure": "03_rf_example_106055_RF.png"
+  }
+]

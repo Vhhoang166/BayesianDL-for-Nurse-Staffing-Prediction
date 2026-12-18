@@ -1,0 +1,395 @@
+{
+  "created_utc": "2026-10-16T04:22:18.457332+00:00",
+  "status": "fixed_before_week11_q4_results",
+  "config": {
+    "study": "Week 11 common candidate histories; retrospective Q4 2024 evaluation",
+    "seed": 202611,
+    "cohort_source": "visualizations/week10_5/diagnostics/cohort.csv",
+    "fit_end": "2024-06-30",
+    "selection_start": "2024-07-01",
+    "selection_end": "2024-09-30",
+    "final_refit_end": "2024-09-30",
+    "maximum_horizon": 3,
+    "origin_start": "2024-09-30",
+    "origin_end": "2024-12-28",
+    "common_target_start": "2024-10-03",
+    "common_target_end": "2024-12-29",
+    "mape_actual_threshold": 1.0,
+    "mape_rule": "Exclude actual <= 1 CNA minute per resident-day from MAPE only; retain every finite actual in MAE",
+    "history_fill": "Causal forward fill raw histories, then fit-only feature medians; no backward fill",
+    "future_covariates": "Persist each non-CNA source at its last observed origin value; update CNA recursively from predictions inside paths",
+    "candidate_pool_count": 90,
+    "cna_lags": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "other_lags": [
+      1,
+      2,
+      3,
+      7,
+      14
+    ],
+    "summaries": [
+      "mean7",
+      "mean14",
+      "std7",
+      "range7"
+    ],
+    "p_candidates": [
+      1,
+      7,
+      14
+    ],
+    "recipes": [
+      "lags_only",
+      "cna_summaries",
+      "ranked4",
+      "ranked12"
+    ],
+    "information_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "selectors": {
+      "ARX": "training Spearman absolute association",
+      "SARIMAX": "training Spearman absolute association",
+      "RF": "training-only forest impurity importance",
+      "MLP": "training-only mutual information"
+    },
+    "ARX": [
+      {
+        "alpha": 0.1
+      },
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 100.0
+      }
+    ],
+    "SARIMAX": [
+      {
+        "order": [
+          0,
+          0,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "order": [
+          0,
+          0,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "order": [
+          0,
+          0,
+          1
+        ],
+        "seasonal_order": [
+          1,
+          0,
+          0,
+          7
+        ]
+      }
+    ],
+    "sarimax_maxiter": 150,
+    "sarimax_final_maxiter": 500,
+    "sarimax_rank_tolerance": 1e-10,
+    "RF": [
+      {
+        "n_estimators": 120,
+        "max_depth": 3,
+        "min_samples_leaf": 4,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 120,
+        "max_depth": 6,
+        "min_samples_leaf": 4,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 120,
+        "max_depth": null,
+        "min_samples_leaf": 8,
+        "max_features": 0.7
+      }
+    ],
+    "MLP": [
+      {
+        "hidden_layer_sizes": [
+          16
+        ],
+        "activation": "relu",
+        "alpha": 0.01,
+        "learning_rate_init": 0.001
+      },
+      {
+        "hidden_layer_sizes": [
+          16
+        ],
+        "activation": "tanh",
+        "alpha": 0.1,
+        "learning_rate_init": 0.001
+      },
+      {
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "activation": "relu",
+        "alpha": 1.0,
+        "learning_rate_init": 0.001
+      }
+    ],
+    "mlp_max_epochs": 120,
+    "mlp_check_every": 5,
+    "mlp_patience_checks": 4,
+    "mlp_min_delta": 0.0001,
+    "intervals": {
+      "method": "Facility- and horizon-specific absolute-residual split conformal-style intervals",
+      "levels": [
+        0.8,
+        0.9,
+        0.95
+      ],
+      "calibration_target_start": "2024-10-03",
+      "calibration_target_end": "2024-10-31",
+      "evaluation_target_start": "2024-11-03",
+      "evaluation_target_end": "2024-12-29",
+      "minimum_evaluation_origin": "2024-10-31",
+      "quantile": "ceil((n+1)*level) order statistic; infinite if rank > n",
+      "lower_bound": "max(0, point minus quantile)",
+      "claim": "Empirical time-ordered coverage only; no automatic exchangeability guarantee for dependent series"
+    }
+  },
+  "source_root": "/Users/tam1611/Desktop/Mingyang Li/BayesianDL-for-Nurse-Staffing-Prediction",
+  "git_commit": "7698b9706a0278d0292951957bc0f42d7759af0a",
+  "git_dirty": true,
+  "historical_content_hashes": {
+    "code/week 10/README.md": "31a7a7b746d74d792c8f9de80b536c63d7867a09f259e89d5e5662ade16b06c7",
+    "code/week 10/build_week10_reports.py": "3005e14da909c3ac1b65cf5202789ccd8388e8867ce1c69aeec9d0c2cb2adc6c",
+    "code/week 10/config/week10_config.json": "9b38db21ffb733e5dc1f62146d75105929096f86afafa8ff5c5ffea54cf779a7",
+    "code/week 10/create_week10_figures.py": "a839d1736ea2ca3731922b4c3b69895de924e060e4ed8f3ea91d8ae8bd839af6",
+    "code/week 10/create_week10_training_fit.py": "14a3955cf21b04c522febfdc629facb11e6dae4239b028824e663ad1735c803c",
+    "code/week 10/requirements-week10.txt": "2c96e8f55ca2976a8c20ddd3be49476d1396315a727342a3cce2ef1213cf3cad",
+    "code/week 10/run_week10.py": "3db0f4d4c4fd40f5d9903bab3988f355d048b9b775425436fc6ccfda6f6d146f",
+    "code/week 10/run_week10.sh": "4ee34f33f691dcf48f2bdf6486838986a7128bdac4bb3a5449cbe4c7caf981d4",
+    "code/week 10/src/__init__.py": "cb8814ea5f52eee43dac0fd11898b3c80a42ca6116536e95f1267c2e79a40ec4",
+    "code/week 10/src/week10_data.py": "a2f01b1346f7a0644a894429180a1373b977bbceee0fcaf3953e806a13657c80",
+    "code/week 10/src/week10_diagnostics.py": "b16798243fbfb251a3e419c8932aecf4ba5f028edc2c38c3de75c3cf67f3875f",
+    "code/week 10/src/week10_evaluation.py": "664531111520d46baa889d91d2486a886f71a264e43a84ddb1761fb1b40b1ee2",
+    "code/week 10/src/week10_features.py": "d73063177606742cc8236898fdb9ee9eeef70bc9f7d8d0cf5d840d75129a1b08",
+    "code/week 10/src/week10_forecasting.py": "ce5a6fd10ab825874e765e144051a6ecedfc524ef55f7d935341b8c20700407d",
+    "code/week 10/src/week10_models.py": "c4bb3ae976ea149490ecd851d3d88ddb91e9ee0dedf9a600f094728d831aec2f",
+    "code/week 10/src/week10_plots.py": "c05d265cde7074e454ac1a81f35981060168b30a59bb14289d7aa9aa70bfec3f",
+    "code/week 10/src/week10_validation.py": "4dc3367336f89529ac87d7f91b535e2da3821e030776ef98639706ec5157dad1",
+    "code/week 10.5/README.md": "1e5a432eaa3df4cbdcb38f620d0b2a807b2ea73510f1da75d95d85c3554af99c",
+    "code/week 10.5/build_week10_5_reports.py": "56c139d1dfaf45c8759d63f049ddc4aff181241ccc2f448e8f10f01207999dc3",
+    "code/week 10.5/create_week10_5_figures.py": "9f02b57ce342955ff343ae2c9274e74989293cf720c42316b1d0eaa1deb1f039",
+    "code/week 10.5/export_week10_5_pdf.cjs": "f4e68937086e98f7dc3b9c3b6fef9ae7004874fdb14ef6125cfe176c6eab44b3",
+    "code/week 10.5/requirements-week10_5.txt": "3f32d987b194117578f4891479f7864132d6183d3cea134965f7eab3b956bccb",
+    "code/week 10.5/run_week10_5.py": "df9513e166c2e1f17615034195df5895306606ef3fb69fe8d1d5ca2ad2330858",
+    "code/week 10.5/validate_week10_5.py": "27b690cd8d34502fc793b0edb6dade9166ab3c135b9ba69c4db485d995bf6a5e",
+    "code/week 10.5/week10_5_plots.py": "61af76590887b016284bdfcabc3c151038b84466eca6c9481af4acb549ec39d3",
+    "reports and documents/week 10/WEEK10_README.md": "d0454780f379109f52efbdf84dca2962d35d464db29e11d4209d4317dda02961",
+    "reports and documents/week 10/week10_main_report.html": "0f1c404885050409ed6442cfe639fa8047e5bd2213490e37e78182857b76ef90",
+    "reports and documents/week 10/week10_main_report.md": "444ca38daf029604ce9d75979869f5979114a3b803c58182bfa0c46f939b625e",
+    "reports and documents/week 10/week10_main_report.pdf": "441e18eb97c9aad9aa1eb86380de10aeb659744cdecc8b748cae3e09b749b16d",
+    "reports and documents/week 10/week10_technical_report.md": "ef51f04a597c890cefa84c9bb7c7304dbdb4a45f27ceca023f9782aba27fc900",
+    "reports and documents/week 10.5/00_READ_ME_FIRST.md": "35c952472c97c6d7e309ce79b0c6ed01ddd44277cad4a061bcfdd76de7142fc7",
+    "reports and documents/week 10.5/README.md": "682b0762c1dac8d197c0d0be28e2a220cc28c2a39246cdb2ad8228eb51e314a7",
+    "reports and documents/week 10.5/week10_5_appendix.html": "21c49d695d36892ccefb91ba39e6e5b711e1602f477f7ff52aaa7750760211d3",
+    "reports and documents/week 10.5/week10_5_appendix.md": "3c8fae67474e5b95260019fa659c9419ac31be0eebb8e4663267392910fefff8",
+    "reports and documents/week 10.5/week10_5_main_report.html": "3359ad061ad249cea852cf175d0f95f829db3b7665d097480c4adc5cddfa3a4b",
+    "reports and documents/week 10.5/week10_5_main_report.md": "708165a659ac30c4a5257e6c3db687346273bbc15a5a46ad661b7d65658a3464",
+    "reports and documents/week 10.5/week10_5_main_report.pdf": "e6f9fd1e3b957a91380ece5a5f641b3c25e75886cfe532ac498d1b7f8e5b1305",
+    "reports and documents/week 10.5/week10_5_technical_report.md": "afb40baa7396bf481748a692c406d076e41a40fa56f5e993db72a26ee7daf219",
+    "visualizations/week10/README.md": "aec087d2a4be145ab70d1a429c2c741f7c2b046da8d305e5ee90fcd03ce997b4",
+    "visualizations/week10/figures/01_experimental_design.png": "31a5c8f17bd40164560fd5cce0bf40f92a8ed68b6f61f80b2f1e418ff36493f4",
+    "visualizations/week10/figures/02_representative_facility_forecasts.png": "a3e192f306f93057f8a3ce55cf8b82e3b59b46ac223a5a18f6fc208d1540c76a",
+    "visualizations/week10/figures/03_fixed_origin_multistep_paths.png": "f7ec4173a15aea8aa78e20635dd2067ae41968f99d6dfabf60be158320526137",
+    "visualizations/week10/figures/04_forecast_horizon_degradation.png": "f54ae5621c8fa0ed7760b81cfc69c5ac38056cd0489ea0540dd4f064106fa449",
+    "visualizations/week10/figures/05_model_comparison_key_horizons.png": "3e6781fccee0df01c12b297e6dfacd9e9213a5c22db4aa5881787026e916fd57",
+    "visualizations/week10/figures/06_facility_model_heterogeneity.png": "951138f711b23593edbb9c9d2a969949bbd6541b1be3e3e9230afdc264d1c3f9",
+    "visualizations/week10/figures/06b_facility_absolute_mae.png": "bb1d18f329b1056d42a26e767f0fa796e74eaeb323d8bf9ac2706754788382f7",
+    "visualizations/week10/figures/07_size_group_comparison.png": "d6fdc6b1d3222d649d83852c444ce299fe46d7037f5bb7bd7993e1bc1bed9d50",
+    "visualizations/week10/figures/08_training_fit_and_q4_forecasts.png": "6704bdab413fc8c129a5a0bf7b7c809aa82088773cb73d72e1400ab103c0b309",
+    "visualizations/week10/figures/09_daily_h1_vs_fixed_origin_h10.png": "425966a7381a102a63d6c6c86e1a0bfa0230eba5abddae7c9c39bc4d2baaefab",
+    "visualizations/week10/figures/appendix_training_fit/105149_training_fit.png": "7e9d27bb4350f69ea5bbffa6f3031f17366e06b638a374752f475bce846b2fbc",
+    "visualizations/week10/figures/appendix_training_fit/105250_training_fit.png": "ad53987b0b71e82470bc5546bdc9ff1981f14252d452eb88aedd2ece70f87ef6",
+    "visualizations/week10/figures/appendix_training_fit/105379_training_fit.png": "bc26cddf5aa997d0f80728396bdff3ea797761806e3620129d5ddab8a5638f27",
+    "visualizations/week10/figures/appendix_training_fit/105454_training_fit.png": "6184bb89f41cd13e48c31ff26540a2f028414c51d8a24306e3942d5351c54351",
+    "visualizations/week10/figures/appendix_training_fit/105578_training_fit.png": "8d08d5595501b047f0692bbff2af47fdc72463105ff6dfab7d23be1552231019",
+    "visualizations/week10/figures/appendix_training_fit/105631_training_fit.png": "02348ce9837bd94b8f9b8c38c345d28c8ac0e95e4183bf5efd8b61e4cfced736",
+    "visualizations/week10/figures/appendix_training_fit/105634_training_fit.png": "bc30d6a77d5244dc035ee7ee0ce05a2a09bfd0ade48e607a22f529272e4d2585",
+    "visualizations/week10/figures/appendix_training_fit/105666_training_fit.png": "36f31b135df1c6e5089d68f9626c18f4fa6ae6ec726c098e5b1ffd95a1d7f06c",
+    "visualizations/week10/figures/appendix_training_fit/105855_training_fit.png": "2525dfe57738b2b51550383ad3cea7a0df569e7c62c1cab0739e81c414a6ab8d",
+    "visualizations/week10/figures/appendix_training_fit/105875_training_fit.png": "9e9c1321b3adf2754287eca4fbb926a381e38c476680bb7c7b7953dc31b97a65",
+    "visualizations/week10/figures/appendix_training_fit/105886_training_fit.png": "4f78c06c1296d31eacca423c3d0971d77a3c16ebe25c96076c9b8b0efadac544",
+    "visualizations/week10/figures/appendix_training_fit/105937_training_fit.png": "6ae8fd32c06afbceeaa001473e696c518da20e8557f8e168789a68eea5557b0e",
+    "visualizations/week10/figures/appendix_training_fit/106055_training_fit.png": "860ed624e18defacc274b050839f12490d1232c1c405b1d93e8a67555cddb127",
+    "visualizations/week10/figures/appendix_training_fit/106093_training_fit.png": "c355b6d522332214b19c439cf781549680057bac252d7ac3620017ca9c997ac8",
+    "visualizations/week10/figures/appendix_training_fit/106113_training_fit.png": "17813774df0b9c1c80ad1951393a6d3e01eb258c8d4c21b98939bc296d8306a9",
+    "visualizations/week10/index.html": "e6149c33a395336147d06349202c621153dad7b0678af5b7d91253f2198bb953",
+    "visualizations/week10/validation/week10_eligibility_cohort.csv": "bddf91fdf536019ec650c7ac9cd56a28ca97bf3dd3d0c5bbfd0c5e13e1f9f498",
+    "visualizations/week10/validation/week10_training_fit_refit_checks.csv": "0b69133c611ce7956ed5eadc4b3fd48842f8fada891605c513d13f97362454b0",
+    "visualizations/week10/week10_evaluated_facilities.csv": "6f37f45a69219bf8bb5b214d2dc4ef8eecd03fb0798f71dd69b073672d61d6f7",
+    "visualizations/week10/week10_extreme_observation_audit.csv": "6fe641892a514ecbb79f314a24dcfda8328e1b31fb07c959f87cb7780806739e",
+    "visualizations/week10/week10_extreme_value_sensitivity.csv": "5555419a73a8564536710b88d525f47127a5d4e1083e61356c8f7cc4d959eb70",
+    "visualizations/week10/week10_metrics_by_facility.csv": "7588ff2907a6f99704ff8e6a3c602c83280abaafc6f9436fb047c93eb8485081",
+    "visualizations/week10/week10_metrics_by_facility_all_origins.csv": "ae70114d717b1c636a405122815eaf1d3a725eb24be1ca2bca0e95559fd07f17",
+    "visualizations/week10/week10_metrics_by_horizon.csv": "b8da56f5c9ede8e71e955219b88e2dedcf23f8968d42868ce2c339e96277dcf0",
+    "visualizations/week10/week10_metrics_by_horizon_all_origins.csv": "051091e48e9bdd67c59f6565d439b4fe311c75cfd90ecb51fd555059efac4a59",
+    "visualizations/week10/week10_metrics_by_size.csv": "dd49705dc51d1cc404e9a330131d18d88251a3b105e2cdb278f1d1b7523ed28e",
+    "visualizations/week10/week10_metrics_by_size_all_origins.csv": "bd6dbd24e97a742b8301648c8925ab063dd3aad8fb08b7ae4adcdfd96cd2f84b",
+    "visualizations/week10/week10_overall_model_summary.csv": "a677c7090d022d89896d9490fd01c339af6487df370e48cc48016d58c7db54fa",
+    "visualizations/week10/week10_overall_model_summary_all_origins.csv": "72a4f6f9a2f185214d0abfb6f6e3817f90329047dc2b2107540830382d0bbcca",
+    "visualizations/week10/week10_predictions.csv": "e4452935ec850792ecb9f8a655aea05ef9de9de25424cf41a2dca30afcaae111",
+    "visualizations/week10/week10_reporting_manifest.json": "d74c3f65830f21f5d2d116362cee907feff9f08a3e1f58187a1f310b5e2db23c",
+    "visualizations/week10/week10_run_manifest.json": "4c903b0741c19e0dc190632210d17edcc4e106834e7675dd4cf5dcee71e2dc55",
+    "visualizations/week10/week10_selected_daily_outcomes.csv": "df8928f30ab5763afa099fdf9f979dde043030a47bdbe2355fc2fbfd0ce647be",
+    "visualizations/week10/week10_selected_facilities.csv": "6f37f45a69219bf8bb5b214d2dc4ef8eecd03fb0798f71dd69b073672d61d6f7",
+    "visualizations/week10/week10_selected_hyperparameters.csv": "e2f3b5d41089285287341a71581eb2d8998497499787ddf9d5bd55f1c8742f6d",
+    "visualizations/week10/week10_training_fit_diagnostics.csv": "10c17faaea316f34c31a4c961286b3173a3b80b5ae664e0861b3c149fac8966e",
+    "visualizations/week10/week10_training_fit_manifest.json": "cb1b66e5f171b5038fd150325440e21c0788575979b9208d8712c641ff066cb7",
+    "visualizations/week10/week10_validation_checks.csv": "ab2da8f483f49ce3392d6039df38c83bde6d40ed11e41e49610c93b05bf00168",
+    "visualizations/week10_5/README.md": "764a3eda955887c08699814f0e364e254c967c235366ee3aa5dc40b64f895854",
+    "visualizations/week10_5/audit/delivery_checks.json": "a596d4cf62e685a66681b8bdaaa00a5444171b44d0448e7808281dce985101a6",
+    "visualizations/week10_5/audit/pdf_export_manifest.json": "0967c77a40d1f92e80baf81d96784b02777b8e6eb6a2e74d4f77e147c625be0d",
+    "visualizations/week10_5/audit/reconstruction_checks.csv": "8f0c42772245bd5596ae3de2c5e747991e90edd6dc13d405f1f44e240711655d",
+    "visualizations/week10_5/audit/run_manifest.json": "454074ebcd076a774fdc577732ef7bbc514140a5f2934959cd290c04995e4600",
+    "visualizations/week10_5/diagnostics/cases.json": "61657a656012bb5ffabfee9e28ebf72757495920cbccaf04c4425044c7dcfe63",
+    "visualizations/week10_5/diagnostics/cohort.csv": "a80014f635fadfb958d2830b6c48c6b5b6b644d5f96578ce7c488b04a364058e",
+    "visualizations/week10_5/diagnostics/daily_h1_predictions.csv": "af68fa52495c930520d1e183663abd7147136846273a0ebe9a8347789b6d3241",
+    "visualizations/week10_5/diagnostics/facility_period_patterns.csv": "9a43c3c5f8806308f154e1861dec1ee684b8e9444aaba3f4e2e4685a7117eaa7",
+    "visualizations/week10_5/diagnostics/frozen_selected_settings.csv": "920fdb20464805269767196e84ea0fe5de391170577f2040c15abe82c7970b33",
+    "visualizations/week10_5/diagnostics/model_inputs_and_candidates.csv": "1378cacb62e1c84c90beb7e326bd15d1e916ce9a05e27a59e92b66ed208a79f4",
+    "visualizations/week10_5/diagnostics/selected_settings_by_facility.csv": "333eb2198690574a52c41e61ced889619d07cc7b414f16f802f0ad34db51568a",
+    "visualizations/week10_5/figures/01_matched_train_validation_q4_h1.png": "beb2e3a9b8786f9918dd4c935cb5d75f6c4fe64e95d265cf746aa502fce02a0f",
+    "visualizations/week10_5/figures/01_q4_h1_absolute_mae.png": "7a9b1882e3d8bd60029592b48ac8accf859837421177327aabf8a8ee565160f0",
+    "visualizations/week10_5/figures/01_training_h1_absolute_mae.png": "0c602b8f7de6af8bba01d2fae70cc0538d942d6f528c3b13a28d1ccc56e99061",
+    "visualizations/week10_5/figures/01_validation_h1_absolute_mae.png": "6f9292ca2cd80405e636eee22ae30219d0ac2aae359140c75d5a860e240bf4db",
+    "visualizations/week10_5/figures/02_q4_h1_h2_h3.png": "47b9c741fde4b36fdde1c9d19f175b71b5a2f0b99fc7fa473c06a2440b384a09",
+    "visualizations/week10_5/figures/02_q4_h2_absolute_mae.png": "0af1fa7271459a20b465fa4245d1438bf3495072de200025e5d71de1627e825e",
+    "visualizations/week10_5/figures/02_q4_h3_absolute_mae.png": "8346efd79d16416f894e491c27a0d4618047de61ade5d81d66181584da61733d",
+    "visualizations/week10_5/figures/03_aggregate_absolute.png": "a4db38443997d3eaf2c0b8a0972c6886876494f3aac3ed2b55ac3c733461272f",
+    "visualizations/week10_5/figures/03_aggregate_absolute_and_gap.png": "98b53c4925d55bef9e5b470ff16b7c22e11b795e44978a9732f4f0fe72ca26d8",
+    "visualizations/week10_5/figures/03_aggregate_gap.png": "10f2e38a4174f14c81b49dbc24195941bd7ce1407c2b4a3ddd2b1e47ec14871e",
+    "visualizations/week10_5/figures/04_ar_winner_105634.png": "84a87433f1456d2a16202512a1f3596d639cefc98ce5e9abaedd523fef752806",
+    "visualizations/week10_5/figures/05_regularized_linear_105149.png": "f291cc6a4b779b9c68e8abf67b7181f0a1cf2a2b40f4979936bb67efa87c6868",
+    "visualizations/week10_5/figures/06_nonlinear_105631.png": "4d9d44eefef838217e07b300e4b8ea8bd418f9b34b32ab173b5165d418b833d6",
+    "visualizations/week10_5/figures/07_near_tie_105937.png": "03976a174814b6f9febe74119af2c32b6c77f4b709523acf195306894ba37759",
+    "visualizations/week10_5/figures/08_training_gap_105666.png": "b0284bd33d7da89b8e705634ea9190aaa154dd4f4604cd24463ba91e9b96f788",
+    "visualizations/week10_5/figures/09_daily_h1_vs_fixed_origin.png": "a5f0879c5a568d97bdf8c0b2033a655f1b864d9582afaec9a6af17caecfeb71b",
+    "visualizations/week10_5/figures/appendix/105149_linear_and_kernel.png": "c7db1fc47506e3917cf9f018869036ed86a0cafa5bd16cd996fafc9acbf8a556",
+    "visualizations/week10_5/figures/appendix/105149_neural.png": "13034137d7695c0c0b240f1821db2f282e0391c18cf7b31a2a9e05f98103660d",
+    "visualizations/week10_5/figures/appendix/105149_statistical.png": "f3ab950758daf9cec9807ba4ee185c93294bde05c0db1e2391737582678bd620",
+    "visualizations/week10_5/figures/appendix/105149_trees.png": "61368b3c5b0c959ee45e7be78768e3434cf3e7d19b08e75b5df3484da4976a6b",
+    "visualizations/week10_5/figures/appendix/105250_linear_and_kernel.png": "b19132e716dfe7f045a0aebb6cac0c548299cb1738161e2c0d063df97cc126e4",
+    "visualizations/week10_5/figures/appendix/105250_neural.png": "aad123c1aeee6fd399559e3afa776a80161ce6749e8ac92d29496913a6afcb48",
+    "visualizations/week10_5/figures/appendix/105250_statistical.png": "a0553d2fbc7b8bcfa2284947786fccec75a6d8c48d07e53a588b29a91ba65f65",
+    "visualizations/week10_5/figures/appendix/105250_trees.png": "3d354cbd93cf82487b30cc4e1e65d95a9be21ba5be3bf89fefed798ee4e7e4eb",
+    "visualizations/week10_5/figures/appendix/105379_linear_and_kernel.png": "e240ff5a28764564b6f9d497b0855d49bc7428febf7d8ba59f55d865852c379f",
+    "visualizations/week10_5/figures/appendix/105379_neural.png": "9c708658e4b6a56c048ce12d10c29e6286476c389ff3fd67ea2b811826bd361d",
+    "visualizations/week10_5/figures/appendix/105379_statistical.png": "01bc55146384371a65e5bfc9b1ee714ea42fcc082945f05e2ee7ba5da196634d",
+    "visualizations/week10_5/figures/appendix/105379_trees.png": "82beeed12667116981285dbedb3c69000f98b7085fddf093550d06ef140c456e",
+    "visualizations/week10_5/figures/appendix/105454_linear_and_kernel.png": "2211abd8fc8addccd9a7862cffa784571738468118a4d53cd2f13bd61249e081",
+    "visualizations/week10_5/figures/appendix/105454_neural.png": "222723ead41088105f74b3d0da10071cd8f17dfaaf382f1c7453068038d000b6",
+    "visualizations/week10_5/figures/appendix/105454_statistical.png": "36e4a7545cececafa45281ac38e8e99f784c485979a4d3703d3b91575f599a0b",
+    "visualizations/week10_5/figures/appendix/105454_trees.png": "093c8c4e105cc8704e3c73e352b1e35156f2f8864501249b2d2ec6aae77cff38",
+    "visualizations/week10_5/figures/appendix/105578_linear_and_kernel.png": "268bfe6c938fd19e902a9664a070091b3f8da9df508fd926b73641d7e5ddd91e",
+    "visualizations/week10_5/figures/appendix/105578_neural.png": "c6daf27fd546ed56d22bd74a00ab3213d37a71220f272cd9e0b425d0c15da36c",
+    "visualizations/week10_5/figures/appendix/105578_statistical.png": "38cf839f30e7bf28340f1043a095db5cc2cdc59293c607c4d6539ab1f85cd7fa",
+    "visualizations/week10_5/figures/appendix/105578_trees.png": "e804cea86d4acbcbec8148a097320723206bd2904915f18845bdb725e76b9c2b",
+    "visualizations/week10_5/figures/appendix/105631_linear_and_kernel.png": "3efe101d9836f3190d146e3a04937df4257f66c86fea525917f27c5498be74c4",
+    "visualizations/week10_5/figures/appendix/105631_neural.png": "9b1369ca034c6bb4db29d5d0c1a22cad2fbd7ed92047eec7f7def143ae715bb5",
+    "visualizations/week10_5/figures/appendix/105631_statistical.png": "598dd158691fe314ac36864efabeee8f35655567827ee7326daa447e1d22e1cd",
+    "visualizations/week10_5/figures/appendix/105631_trees.png": "ba424c9ce0e9cb81cf40c7ca9ca51980522fd9f399f5b7f5184a2300d172377c",
+    "visualizations/week10_5/figures/appendix/105634_linear_and_kernel.png": "9c7cf7ea8941166b72c2e69e3e4b65f1b62e446b39d76ee16603c49e5905f53c",
+    "visualizations/week10_5/figures/appendix/105634_neural.png": "821ecc00f64eec2acf3452a8fb5c6d0f2b5a908784840b046d572d8d7fe4912f",
+    "visualizations/week10_5/figures/appendix/105634_statistical.png": "da54f59cf0d7a0bb964e89d46673be37fd843ef1a253b337da46529a036540e5",
+    "visualizations/week10_5/figures/appendix/105634_trees.png": "7992eb55b4dac9d7c74ab48b8f648c57fd743784faf1fbee4218832e3fbf2448",
+    "visualizations/week10_5/figures/appendix/105666_linear_and_kernel.png": "74b2b46f5cf1f68779038e752371a6b1bef477dc752ff3d71c1b00fd97b63123",
+    "visualizations/week10_5/figures/appendix/105666_neural.png": "5709922d4a11a37c4d5f0f8597beb93af0b536ea34fcbd2fe2a085bb62c52937",
+    "visualizations/week10_5/figures/appendix/105666_statistical.png": "116f938a42afa5583155ed9e3b9b189af52982a347ab9f68a2035c32bd4322fc",
+    "visualizations/week10_5/figures/appendix/105666_trees.png": "c08fe24672d5f6510b42e71e5dd896afbe281c6364b57921a0497873da6112dc",
+    "visualizations/week10_5/figures/appendix/105855_linear_and_kernel.png": "a991b41b5449beba05b5bbabc0ec372689278b319c7e569e8ea52da2351f996e",
+    "visualizations/week10_5/figures/appendix/105855_neural.png": "eb5349de9f66d9f0ca364b93ae6acb9ab88576a189f4f33819e34d67a3b029a2",
+    "visualizations/week10_5/figures/appendix/105855_statistical.png": "ee31febe5ab44fe3d1592e57e83b8ad5cc0c50628222e26acbfe15e7b8b5989e",
+    "visualizations/week10_5/figures/appendix/105855_trees.png": "3c0d18a3a6f9f3761802e6abbdedf78955fbd6b0ce3c08826e3bc0b063c2f75f",
+    "visualizations/week10_5/figures/appendix/105875_linear_and_kernel.png": "344847a06119ce656ea8f779d64526a114bb5c8de3ebaa417c8bcf37153025a9",
+    "visualizations/week10_5/figures/appendix/105875_neural.png": "c43ee0e4617b6063dd6624d53e51d838d0cad1edf4db633c1fe3db941002e69a",
+    "visualizations/week10_5/figures/appendix/105875_statistical.png": "7b2fb3ccb9f480acd42b73dc8724e9060ee84a9add18c3bcb347ae1dd4cbcf2d",
+    "visualizations/week10_5/figures/appendix/105875_trees.png": "f431f0580c51ea809fe76d0f515a56fe8521baa872ce07dc22ab92bdbf64399e",
+    "visualizations/week10_5/figures/appendix/105886_linear_and_kernel.png": "ceef45c7638775e7c1df95c557644228167b3ad0cb78d419a089cae69ab84cdc",
+    "visualizations/week10_5/figures/appendix/105886_neural.png": "166b1e7f446e858b0b8e030055e68f632298349a0fe1708d533f51c66ac26ce6",
+    "visualizations/week10_5/figures/appendix/105886_statistical.png": "ca2b151b2ac0e3b4dbe02baa295808be5fd229b23a88bbb93f573bbae8b9f9a7",
+    "visualizations/week10_5/figures/appendix/105886_trees.png": "f2db511e82bd690e1d28d40f13eb19f33c9975d195834d9cf07e54fc32de18b8",
+    "visualizations/week10_5/figures/appendix/105937_linear_and_kernel.png": "44c19cea8b39514e9f1252eb2e51a500a460f55a0ed55424642444ed827c176c",
+    "visualizations/week10_5/figures/appendix/105937_neural.png": "bd22196e9a8281e925b062373ebf012ebb4cdc60df5864694483b8002bd7940d",
+    "visualizations/week10_5/figures/appendix/105937_statistical.png": "7eff10dea3a16a5805835315d4277d8414d9dac820e6425236a405781f1b9e4b",
+    "visualizations/week10_5/figures/appendix/105937_trees.png": "3615b418e878d8bf3e93b6f01c69b75cac6c6fc8972b17cbe34b8a691ca021c4",
+    "visualizations/week10_5/figures/appendix/106055_linear_and_kernel.png": "c96753ecb518e5f0619e961c73b45c2cb2ac242f744c2109f7190f12cb1dab62",
+    "visualizations/week10_5/figures/appendix/106055_neural.png": "41f4a21de1dd204c235364e7e5077c28ec7ebaf133803609b2452232ab29965e",
+    "visualizations/week10_5/figures/appendix/106055_statistical.png": "0d077f60b6a04b8d4c9bb09209dce6c5dc6972d53843bacde3d7f40f45b09104",
+    "visualizations/week10_5/figures/appendix/106055_trees.png": "5085fb1cb1d5e41925fbbd81ebd3cc1f3343804ec10937737d588909bdee9452",
+    "visualizations/week10_5/figures/appendix/106093_linear_and_kernel.png": "660955c2ed2f7bc13b4e0675234aea049f6d7a240ce5a392e085143bbe8a0474",
+    "visualizations/week10_5/figures/appendix/106093_neural.png": "cd482032822d7db09170511f8a3400dbb4cb9cc4f9950237389edaa6580a5750",
+    "visualizations/week10_5/figures/appendix/106093_statistical.png": "25b1855c06de1bc830571afbfe65855889ac26f28b5a4dddfe26c920a79e87eb",
+    "visualizations/week10_5/figures/appendix/106093_trees.png": "39c4776623f0e8ff9e9fc42cfa79040e203aee42ab5d9cf1ed115ae6d91e94d3",
+    "visualizations/week10_5/figures/appendix/106113_linear_and_kernel.png": "0b3506c5fccc0358f652f5854fa4bdf29e0cfb2972acb3fbaefd3cb87f05730c",
+    "visualizations/week10_5/figures/appendix/106113_neural.png": "65685177ca9dcac05534a6d88afd52875ea03ec02150ca90c113d56f5c4e2357",
+    "visualizations/week10_5/figures/appendix/106113_statistical.png": "ef7fbb314184c0130f1574a6bd64c239a365e839439168b7217bcc387e8f21db",
+    "visualizations/week10_5/figures/appendix/106113_trees.png": "f6798253a646e1c1d6615e4c555f70db2f1514cac1fbfb888e6493b4675becb6",
+    "visualizations/week10_5/metrics/h1_period_metrics.csv": "c827591f6c786024e18f345fa758a35bdc6fda1020bbfabb096b1d671e4d66fd",
+    "visualizations/week10_5/metrics/saved_q4_horizon_metrics.csv": "dfb32a571d288168d9c87ad67442a608c0fc21846fbb3c6772de8094f3b4fe8b",
+    "visualizations/week10_5/metrics/validation_choice_q4_gaps.csv": "7daf4192bcc691dec9b55e5f61656c0ff9d66cff9708dd40d15f933b1a7d013f"
+  },
+  "method_hashes": {
+    "run_week11.py": "78b01925c43e58a662dff7944f7e3669fda4f57c97b3e990de68d9d54d216f1b",
+    "week11_features.py": "7fcfd871e2f8ec2384988cab57047a248533f94ce71c8b24c73e80ac89aad3fc",
+    "week11_models.py": "ef5b06574f7524901ef38dc765c132b9c20b4096107095eac0c98ef71f181ce2",
+    "config/week11_config.json": "928965ca347526777b59561e7935d638a2b171479db9ceb420a6872dc0859591"
+  },
+  "source_data_hashes": {
+    "dataset/pbj_data_florida_with_rating_q1_2024.csv": "255eef4147389c22aa3451edd19c81402b6e22d585cc637a787156342d4b0bca",
+    "dataset/pbj_data_florida_with_rating_q2_2024.csv": "1a1ada1702761e132520c61ceebf487d84f6433a5fb3b00313b371896735d6df",
+    "dataset/pbj_data_florida_with_rating_q3_2024.csv": "373ea8147dc0dd8674ac196aca5c4eb5add544dd4cfbf03fdc0ec671b9042987",
+    "dataset/pbj_data_florida_with_rating_q4_2024.csv": "fd8310d47f4d90f9d587ce75553697eed1c143fcfa509eefbbf7323f4298a74e"
+  },
+  "cohort_hash": "a80014f635fadfb958d2830b6c48c6b5b6b644d5f96578ce7c488b04a364058e",
+  "feature_dictionary_hash": "50df43da8d5a5543276c8372175600ea8d2a43d77c7789c1f81465e550851866",
+  "q4_new_predictions_not_yet_computed": true,
+  "feature_causality_unit_check": true,
+  "compatibility_repair_hash": "e96e5e90e3f1fe261eabf9b0c369193507e9c8fdba84bbc06c085935deff2b5d"
+}

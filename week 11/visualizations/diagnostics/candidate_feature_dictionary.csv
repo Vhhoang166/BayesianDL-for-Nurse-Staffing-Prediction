@@ -1,0 +1,91 @@
+feature,source,source_column,unit,window_days,formula,purpose,maximum_input
+cna_lag1,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,1,"For target t+1, observed source at t-0",Recent CNA staffing 0 days before origin,origin t
+cna_lag2,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,2,"For target t+1, observed source at t-1",Recent CNA staffing 1 days before origin,origin t
+cna_lag3,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,3,"For target t+1, observed source at t-2",Recent CNA staffing 2 days before origin,origin t
+cna_lag4,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,4,"For target t+1, observed source at t-3",Recent CNA staffing 3 days before origin,origin t
+cna_lag5,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,5,"For target t+1, observed source at t-4",Recent CNA staffing 4 days before origin,origin t
+cna_lag6,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,6,"For target t+1, observed source at t-5",Recent CNA staffing 5 days before origin,origin t
+cna_lag7,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,7,"For target t+1, observed source at t-6",Recent CNA staffing 6 days before origin,origin t
+cna_lag8,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,8,"For target t+1, observed source at t-7",Recent CNA staffing 7 days before origin,origin t
+cna_lag9,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,9,"For target t+1, observed source at t-8",Recent CNA staffing 8 days before origin,origin t
+cna_lag10,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,10,"For target t+1, observed source at t-9",Recent CNA staffing 9 days before origin,origin t
+cna_lag11,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,11,"For target t+1, observed source at t-10",Recent CNA staffing 10 days before origin,origin t
+cna_lag12,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,12,"For target t+1, observed source at t-11",Recent CNA staffing 11 days before origin,origin t
+cna_lag13,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,13,"For target t+1, observed source at t-12",Recent CNA staffing 12 days before origin,origin t
+cna_lag14,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,14,"For target t+1, observed source at t-13",Recent CNA staffing 13 days before origin,origin t
+cna_mean7,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,7,mean over last 7 observed days through origin,Recent CNA staffing: recent level,origin t
+cna_mean14,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,14,mean over last 14 observed days through origin,Recent CNA staffing: recent level,origin t
+cna_std7,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,7,population standard deviation (ddof=0) over last 7 observed days through origin,Recent CNA staffing: recent variability,origin t
+cna_range7,cna,60 * Hrs_CNA / MDScensus,CNA minutes per resident-day,7,maximum minus minimum over last 7 observed days through origin,Recent CNA staffing: recent variability,origin t
+residents_lag1,residents,MDScensus,residents,1,"For target t+1, observed source at t-0",Recent resident load 0 days before origin,origin t
+residents_lag2,residents,MDScensus,residents,2,"For target t+1, observed source at t-1",Recent resident load 1 days before origin,origin t
+residents_lag3,residents,MDScensus,residents,3,"For target t+1, observed source at t-2",Recent resident load 2 days before origin,origin t
+residents_lag7,residents,MDScensus,residents,7,"For target t+1, observed source at t-6",Recent resident load 6 days before origin,origin t
+residents_lag14,residents,MDScensus,residents,14,"For target t+1, observed source at t-13",Recent resident load 13 days before origin,origin t
+residents_mean7,residents,MDScensus,residents,7,mean over last 7 observed days through origin,Recent resident load: recent level,origin t
+residents_mean14,residents,MDScensus,residents,14,mean over last 14 observed days through origin,Recent resident load: recent level,origin t
+residents_std7,residents,MDScensus,residents,7,population standard deviation (ddof=0) over last 7 observed days through origin,Recent resident load: recent variability,origin t
+residents_range7,residents,MDScensus,residents,7,maximum minus minimum over last 7 observed days through origin,Recent resident load: recent variability,origin t
+rn_lag1,rn,Hrs_RN,reported hours,1,"For target t+1, observed source at t-0",Recent reported RN staffing 0 days before origin,origin t
+rn_lag2,rn,Hrs_RN,reported hours,2,"For target t+1, observed source at t-1",Recent reported RN staffing 1 days before origin,origin t
+rn_lag3,rn,Hrs_RN,reported hours,3,"For target t+1, observed source at t-2",Recent reported RN staffing 2 days before origin,origin t
+rn_lag7,rn,Hrs_RN,reported hours,7,"For target t+1, observed source at t-6",Recent reported RN staffing 6 days before origin,origin t
+rn_lag14,rn,Hrs_RN,reported hours,14,"For target t+1, observed source at t-13",Recent reported RN staffing 13 days before origin,origin t
+rn_mean7,rn,Hrs_RN,reported hours,7,mean over last 7 observed days through origin,Recent reported RN staffing: recent level,origin t
+rn_mean14,rn,Hrs_RN,reported hours,14,mean over last 14 observed days through origin,Recent reported RN staffing: recent level,origin t
+rn_std7,rn,Hrs_RN,reported hours,7,population standard deviation (ddof=0) over last 7 observed days through origin,Recent reported RN staffing: recent variability,origin t
+rn_range7,rn,Hrs_RN,reported hours,7,maximum minus minimum over last 7 observed days through origin,Recent reported RN staffing: recent variability,origin t
+lpn_lag1,lpn,Hrs_LPN,reported hours,1,"For target t+1, observed source at t-0",Recent reported LPN staffing 0 days before origin,origin t
+lpn_lag2,lpn,Hrs_LPN,reported hours,2,"For target t+1, observed source at t-1",Recent reported LPN staffing 1 days before origin,origin t
+lpn_lag3,lpn,Hrs_LPN,reported hours,3,"For target t+1, observed source at t-2",Recent reported LPN staffing 2 days before origin,origin t
+lpn_lag7,lpn,Hrs_LPN,reported hours,7,"For target t+1, observed source at t-6",Recent reported LPN staffing 6 days before origin,origin t
+lpn_lag14,lpn,Hrs_LPN,reported hours,14,"For target t+1, observed source at t-13",Recent reported LPN staffing 13 days before origin,origin t
+lpn_mean7,lpn,Hrs_LPN,reported hours,7,mean over last 7 observed days through origin,Recent reported LPN staffing: recent level,origin t
+lpn_mean14,lpn,Hrs_LPN,reported hours,14,mean over last 14 observed days through origin,Recent reported LPN staffing: recent level,origin t
+lpn_std7,lpn,Hrs_LPN,reported hours,7,population standard deviation (ddof=0) over last 7 observed days through origin,Recent reported LPN staffing: recent variability,origin t
+lpn_range7,lpn,Hrs_LPN,reported hours,7,maximum minus minimum over last 7 observed days through origin,Recent reported LPN staffing: recent variability,origin t
+rn_don_lag1,rn_don,Hrs_RNDON,reported hours,1,"For target t+1, observed source at t-0",History of the reported Hrs_RNDON field 0 days before origin,origin t
+rn_don_lag2,rn_don,Hrs_RNDON,reported hours,2,"For target t+1, observed source at t-1",History of the reported Hrs_RNDON field 1 days before origin,origin t
+rn_don_lag3,rn_don,Hrs_RNDON,reported hours,3,"For target t+1, observed source at t-2",History of the reported Hrs_RNDON field 2 days before origin,origin t
+rn_don_lag7,rn_don,Hrs_RNDON,reported hours,7,"For target t+1, observed source at t-6",History of the reported Hrs_RNDON field 6 days before origin,origin t
+rn_don_lag14,rn_don,Hrs_RNDON,reported hours,14,"For target t+1, observed source at t-13",History of the reported Hrs_RNDON field 13 days before origin,origin t
+rn_don_mean7,rn_don,Hrs_RNDON,reported hours,7,mean over last 7 observed days through origin,History of the reported Hrs_RNDON field: recent level,origin t
+rn_don_mean14,rn_don,Hrs_RNDON,reported hours,14,mean over last 14 observed days through origin,History of the reported Hrs_RNDON field: recent level,origin t
+rn_don_std7,rn_don,Hrs_RNDON,reported hours,7,population standard deviation (ddof=0) over last 7 observed days through origin,History of the reported Hrs_RNDON field: recent variability,origin t
+rn_don_range7,rn_don,Hrs_RNDON,reported hours,7,maximum minus minimum over last 7 observed days through origin,History of the reported Hrs_RNDON field: recent variability,origin t
+rn_admin_lag1,rn_admin,Hrs_RNadmin,reported hours,1,"For target t+1, observed source at t-0",History of the reported Hrs_RNadmin field 0 days before origin,origin t
+rn_admin_lag2,rn_admin,Hrs_RNadmin,reported hours,2,"For target t+1, observed source at t-1",History of the reported Hrs_RNadmin field 1 days before origin,origin t
+rn_admin_lag3,rn_admin,Hrs_RNadmin,reported hours,3,"For target t+1, observed source at t-2",History of the reported Hrs_RNadmin field 2 days before origin,origin t
+rn_admin_lag7,rn_admin,Hrs_RNadmin,reported hours,7,"For target t+1, observed source at t-6",History of the reported Hrs_RNadmin field 6 days before origin,origin t
+rn_admin_lag14,rn_admin,Hrs_RNadmin,reported hours,14,"For target t+1, observed source at t-13",History of the reported Hrs_RNadmin field 13 days before origin,origin t
+rn_admin_mean7,rn_admin,Hrs_RNadmin,reported hours,7,mean over last 7 observed days through origin,History of the reported Hrs_RNadmin field: recent level,origin t
+rn_admin_mean14,rn_admin,Hrs_RNadmin,reported hours,14,mean over last 14 observed days through origin,History of the reported Hrs_RNadmin field: recent level,origin t
+rn_admin_std7,rn_admin,Hrs_RNadmin,reported hours,7,population standard deviation (ddof=0) over last 7 observed days through origin,History of the reported Hrs_RNadmin field: recent variability,origin t
+rn_admin_range7,rn_admin,Hrs_RNadmin,reported hours,7,maximum minus minimum over last 7 observed days through origin,History of the reported Hrs_RNadmin field: recent variability,origin t
+lpn_admin_lag1,lpn_admin,Hrs_LPNadmin,reported hours,1,"For target t+1, observed source at t-0",History of the reported Hrs_LPNadmin field 0 days before origin,origin t
+lpn_admin_lag2,lpn_admin,Hrs_LPNadmin,reported hours,2,"For target t+1, observed source at t-1",History of the reported Hrs_LPNadmin field 1 days before origin,origin t
+lpn_admin_lag3,lpn_admin,Hrs_LPNadmin,reported hours,3,"For target t+1, observed source at t-2",History of the reported Hrs_LPNadmin field 2 days before origin,origin t
+lpn_admin_lag7,lpn_admin,Hrs_LPNadmin,reported hours,7,"For target t+1, observed source at t-6",History of the reported Hrs_LPNadmin field 6 days before origin,origin t
+lpn_admin_lag14,lpn_admin,Hrs_LPNadmin,reported hours,14,"For target t+1, observed source at t-13",History of the reported Hrs_LPNadmin field 13 days before origin,origin t
+lpn_admin_mean7,lpn_admin,Hrs_LPNadmin,reported hours,7,mean over last 7 observed days through origin,History of the reported Hrs_LPNadmin field: recent level,origin t
+lpn_admin_mean14,lpn_admin,Hrs_LPNadmin,reported hours,14,mean over last 14 observed days through origin,History of the reported Hrs_LPNadmin field: recent level,origin t
+lpn_admin_std7,lpn_admin,Hrs_LPNadmin,reported hours,7,population standard deviation (ddof=0) over last 7 observed days through origin,History of the reported Hrs_LPNadmin field: recent variability,origin t
+lpn_admin_range7,lpn_admin,Hrs_LPNadmin,reported hours,7,maximum minus minimum over last 7 observed days through origin,History of the reported Hrs_LPNadmin field: recent variability,origin t
+na_training_lag1,na_training,Hrs_NAtrn,reported hours,1,"For target t+1, observed source at t-0",History of the reported Hrs_NAtrn field 0 days before origin,origin t
+na_training_lag2,na_training,Hrs_NAtrn,reported hours,2,"For target t+1, observed source at t-1",History of the reported Hrs_NAtrn field 1 days before origin,origin t
+na_training_lag3,na_training,Hrs_NAtrn,reported hours,3,"For target t+1, observed source at t-2",History of the reported Hrs_NAtrn field 2 days before origin,origin t
+na_training_lag7,na_training,Hrs_NAtrn,reported hours,7,"For target t+1, observed source at t-6",History of the reported Hrs_NAtrn field 6 days before origin,origin t
+na_training_lag14,na_training,Hrs_NAtrn,reported hours,14,"For target t+1, observed source at t-13",History of the reported Hrs_NAtrn field 13 days before origin,origin t
+na_training_mean7,na_training,Hrs_NAtrn,reported hours,7,mean over last 7 observed days through origin,History of the reported Hrs_NAtrn field: recent level,origin t
+na_training_mean14,na_training,Hrs_NAtrn,reported hours,14,mean over last 14 observed days through origin,History of the reported Hrs_NAtrn field: recent level,origin t
+na_training_std7,na_training,Hrs_NAtrn,reported hours,7,population standard deviation (ddof=0) over last 7 observed days through origin,History of the reported Hrs_NAtrn field: recent variability,origin t
+na_training_range7,na_training,Hrs_NAtrn,reported hours,7,maximum minus minimum over last 7 observed days through origin,History of the reported Hrs_NAtrn field: recent variability,origin t
+med_aide_lag1,med_aide,Hrs_MedAide,reported hours,1,"For target t+1, observed source at t-0",History of the reported Hrs_MedAide field 0 days before origin,origin t
+med_aide_lag2,med_aide,Hrs_MedAide,reported hours,2,"For target t+1, observed source at t-1",History of the reported Hrs_MedAide field 1 days before origin,origin t
+med_aide_lag3,med_aide,Hrs_MedAide,reported hours,3,"For target t+1, observed source at t-2",History of the reported Hrs_MedAide field 2 days before origin,origin t
+med_aide_lag7,med_aide,Hrs_MedAide,reported hours,7,"For target t+1, observed source at t-6",History of the reported Hrs_MedAide field 6 days before origin,origin t
+med_aide_lag14,med_aide,Hrs_MedAide,reported hours,14,"For target t+1, observed source at t-13",History of the reported Hrs_MedAide field 13 days before origin,origin t
+med_aide_mean7,med_aide,Hrs_MedAide,reported hours,7,mean over last 7 observed days through origin,History of the reported Hrs_MedAide field: recent level,origin t
+med_aide_mean14,med_aide,Hrs_MedAide,reported hours,14,mean over last 14 observed days through origin,History of the reported Hrs_MedAide field: recent level,origin t
+med_aide_std7,med_aide,Hrs_MedAide,reported hours,7,population standard deviation (ddof=0) over last 7 observed days through origin,History of the reported Hrs_MedAide field: recent variability,origin t
+med_aide_range7,med_aide,Hrs_MedAide,reported hours,7,maximum minus minimum over last 7 observed days through origin,History of the reported Hrs_MedAide field: recent variability,origin t

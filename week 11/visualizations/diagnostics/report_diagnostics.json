@@ -1,0 +1,28 @@
+{
+  "comparisons": [
+    {
+      "facility": "105250",
+      "figure": "06_expanded_ARX_MLP_105250.png"
+    },
+    {
+      "facility": "105631",
+      "figure": "06_expanded_ARX_MLP_105631.png"
+    }
+  ],
+  "heatmap_vmin": 0,
+  "heatmap_vmax": 20.408911218779664,
+  "band": {
+    "facility": "106055",
+    "family": "MLP",
+    "information_set": "Expanded",
+    "horizon": 1,
+    "level": 0.9,
+    "n": 57,
+    "covered": 39,
+    "coverage": 0.6842105263157895,
+    "mean_width": 41.916160461980496,
+    "mis": 171.76197707449035,
+    "selection": "Lowest observed H1 90% coverage among the 30 expanded RF/MLP facility results; ties sorted by facility and family.",
+    "figure": "07_facility_90_percent_interval.png"
+  }
+}

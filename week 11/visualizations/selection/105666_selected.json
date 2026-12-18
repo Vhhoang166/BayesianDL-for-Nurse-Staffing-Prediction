@@ -1,0 +1,395 @@
+[
+  {
+    "facility": "105666",
+    "family": "ARX",
+    "seed": 1259271,
+    "p": 7,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1",
+      "cna_lag2",
+      "cna_lag3",
+      "cna_lag4",
+      "cna_lag5",
+      "cna_lag6",
+      "cna_lag7"
+    ],
+    "feature_count": 7,
+    "setting": {
+      "alpha": 0.1
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 7.051211117778093,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "105666_ARX_cna",
+    "final_feature_rank": 7,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105666",
+    "family": "ARX",
+    "seed": 1259271,
+    "p": 14,
+    "recipe": "ranked12",
+    "feature_names": [
+      "cna_lag1",
+      "cna_lag2",
+      "cna_lag3",
+      "cna_lag4",
+      "cna_lag5",
+      "cna_lag6",
+      "cna_lag7",
+      "cna_lag8",
+      "cna_lag9",
+      "cna_lag10",
+      "cna_lag11",
+      "cna_lag12",
+      "cna_lag13",
+      "cna_lag14",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_range7",
+      "residents_lag1",
+      "residents_lag2",
+      "residents_lag3",
+      "residents_lag7",
+      "residents_mean7",
+      "residents_mean14",
+      "rn_lag1",
+      "rn_mean14",
+      "lpn_lag1"
+    ],
+    "feature_count": 26,
+    "setting": {
+      "alpha": 100.0
+    },
+    "setting_index": 2,
+    "eligible_sets": [
+      "Expanded"
+    ],
+    "validation_mae": 6.792783858477931,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "105666_ARX_expanded",
+    "final_feature_rank": 26,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105666",
+    "family": "SARIMAX",
+    "seed": 1259272,
+    "p": 7,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1",
+      "cna_lag2",
+      "cna_lag3",
+      "cna_lag4",
+      "cna_lag5",
+      "cna_lag6",
+      "cna_lag7"
+    ],
+    "feature_count": 7,
+    "setting": {
+      "order": [
+        0,
+        0,
+        1
+      ],
+      "seasonal_order": [
+        1,
+        0,
+        0,
+        7
+      ]
+    },
+    "setting_index": 2,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 7.000999787732792,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "105666_SARIMAX_cna",
+    "final_feature_rank": 7,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105666",
+    "family": "SARIMAX",
+    "seed": 1259272,
+    "p": 7,
+    "recipe": "ranked12",
+    "feature_names": [
+      "cna_lag1",
+      "cna_lag2",
+      "cna_lag3",
+      "cna_lag4",
+      "cna_lag5",
+      "cna_lag6",
+      "cna_lag7",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_range7",
+      "residents_lag1",
+      "residents_lag2",
+      "residents_lag3",
+      "residents_lag7",
+      "residents_mean7",
+      "residents_mean14",
+      "rn_lag1",
+      "rn_mean14",
+      "lpn_lag1"
+    ],
+    "feature_count": 19,
+    "setting": {
+      "order": [
+        0,
+        0,
+        1
+      ],
+      "seasonal_order": [
+        1,
+        0,
+        0,
+        7
+      ]
+    },
+    "setting_index": 2,
+    "eligible_sets": [
+      "Expanded"
+    ],
+    "validation_mae": 6.774372726263149,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "105666_SARIMAX_expanded",
+    "final_feature_rank": 18,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105666",
+    "family": "RF",
+    "seed": 1259273,
+    "p": 14,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1",
+      "cna_lag2",
+      "cna_lag3",
+      "cna_lag4",
+      "cna_lag5",
+      "cna_lag6",
+      "cna_lag7",
+      "cna_lag8",
+      "cna_lag9",
+      "cna_lag10",
+      "cna_lag11",
+      "cna_lag12",
+      "cna_lag13",
+      "cna_lag14"
+    ],
+    "feature_count": 14,
+    "setting": {
+      "n_estimators": 120,
+      "max_depth": 6,
+      "min_samples_leaf": 4,
+      "max_features": 1.0
+    },
+    "setting_index": 1,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 6.824774348187308,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "105666_RF_cna",
+    "final_feature_rank": 14,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105666",
+    "family": "RF",
+    "seed": 1259273,
+    "p": 14,
+    "recipe": "ranked12",
+    "feature_names": [
+      "cna_lag1",
+      "cna_lag2",
+      "cna_lag3",
+      "cna_lag4",
+      "cna_lag5",
+      "cna_lag6",
+      "cna_lag7",
+      "cna_lag8",
+      "cna_lag9",
+      "cna_lag10",
+      "cna_lag11",
+      "cna_lag12",
+      "cna_lag13",
+      "cna_lag14",
+      "cna_mean7",
+      "cna_range7",
+      "residents_lag2",
+      "residents_mean7",
+      "residents_mean14",
+      "rn_lag1",
+      "rn_lag3",
+      "rn_lag14",
+      "rn_mean14",
+      "lpn_lag1",
+      "lpn_range7",
+      "rn_admin_lag1"
+    ],
+    "feature_count": 26,
+    "setting": {
+      "n_estimators": 120,
+      "max_depth": 6,
+      "min_samples_leaf": 4,
+      "max_features": 1.0
+    },
+    "setting_index": 1,
+    "eligible_sets": [
+      "Expanded"
+    ],
+    "validation_mae": 6.582804209400041,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "105666_RF_expanded",
+    "final_feature_rank": 26,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105666",
+    "family": "MLP",
+    "seed": 1259274,
+    "p": 14,
+    "recipe": "cna_summaries",
+    "feature_names": [
+      "cna_lag1",
+      "cna_lag2",
+      "cna_lag3",
+      "cna_lag4",
+      "cna_lag5",
+      "cna_lag6",
+      "cna_lag7",
+      "cna_lag8",
+      "cna_lag9",
+      "cna_lag10",
+      "cna_lag11",
+      "cna_lag12",
+      "cna_lag13",
+      "cna_lag14",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_std7",
+      "cna_range7"
+    ],
+    "feature_count": 18,
+    "setting": {
+      "hidden_layer_sizes": [
+        16
+      ],
+      "activation": "relu",
+      "alpha": 0.01,
+      "learning_rate_init": 0.001
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 6.76272186037741,
+    "selected_epochs": 60,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "105666_MLP_cna",
+    "final_feature_rank": 18,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105666",
+    "family": "MLP",
+    "seed": 1259274,
+    "p": 7,
+    "recipe": "ranked12",
+    "feature_names": [
+      "cna_lag1",
+      "cna_lag2",
+      "cna_lag3",
+      "cna_lag4",
+      "cna_lag5",
+      "cna_lag6",
+      "cna_lag7",
+      "cna_range7",
+      "residents_lag2",
+      "residents_lag7",
+      "residents_mean7",
+      "residents_mean14",
+      "rn_mean14",
+      "lpn_mean7",
+      "lpn_std7",
+      "rn_don_mean14",
+      "rn_admin_lag1",
+      "lpn_admin_lag1",
+      "lpn_admin_mean14"
+    ],
+    "feature_count": 19,
+    "setting": {
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "activation": "relu",
+      "alpha": 1.0,
+      "learning_rate_init": 0.001
+    },
+    "setting_index": 2,
+    "eligible_sets": [
+      "Expanded"
+    ],
+    "validation_mae": 6.511496721330443,
+    "selected_epochs": 45,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "105666_MLP_expanded",
+    "final_feature_rank": 19,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  }
+]

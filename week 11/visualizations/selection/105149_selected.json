@@ -1,0 +1,294 @@
+[
+  {
+    "facility": "105149",
+    "family": "ARX",
+    "seed": 1254101,
+    "p": 1,
+    "recipe": "cna_summaries",
+    "feature_names": [
+      "cna_lag1",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_std7",
+      "cna_range7"
+    ],
+    "feature_count": 5,
+    "setting": {
+      "alpha": 100.0
+    },
+    "setting_index": 2,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 7.024364045517498,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "105149_ARX_cna",
+    "final_feature_rank": 5,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105149",
+    "family": "ARX",
+    "seed": 1254101,
+    "p": 1,
+    "recipe": "cna_summaries",
+    "feature_names": [
+      "cna_lag1",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_std7",
+      "cna_range7"
+    ],
+    "feature_count": 5,
+    "setting": {
+      "alpha": 100.0
+    },
+    "setting_index": 2,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 7.024364045517498,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "105149_ARX_expanded",
+    "final_feature_rank": 5,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105149",
+    "family": "SARIMAX",
+    "seed": 1254102,
+    "p": 1,
+    "recipe": "cna_summaries",
+    "feature_names": [
+      "cna_lag1",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_std7",
+      "cna_range7"
+    ],
+    "feature_count": 5,
+    "setting": {
+      "order": [
+        0,
+        0,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "setting_index": 1,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 7.501708119627784,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "105149_SARIMAX_cna",
+    "final_feature_rank": 5,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105149",
+    "family": "SARIMAX",
+    "seed": 1254102,
+    "p": 1,
+    "recipe": "cna_summaries",
+    "feature_names": [
+      "cna_lag1",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_std7",
+      "cna_range7"
+    ],
+    "feature_count": 5,
+    "setting": {
+      "order": [
+        0,
+        0,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "setting_index": 1,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 7.501708119627784,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "105149_SARIMAX_expanded",
+    "final_feature_rank": 5,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105149",
+    "family": "RF",
+    "seed": 1254103,
+    "p": 1,
+    "recipe": "cna_summaries",
+    "feature_names": [
+      "cna_lag1",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_std7",
+      "cna_range7"
+    ],
+    "feature_count": 5,
+    "setting": {
+      "n_estimators": 120,
+      "max_depth": 3,
+      "min_samples_leaf": 4,
+      "max_features": 1.0
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 6.348704975807001,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "105149_RF_cna",
+    "final_feature_rank": 5,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105149",
+    "family": "RF",
+    "seed": 1254103,
+    "p": 1,
+    "recipe": "cna_summaries",
+    "feature_names": [
+      "cna_lag1",
+      "cna_mean7",
+      "cna_mean14",
+      "cna_std7",
+      "cna_range7"
+    ],
+    "feature_count": 5,
+    "setting": {
+      "n_estimators": 120,
+      "max_depth": 3,
+      "min_samples_leaf": 4,
+      "max_features": 1.0
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 6.348704975807001,
+    "selected_epochs": 0,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "105149_RF_expanded",
+    "final_feature_rank": 5,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105149",
+    "family": "MLP",
+    "seed": 1254104,
+    "p": 1,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1"
+    ],
+    "feature_count": 1,
+    "setting": {
+      "hidden_layer_sizes": [
+        16
+      ],
+      "activation": "relu",
+      "alpha": 0.01,
+      "learning_rate_init": 0.001
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 6.121473527514134,
+    "selected_epochs": 10,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "CNA-only",
+    "model_id": "105149_MLP_cna",
+    "final_feature_rank": 1,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  },
+  {
+    "facility": "105149",
+    "family": "MLP",
+    "seed": 1254104,
+    "p": 1,
+    "recipe": "lags_only",
+    "feature_names": [
+      "cna_lag1"
+    ],
+    "feature_count": 1,
+    "setting": {
+      "hidden_layer_sizes": [
+        16
+      ],
+      "activation": "relu",
+      "alpha": 0.01,
+      "learning_rate_init": 0.001
+    },
+    "setting_index": 0,
+    "eligible_sets": [
+      "CNA-only",
+      "Expanded"
+    ],
+    "validation_mae": 6.121473527514134,
+    "selected_epochs": 10,
+    "status": "ok",
+    "error": null,
+    "cache_reuse": false,
+    "information_set": "Expanded",
+    "model_id": "105149_MLP_expanded",
+    "final_feature_rank": 1,
+    "parameter_fit_end": "2024-09-30",
+    "selector_fit_end": "2024-06-30"
+  }
+]

@@ -1,0 +1,5 @@
+family,cna,lpn,lpn_admin,residents,rn,rn_admin,rn_don
+ARX,147,5,6,12,3,5,5
+SARIMAX,101,1,4,11,6,0,3
+RF,132,7,5,3,12,3,4
+MLP,79,8,9,18,11,9,11

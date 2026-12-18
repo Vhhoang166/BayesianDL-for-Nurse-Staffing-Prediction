@@ -1,0 +1,498 @@
+{
+  "checked_utc": "2026-10-16T07:46:14.769302+00:00",
+  "all_passed": true,
+  "scope": "Reporting-only revision; no model fit, selection, forecasting or interval recalibration.",
+  "original_full_model_checks": 119,
+  "checks": [
+    {
+      "check": "original_full_modelling_audit_passed",
+      "passed": true
+    },
+    {
+      "check": "scientific_artifacts_still_match_original_full_audit",
+      "passed": true
+    },
+    {
+      "check": "all_original_scientific_files_byte_identical",
+      "passed": true
+    },
+    {
+      "check": "360_unique_period_h1_error_cells",
+      "passed": true
+    },
+    {
+      "check": "saved_prediction_replay_mae",
+      "passed": true
+    },
+    {
+      "check": "saved_prediction_replay_rmse",
+      "passed": true
+    },
+    {
+      "check": "saved_prediction_replay_bias",
+      "passed": true
+    },
+    {
+      "check": "saved_prediction_replay_actual_mean",
+      "passed": true
+    },
+    {
+      "check": "saved_prediction_replay_predicted_mean",
+      "passed": true
+    },
+    {
+      "check": "saved_prediction_replay_actual_std",
+      "passed": true
+    },
+    {
+      "check": "saved_prediction_replay_n",
+      "passed": true
+    },
+    {
+      "check": "period_dates_match_saved_predictions",
+      "passed": true
+    },
+    {
+      "check": "Training_dates_and_counts",
+      "passed": true
+    },
+    {
+      "check": "Validation_dates_and_counts",
+      "passed": true
+    },
+    {
+      "check": "Q4_dates_and_counts",
+      "passed": true
+    },
+    {
+      "check": "development_models_fit_only_jan_jun",
+      "passed": true
+    },
+    {
+      "check": "development_input_dates_before_target",
+      "passed": true
+    },
+    {
+      "check": "all_120_q3_selection_scores_replay",
+      "passed": true
+    },
+    {
+      "check": "all_120_q4_h1_metrics_match_original",
+      "passed": true
+    },
+    {
+      "check": "90_candidates_and_24_of_60_external_selections",
+      "passed": true
+    },
+    {
+      "check": "three_heatmaps_share_full_absolute_error_range",
+      "passed": true
+    },
+    {
+      "check": "two_requested_expanded_arx_mlp_cases",
+      "passed": true
+    },
+    {
+      "check": "105250_ARX_requested_number",
+      "passed": true
+    },
+    {
+      "check": "105250_MLP_requested_number",
+      "passed": true
+    },
+    {
+      "check": "105631_ARX_requested_number",
+      "passed": true
+    },
+    {
+      "check": "105631_MLP_requested_number",
+      "passed": true
+    },
+    {
+      "check": "interval_band_57_later_days",
+      "passed": true
+    },
+    {
+      "check": "interval_band_coverage_replays_saved_bounds",
+      "passed": true
+    },
+    {
+      "check": "interval_band_width_and_mis_unchanged",
+      "passed": true
+    },
+    {
+      "check": "interval_example_selection_rule_disclosed_and_replayed",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105149",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105875",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105886",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_106055",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_106113",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105250",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105379",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105578",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105634",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105937",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105454",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105631",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105666",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_105855",
+      "passed": true
+    },
+    {
+      "check": "appendix_navigation_106093",
+      "passed": true
+    },
+    {
+      "check": "all_main_figures_exist",
+      "passed": true
+    },
+    {
+      "check": "three_period_figures_and_band_in_main",
+      "passed": true
+    },
+    {
+      "check": "five_case_error_tables_in_main",
+      "passed": true
+    },
+    {
+      "check": "main_html_has_no_hyperlinks",
+      "passed": true
+    },
+    {
+      "check": "main_html_figures_are_embedded",
+      "passed": true
+    },
+    {
+      "check": "appendix_links_stay_within_document",
+      "passed": true
+    },
+    {
+      "check": "appendix_figures_are_embedded",
+      "passed": true
+    },
+    {
+      "check": "no_cross_file_links_in_any_report_markdown",
+      "passed": true
+    },
+    {
+      "check": "main_names_candidate_vs_selected_count",
+      "passed": true
+    },
+    {
+      "check": "main_has_no_file_opening_or_delivery_instructions",
+      "passed": true
+    },
+    {
+      "check": "pdf_and_html_current_hashes",
+      "passed": true
+    },
+    {
+      "check": "exporter_uses_independent_document_policy",
+      "passed": true
+    },
+    {
+      "check": "pdf_contains_no_creator_filesystem_actions",
+      "passed": true
+    },
+    {
+      "check": "main_pdf_has_no_link_actions",
+      "passed": true
+    },
+    {
+      "check": "pdf_contains_same_diagnostic_sections",
+      "passed": true
+    },
+    {
+      "check": "pdf_no_embedded_creator_paths",
+      "passed": true
+    }
+  ],
+  "pdf": {
+    "pages": 16,
+    "uri_actions": []
+  },
+  "science_hashes": {
+    "code/week 11/config/week11_config.json": "928965ca347526777b59561e7935d638a2b171479db9ceb420a6872dc0859591",
+    "code/week 11/run_week11.py": "78b01925c43e58a662dff7944f7e3669fda4f57c97b3e990de68d9d54d216f1b",
+    "code/week 11/week11_features.py": "7fcfd871e2f8ec2384988cab57047a248533f94ce71c8b24c73e80ac89aad3fc",
+    "code/week 11/week11_models.py": "ef5b06574f7524901ef38dc765c132b9c20b4096107095eac0c98ef71f181ce2",
+    "visualizations/week11/audit/compatibility_repair.json": "e96e5e90e3f1fe261eabf9b0c369193507e9c8fdba84bbc06c085935deff2b5d",
+    "visualizations/week11/audit/forecast_path_replay.csv": "a6c0872457b57a39e8860277fb8c1caccfae4da29ce8a201d71f198ff9943874",
+    "visualizations/week11/audit/point_setup_frozen.json": "b6d4030e353351ad73620d7a51d027305f57bcabf5e10c4a067370eb0b2815cb",
+    "visualizations/week11/audit/protocol.json": "be8e8745af43ff00d7145d58deef40a0ff836da081d692dabef274b684e3c0a2",
+    "visualizations/week11/audit/q4_evaluation.json": "83f7b5c727e74c8c1731abaef4fe7cebc2279c367dbdfeb755fb1fc22c7dd56d",
+    "visualizations/week11/audit/validation_checks.json": "a49c3f848ab92168b1ae94fba61393c3d38fb8398101b70942899dbdc2be7401",
+    "visualizations/week11/audit/validation_score_replay.csv": "8bda33915bb5b52cf9113fe83169a2c2696636c5c74f634ee269c131107a530d",
+    "visualizations/week11/diagnostics/105149_development_predictions.csv": "6e7cf5dd3d69d16ad166d07f54da41a70f0409dc9ac3e5ff72898b20d5e821e0",
+    "visualizations/week11/diagnostics/105250_development_predictions.csv": "0e94cfb9a96291bd326655b42ab49d4154dd88d88c756aa548edee0750a51380",
+    "visualizations/week11/diagnostics/105379_development_predictions.csv": "83fd7b305f59fab8400cf4779ffa82d1a4373ca1dace5a60edf2062e7a6e790c",
+    "visualizations/week11/diagnostics/105454_development_predictions.csv": "abcdab1a8a23b5b0cca8b9436b24fa84a1e2b41b8254c8d57c6a13a35cb2b86a",
+    "visualizations/week11/diagnostics/105578_development_predictions.csv": "cd1e1d6027a33d38c1e13bc7a778cba20e69d2ac1a9abf930179cff2e8cd8545",
+    "visualizations/week11/diagnostics/105631_development_predictions.csv": "2b9915e9aab5b0a7f001cdeeb6e7953e3dd968ac78f7c905db68aa644a539f4b",
+    "visualizations/week11/diagnostics/105634_development_predictions.csv": "342c71c6013c4cb459fccb51559db09e23db76ee3477f264debc6a9e61d727cc",
+    "visualizations/week11/diagnostics/105666_development_predictions.csv": "c30805d5e7fdb28a6ac6d2bdd5a90c136e2188d8c82c7e1557141d05f45f6f9c",
+    "visualizations/week11/diagnostics/105855_development_predictions.csv": "ab1001e0b8089e1fa096affbc460221feb13b2c57675e83fa144572b17da0216",
+    "visualizations/week11/diagnostics/105875_development_predictions.csv": "4cc428bacca180e547956175b2d4cdafdf99f7f94ca9dae997c17fdcb10bd616",
+    "visualizations/week11/diagnostics/105886_development_predictions.csv": "dd97e5b114d835c3d0dd248ee0c4166169957235959ac079eeb060d12543c21e",
+    "visualizations/week11/diagnostics/105937_development_predictions.csv": "819f8f001db76446e9fc408d7b62306bee2ba670daccac6740c75316f31cdc18",
+    "visualizations/week11/diagnostics/106055_development_predictions.csv": "8a4e39e9b167d8245ca38cccf78c5592744d79c2cb6931db6e829c5187b269b1",
+    "visualizations/week11/diagnostics/106093_development_predictions.csv": "68a00493d3bbf7b3634a9706b8422161e6fb865a54d42a776806aa09831126f9",
+    "visualizations/week11/diagnostics/106113_development_predictions.csv": "92894c348127ce8316a3708f3e43f9f47ded8fba29033c12bba26e4448d9e683",
+    "visualizations/week11/diagnostics/candidate_feature_dictionary.csv": "50df43da8d5a5543276c8372175600ea8d2a43d77c7789c1f81465e550851866",
+    "visualizations/week11/diagnostics/cohort.csv": "a80014f635fadfb958d2830b6c48c6b5b6b644d5f96578ce7c488b04a364058e",
+    "visualizations/week11/diagnostics/development_source_audit.csv": "527cd66349f6dbbb325622037d0dc7486b7a778888a2c77c63c881ef468e6d3b",
+    "visualizations/week11/diagnostics/interval_calibration_quantiles.csv": "587d334885d81339e7280be5276253b05bfbeba31b97ef1b60ba1e03bf960c6c",
+    "visualizations/week11/diagnostics/selected_features_long.csv": "9668486bd2817e882ed6cc3a4e454cc97370a35622127f7c345d195cb532ce36",
+    "visualizations/week11/metrics/all_origins_facility.csv": "b7dabaf05b440b0d586f543517e6d78af5f88cef41a42221aa6d456f94242fd0",
+    "visualizations/week11/metrics/all_origins_horizon.csv": "548aeda57b9521252a2730bb20d074f38dcbcdc968715cf259adfac02b87443a",
+    "visualizations/week11/metrics/all_origins_overall.csv": "a76c6a5eef1bbf9eee4e8493323995882a53e44ab5f02df3e89d8c9d364ad101",
+    "visualizations/week11/metrics/common_targets_facility.csv": "0a752663299aee0b755d8c8f290b78b72fcc7e123b363b358cc0b861c8c8cc94",
+    "visualizations/week11/metrics/common_targets_horizon.csv": "00b9c03438462437b7818efc46f7a940a83f2be45d4fb80ba8d2d2a27be63559",
+    "visualizations/week11/metrics/common_targets_overall.csv": "8e8dc9b14945139b3f763ef617f445149c1bc678f4218ad62b546847ea8f2b8d",
+    "visualizations/week11/metrics/expanded_selected_feature_counts.csv": "f1def65b3a2c0cb9edebda65a2a1c3cfc6c81f88ecd8e6f2a4b6d17aad46fb28",
+    "visualizations/week11/metrics/h1_information_gain_summary.csv": "dec349c6d891b6d5585dc68d9804fa455b4690f26a96a02a1c7520e25f6492a6",
+    "visualizations/week11/metrics/interval_facility.csv": "97fd53ffe1ce36015653e3f68aee80d4cf910dd08d7f9a464dbf5fa39880b405",
+    "visualizations/week11/metrics/interval_horizon.csv": "30a0e7b5bced103f2b22b3c58c1898d2b5a8a1a74d6b95390188b04a8ec430cb",
+    "visualizations/week11/metrics/interval_overall.csv": "cd4ce23f12e94dfd5bfb1552c4b14d481a8f683c13b092181a19eaaa74ab627c",
+    "visualizations/week11/metrics/paired_information_gain.csv": "27f557ae629a26c99fb9a2dc879573f1007fd4cd09c27a0e709c3f25028b9541",
+    "visualizations/week11/models/105149_ARX_cna.joblib": "8a801bf3839cd33c6d2679e6cae2b4d09fc860dd24530e7d13337da739f57e2d",
+    "visualizations/week11/models/105149_ARX_expanded.joblib": "8a801bf3839cd33c6d2679e6cae2b4d09fc860dd24530e7d13337da739f57e2d",
+    "visualizations/week11/models/105149_MLP_cna.joblib": "6bb4e9c8cf73d5f9ac43f89a2f27c074182413ec925820c1854243ec39bc472a",
+    "visualizations/week11/models/105149_MLP_expanded.joblib": "6bb4e9c8cf73d5f9ac43f89a2f27c074182413ec925820c1854243ec39bc472a",
+    "visualizations/week11/models/105149_RF_cna.joblib": "c5d55af540f27f5c0b499d61133da7791dfbc12d7d1a8bdff5137730832fd5cb",
+    "visualizations/week11/models/105149_RF_expanded.joblib": "c5d55af540f27f5c0b499d61133da7791dfbc12d7d1a8bdff5137730832fd5cb",
+    "visualizations/week11/models/105149_SARIMAX_cna.joblib": "09af19fe6c1036986f594cb3f32e4608b39ac9cffe08a881d2f8a8ff954404a5",
+    "visualizations/week11/models/105149_SARIMAX_expanded.joblib": "09af19fe6c1036986f594cb3f32e4608b39ac9cffe08a881d2f8a8ff954404a5",
+    "visualizations/week11/models/105250_ARX_cna.joblib": "b4a2cae44360c95f0bd63337f0ba078a17bd00ef48b6c6e8447d442150f909bd",
+    "visualizations/week11/models/105250_ARX_expanded.joblib": "b4a2cae44360c95f0bd63337f0ba078a17bd00ef48b6c6e8447d442150f909bd",
+    "visualizations/week11/models/105250_MLP_cna.joblib": "177baaaa5414048f2ba8fca1437d4e626312d176cf6402743517dac8a60cc1a2",
+    "visualizations/week11/models/105250_MLP_expanded.joblib": "b93c6c323373094f691e6e976c35835f6920a6825d669ba3f91c2775ae3ffa24",
+    "visualizations/week11/models/105250_RF_cna.joblib": "2c03144a7fedf475c25ca5e0ec970211c6bd23f8340b92914a130af4f3ce2899",
+    "visualizations/week11/models/105250_RF_expanded.joblib": "2c03144a7fedf475c25ca5e0ec970211c6bd23f8340b92914a130af4f3ce2899",
+    "visualizations/week11/models/105250_SARIMAX_cna.joblib": "df14d3837d3e70ad5d5f4a67063a43d3a6b46f5f293159b75fe901e6053e34a1",
+    "visualizations/week11/models/105250_SARIMAX_expanded.joblib": "df14d3837d3e70ad5d5f4a67063a43d3a6b46f5f293159b75fe901e6053e34a1",
+    "visualizations/week11/models/105379_ARX_cna.joblib": "37aa7fa552f99e154237bd1dc831f84f147e3b2cba47647388871ff4963d9e84",
+    "visualizations/week11/models/105379_ARX_expanded.joblib": "37aa7fa552f99e154237bd1dc831f84f147e3b2cba47647388871ff4963d9e84",
+    "visualizations/week11/models/105379_MLP_cna.joblib": "8aceb87d7b3fc3fca8e817066d49053476cf5a24911fdcbd6a1cb1d720391996",
+    "visualizations/week11/models/105379_MLP_expanded.joblib": "af751c547270f476fed0baacd17187b52798205a8a662a437465ec7a7752af6f",
+    "visualizations/week11/models/105379_RF_cna.joblib": "1e6c964cdb7427fa01c3abfd84aa768c1555d596dba52fc6fdf889251a9e2c97",
+    "visualizations/week11/models/105379_RF_expanded.joblib": "c138d63dba677576d9073d2606ee8e03e3ca96d1b057f1fd0639fec061d404dc",
+    "visualizations/week11/models/105379_SARIMAX_cna.joblib": "b046df611d932dcd25bb4d13bcc4c13e34d184e209e5462374a83b7cfdadc450",
+    "visualizations/week11/models/105379_SARIMAX_expanded.joblib": "b046df611d932dcd25bb4d13bcc4c13e34d184e209e5462374a83b7cfdadc450",
+    "visualizations/week11/models/105454_ARX_cna.joblib": "af36e3880275a896c587c3db43ae389dd02e545b9b42d54f809866968d5dfca4",
+    "visualizations/week11/models/105454_ARX_expanded.joblib": "402c558ccbaf671b924d28d24d0a3d67b90dac723990af1cc5e21db3b8777842",
+    "visualizations/week11/models/105454_MLP_cna.joblib": "9aef4fd633280d81a7cc6be611a29c6aaee14b94e369cba77c6ffbf854aa7131",
+    "visualizations/week11/models/105454_MLP_expanded.joblib": "0a717a8cd4ebb04dac3d2cd74cded479ed9942af6ff1edd9d7e8a5cc025ad899",
+    "visualizations/week11/models/105454_RF_cna.joblib": "7919db7adb5024a4b3d8d3b2f8b8e328ed77debcf389444e4e83ad37587e50d2",
+    "visualizations/week11/models/105454_RF_expanded.joblib": "d699c759bf174071757ace76c4a3dfb3d91bf80d78e6dd1bfd54f2b72228236e",
+    "visualizations/week11/models/105454_SARIMAX_cna.joblib": "cf9bc6187066545fc7a8efd6f81bf48ea52360fc9fed016291da833e81bba2c3",
+    "visualizations/week11/models/105454_SARIMAX_expanded.joblib": "cf9bc6187066545fc7a8efd6f81bf48ea52360fc9fed016291da833e81bba2c3",
+    "visualizations/week11/models/105578_ARX_cna.joblib": "3eb55492973b280a40758f0394e184855edabdff54456ccdc80e08545509b9f8",
+    "visualizations/week11/models/105578_ARX_expanded.joblib": "3eb55492973b280a40758f0394e184855edabdff54456ccdc80e08545509b9f8",
+    "visualizations/week11/models/105578_MLP_cna.joblib": "1cae0e01d4dd02cab0c3f4253ac5a8603b856708e75e8786f115fb92e176dba8",
+    "visualizations/week11/models/105578_MLP_expanded.joblib": "1cae0e01d4dd02cab0c3f4253ac5a8603b856708e75e8786f115fb92e176dba8",
+    "visualizations/week11/models/105578_RF_cna.joblib": "3851516a5d5cdb6ccd3c773d41218ba49f02e6c10b24e12dd400f0823705a836",
+    "visualizations/week11/models/105578_RF_expanded.joblib": "3851516a5d5cdb6ccd3c773d41218ba49f02e6c10b24e12dd400f0823705a836",
+    "visualizations/week11/models/105578_SARIMAX_cna.joblib": "06c3204dc55036a4ab923dc3b7a1973b9339552e517b69d49aa169e92a4b6925",
+    "visualizations/week11/models/105578_SARIMAX_expanded.joblib": "06c3204dc55036a4ab923dc3b7a1973b9339552e517b69d49aa169e92a4b6925",
+    "visualizations/week11/models/105631_ARX_cna.joblib": "888b27c46f87668e0a3ceb0b36ff8ac22b814a7f2aa4f637328434acabf1f672",
+    "visualizations/week11/models/105631_ARX_expanded.joblib": "888b27c46f87668e0a3ceb0b36ff8ac22b814a7f2aa4f637328434acabf1f672",
+    "visualizations/week11/models/105631_MLP_cna.joblib": "859c4ebb5c85eacb8824e776b3f294a34b8e023eae4159878d383369ce90c0f5",
+    "visualizations/week11/models/105631_MLP_expanded.joblib": "859c4ebb5c85eacb8824e776b3f294a34b8e023eae4159878d383369ce90c0f5",
+    "visualizations/week11/models/105631_RF_cna.joblib": "75a31a8769085bb610b18c822191c781a60fc76d75e2b7421d15d3fce58d1acc",
+    "visualizations/week11/models/105631_RF_expanded.joblib": "75a31a8769085bb610b18c822191c781a60fc76d75e2b7421d15d3fce58d1acc",
+    "visualizations/week11/models/105631_SARIMAX_cna.joblib": "caa5070f7d504e2e83c3be788d13c99fdcaed75ef6c69133ac1eb7023f47319b",
+    "visualizations/week11/models/105631_SARIMAX_expanded.joblib": "caa5070f7d504e2e83c3be788d13c99fdcaed75ef6c69133ac1eb7023f47319b",
+    "visualizations/week11/models/105634_ARX_cna.joblib": "c9291668bae90b3f3e4700ad7dbf1f7001cec56c761f48eb9128475fef4f3b63",
+    "visualizations/week11/models/105634_ARX_expanded.joblib": "e227c1c8dd46d29ad219f1c431f8f338a56c7a030e1f0ce64b6c22bcccc5a860",
+    "visualizations/week11/models/105634_MLP_cna.joblib": "a6621e257e0012b909b8a745084137373fbbeb1d348edee28460ccc58c72b1c0",
+    "visualizations/week11/models/105634_MLP_expanded.joblib": "f3e5fe7a797ef44d6a1f9469e0c8455d3994e40043aeecbc82d58f6c1226b864",
+    "visualizations/week11/models/105634_RF_cna.joblib": "7918b43ff81275d72829261f6a6b9fa8ead04ade765f74dee3febc6991cb54de",
+    "visualizations/week11/models/105634_RF_expanded.joblib": "7918b43ff81275d72829261f6a6b9fa8ead04ade765f74dee3febc6991cb54de",
+    "visualizations/week11/models/105634_SARIMAX_cna.joblib": "ba0f1ab85c0632b269be3d2412f76f392873db299e7b59743f164930156e9097",
+    "visualizations/week11/models/105634_SARIMAX_expanded.joblib": "ba0f1ab85c0632b269be3d2412f76f392873db299e7b59743f164930156e9097",
+    "visualizations/week11/models/105666_ARX_cna.joblib": "73ce913caf8541c6a177a1c41e4ffc0b4fd50d1b20991544b4668d81185c7701",
+    "visualizations/week11/models/105666_ARX_expanded.joblib": "a137ebb51fa2989386fa59b3688b8ccaa729addcd43de3865fb782f267e07a24",
+    "visualizations/week11/models/105666_MLP_cna.joblib": "1d473bd5653469c2b08a715ffb6764bb7b7ba8fbf88c0e1e29b8ee471daaca7b",
+    "visualizations/week11/models/105666_MLP_expanded.joblib": "e741fa6a29648ad9ba077e4bcd5b5904a4e7201d821496f9bb9fd565127821ed",
+    "visualizations/week11/models/105666_RF_cna.joblib": "775097bd74d86fafbd6cffb7e8af50b5ee78d71543d66597401ee9adecb9c076",
+    "visualizations/week11/models/105666_RF_expanded.joblib": "a0095405f967d056d4f83ed82e598a6c0aa918311549c75f7a6c9d57f99342b9",
+    "visualizations/week11/models/105666_SARIMAX_cna.joblib": "c965c96ffcb8a12257a6da0e683e685d4238cebd7366698ad98b061e06d59580",
+    "visualizations/week11/models/105666_SARIMAX_expanded.joblib": "160ba140b8fd93ad1e912744460008d78ac7ba82342cecba884f987774a692fb",
+    "visualizations/week11/models/105855_ARX_cna.joblib": "467ba88457346ac9768be641662f3cd74d7c643669d5e1f5ec616ce61cc92e6f",
+    "visualizations/week11/models/105855_ARX_expanded.joblib": "79c3b208be0a5499e3294959e89f2b3d67f1094753cdef54333f3ab62762452e",
+    "visualizations/week11/models/105855_MLP_cna.joblib": "f2c2ad47afca7c243de1fab59ceb7d20f5b031b049a806a6db8242215e94e2eb",
+    "visualizations/week11/models/105855_MLP_expanded.joblib": "731f6a87114ae63695da7cb5d936d84d574de734f2118c83cea9e2fede3d0e80",
+    "visualizations/week11/models/105855_RF_cna.joblib": "136479a25beee273f2ee8aadd0d73b8bf7a9f48038d9d6288fb6df260fbaf1f4",
+    "visualizations/week11/models/105855_RF_expanded.joblib": "136479a25beee273f2ee8aadd0d73b8bf7a9f48038d9d6288fb6df260fbaf1f4",
+    "visualizations/week11/models/105855_SARIMAX_cna.joblib": "0803ee970ace22dee702bc10bd575db19dda2b87efb055f49f652cd7bc83eb30",
+    "visualizations/week11/models/105855_SARIMAX_expanded.joblib": "0803ee970ace22dee702bc10bd575db19dda2b87efb055f49f652cd7bc83eb30",
+    "visualizations/week11/models/105875_ARX_cna.joblib": "e702729e7267da8943fdabd6d48a6ed912770ac083ca5b32f2ca483ee57fddc0",
+    "visualizations/week11/models/105875_ARX_expanded.joblib": "e702729e7267da8943fdabd6d48a6ed912770ac083ca5b32f2ca483ee57fddc0",
+    "visualizations/week11/models/105875_MLP_cna.joblib": "c55cf334cca174cb041832f1f8000163b13e2737662bcf0ad39d2e2c0059b797",
+    "visualizations/week11/models/105875_MLP_expanded.joblib": "c55cf334cca174cb041832f1f8000163b13e2737662bcf0ad39d2e2c0059b797",
+    "visualizations/week11/models/105875_RF_cna.joblib": "ce5d8c1262b1acb03ddad2d13fa8f76bdcbb79c5a9a3882f114697d56f4a3798",
+    "visualizations/week11/models/105875_RF_expanded.joblib": "ce5d8c1262b1acb03ddad2d13fa8f76bdcbb79c5a9a3882f114697d56f4a3798",
+    "visualizations/week11/models/105875_SARIMAX_cna.joblib": "cc0fdcca6c1d5c1bef980c53cfeabdac947fb1b67485598d767def6ec716f9a3",
+    "visualizations/week11/models/105875_SARIMAX_expanded.joblib": "cc0fdcca6c1d5c1bef980c53cfeabdac947fb1b67485598d767def6ec716f9a3",
+    "visualizations/week11/models/105886_ARX_cna.joblib": "41bae23431bccb8a064f089a71b0a34717804c193a6245bbf705b4c1e5a04bce",
+    "visualizations/week11/models/105886_ARX_expanded.joblib": "4917abbe8d048a3780678338c3f44e540f6763fbf1fc13c08ce0e332037616a8",
+    "visualizations/week11/models/105886_MLP_cna.joblib": "7b633feebc2b303345d73516114fa074932bf1786aaf8bb80724c32ecea8a91f",
+    "visualizations/week11/models/105886_MLP_expanded.joblib": "7b633feebc2b303345d73516114fa074932bf1786aaf8bb80724c32ecea8a91f",
+    "visualizations/week11/models/105886_RF_cna.joblib": "5a986a268bd965a33e7cc4889244b95a4201e613936823e62d88a2f832a9b12f",
+    "visualizations/week11/models/105886_RF_expanded.joblib": "5a986a268bd965a33e7cc4889244b95a4201e613936823e62d88a2f832a9b12f",
+    "visualizations/week11/models/105886_SARIMAX_cna.joblib": "fe390ad64742c25edbaf2335b9c358017891b40e2e646d93d4187836b1b805fa",
+    "visualizations/week11/models/105886_SARIMAX_expanded.joblib": "30d924d291d2de09f8e26a3597193d8b332a606d5a5f804e36efe7c2ff33742c",
+    "visualizations/week11/models/105937_ARX_cna.joblib": "dac0caad1c37b1739eb0f69ba3bcc06798ab0d86da908bb3a24d9079de572258",
+    "visualizations/week11/models/105937_ARX_expanded.joblib": "2f080bee5c168f325243b376347f7faa60d132685a897287d50c97ef834a1838",
+    "visualizations/week11/models/105937_MLP_cna.joblib": "9ccd341ca537eeadd3a4e681cc39386a2545b26d5f5a896889ad0cb509977f7c",
+    "visualizations/week11/models/105937_MLP_expanded.joblib": "6216daec18a47ce61ac50c2382d8213c31210dc508ae3bf65d01e57b132b50bc",
+    "visualizations/week11/models/105937_RF_cna.joblib": "c28fbc2ae1170dcce1292c685ef7ef0788ccafe0a6b6484bb9810853dff113f3",
+    "visualizations/week11/models/105937_RF_expanded.joblib": "c28fbc2ae1170dcce1292c685ef7ef0788ccafe0a6b6484bb9810853dff113f3",
+    "visualizations/week11/models/105937_SARIMAX_cna.joblib": "895b64873968169d2591d021714e5acc31edc85fc61b9d87cb2b4c98dd1d8fb7",
+    "visualizations/week11/models/105937_SARIMAX_expanded.joblib": "ab1971e6f572d705426ea4486ee75a3888e58f0d387b9a4e73e027c2b60ab88d",
+    "visualizations/week11/models/106055_ARX_cna.joblib": "3ecfab065fceae6f7ec312a5c66a098bc686702cb13d496a88e1bd267d8f9d73",
+    "visualizations/week11/models/106055_ARX_expanded.joblib": "6faea9b27b39d9e6df58a883be2942d411e3e4000237b65cb3f7885da15c86d5",
+    "visualizations/week11/models/106055_MLP_cna.joblib": "9cc2b9fad20af531dc459f6394649b1c1a8761a47861578845fcd4db235578b2",
+    "visualizations/week11/models/106055_MLP_expanded.joblib": "21b38b7f8d9cbd199f440069231f851ab2f14ba52579b42deb425e5c300b2b21",
+    "visualizations/week11/models/106055_RF_cna.joblib": "257cea3e08a958f06520ee2b7fecd6d151944b47ac28030d2627f1fb0f261837",
+    "visualizations/week11/models/106055_RF_expanded.joblib": "90b7a649950aff22186a7df67784c371c4b498b5e76a5018b7a363409650045f",
+    "visualizations/week11/models/106055_SARIMAX_cna.joblib": "c969c4c7f6110d62e4f132edc7997f1748c72e82d02c567963eb6271d4d8dca1",
+    "visualizations/week11/models/106055_SARIMAX_expanded.joblib": "e07604d355936a6c577ae49fafa7c7822e3b76e96afc7152f520d1ea1d2aa43d",
+    "visualizations/week11/models/106093_ARX_cna.joblib": "ad178c872b889005b01afebb129035121e0c4789db2b259288c63f13eb2e6368",
+    "visualizations/week11/models/106093_ARX_expanded.joblib": "ad178c872b889005b01afebb129035121e0c4789db2b259288c63f13eb2e6368",
+    "visualizations/week11/models/106093_MLP_cna.joblib": "0e1fd6547f9274fb90e4dcf1749798c4860ceb8088420e6fcfc77e4189417f93",
+    "visualizations/week11/models/106093_MLP_expanded.joblib": "1b34871346bceabbe7898815c25bf69f0c42f72e2cde385fb539e369643f8549",
+    "visualizations/week11/models/106093_RF_cna.joblib": "32c506b4d7a72c4f013da6ed8a0cc7062f1a3b829e7327fb66d6aa6a5ac9c46b",
+    "visualizations/week11/models/106093_RF_expanded.joblib": "32c506b4d7a72c4f013da6ed8a0cc7062f1a3b829e7327fb66d6aa6a5ac9c46b",
+    "visualizations/week11/models/106093_SARIMAX_cna.joblib": "abd3046de017b52c14047f4a17487563395f3b6e82412ca2d4192a1455472c9d",
+    "visualizations/week11/models/106093_SARIMAX_expanded.joblib": "abd3046de017b52c14047f4a17487563395f3b6e82412ca2d4192a1455472c9d",
+    "visualizations/week11/models/106113_ARX_cna.joblib": "9940d24a2b99f9d488961e0797794c5b26dd39facf548247f278a3676656bfef",
+    "visualizations/week11/models/106113_ARX_expanded.joblib": "9940d24a2b99f9d488961e0797794c5b26dd39facf548247f278a3676656bfef",
+    "visualizations/week11/models/106113_MLP_cna.joblib": "21f7101ff1a1709be4653dcea293283f2e85b79e0f5ed0bd9e027efff1c68e9d",
+    "visualizations/week11/models/106113_MLP_expanded.joblib": "21f7101ff1a1709be4653dcea293283f2e85b79e0f5ed0bd9e027efff1c68e9d",
+    "visualizations/week11/models/106113_RF_cna.joblib": "ec4b09ee38ad6a5e1b84802917f3cc1bf2434ec27fec50ea6a1f91f9bc4e4c5a",
+    "visualizations/week11/models/106113_RF_expanded.joblib": "ec4b09ee38ad6a5e1b84802917f3cc1bf2434ec27fec50ea6a1f91f9bc4e4c5a",
+    "visualizations/week11/models/106113_SARIMAX_cna.joblib": "2be0aaac9f3adf4c67bacb253c8dfac0a806b0d9e7578eab5f1e4ac67748ddb3",
+    "visualizations/week11/models/106113_SARIMAX_expanded.joblib": "2be0aaac9f3adf4c67bacb253c8dfac0a806b0d9e7578eab5f1e4ac67748ddb3",
+    "visualizations/week11/predictions/prediction_intervals.csv": "a237ac0bed9c68b02ae9b8fac63ec8d6bbe31c33e606cde59669cf885fc32f2b",
+    "visualizations/week11/predictions/q4_daily_predictions.csv": "58c252e73cfe88b7ded69fcf582c7f120025d64fb6ea9b61847aff535b193996",
+    "visualizations/week11/selection/105149_candidates.json": "e7f4b066b10694c082cefa9d07fc43a5d2b4207b6d976f400162e20b14ab1f1d",
+    "visualizations/week11/selection/105149_selected.json": "7e26a3aefca4874ea28c997338771b2d29c82d4c4c4303792eab02c57d6ce1a4",
+    "visualizations/week11/selection/105149_training_feature_scores.csv": "737360be6bc8f5084789efbcb563f41f12baa955e3c729b2aeace2177bf2c801",
+    "visualizations/week11/selection/105250_candidates.json": "7e2328f76a46160473e233ce3848eb6c4fdece5b5090e58f7e3bace9b1c44e99",
+    "visualizations/week11/selection/105250_selected.json": "5b4c7b2447030f1d14bfce6ae0e4d850f0a0e8ff5932d2a70d144f4a6274b141",
+    "visualizations/week11/selection/105250_training_feature_scores.csv": "82e73fd526779048f801f07f7a169ecd1a5d770de662ae64b306057dcedf3812",
+    "visualizations/week11/selection/105379_candidates.json": "ea5b149faa054e87806bd2114731b7a1f3e9d4b23d5350441d5d66069b0a8a5d",
+    "visualizations/week11/selection/105379_selected.json": "bda5820b4e02e9e2b43abc8328d8215a8c68641e9932d5fc5b711b1593d3082e",
+    "visualizations/week11/selection/105379_training_feature_scores.csv": "8596d935e9c5647b32aac4601516274fd514c8bd6900bb798f016581b165a414",
+    "visualizations/week11/selection/105454_candidates.json": "57021da679d8927f34f080da7cc00fe184a28a22d0672e0c3e9e136e9ab9368e",
+    "visualizations/week11/selection/105454_selected.json": "a4d6ab77d3ebfca663b4344ba5b8c38da0b823c88ee1851a1ae60b3a064b47e0",
+    "visualizations/week11/selection/105454_training_feature_scores.csv": "464aea2e43c4250f7a4af07c38f104b27258580ffc57bda60669c755eb5191f3",
+    "visualizations/week11/selection/105578_candidates.json": "f8546d8207fa4d37bce5e4d4a9be33e7f5050350be59252628bbef8baabcb421",
+    "visualizations/week11/selection/105578_selected.json": "fe06f9ea2702ab446eb209a695489aa1a2502f38f87121bf343f56c4caee202e",
+    "visualizations/week11/selection/105578_training_feature_scores.csv": "1b8b7bebbd78c2644cd514ee2ebe2b7178306eb9ed11e774436f327ae49d1e6e",
+    "visualizations/week11/selection/105631_candidates.json": "fffb9450d354036b33d1b0ac2f13a393781aceb4f4e9ebb31cf8f2761d13b49e",
+    "visualizations/week11/selection/105631_selected.json": "bdcc4071e599e75f7f0fc90e7038f8ec9e155b023235d3607552d18086ce3586",
+    "visualizations/week11/selection/105631_training_feature_scores.csv": "9fb2a5d03e2ee8800234809caec32c04a0395bd82349575492b242990d1ebdc1",
+    "visualizations/week11/selection/105634_candidates.json": "93b377b32e066540fd56a3bc5e1f148e60c2fb77b4f9ed582ce7685ef53349fc",
+    "visualizations/week11/selection/105634_selected.json": "e57b6106719c647bb8ed0ca4aabc190ba36ad3d893f4e9846769a69423ecb8bb",
+    "visualizations/week11/selection/105634_training_feature_scores.csv": "0f60af244310150daa187f85a56b0ce35531b306d222ea6b633d18b221de956c",
+    "visualizations/week11/selection/105666_candidates.json": "0e69f0dd762461cb0a124fc04e226e61b53712b96b0d414e00f6ed9d85fe9991",
+    "visualizations/week11/selection/105666_selected.json": "1c922f50c612492438dbe37b085fdd11311afec902ddc894f9a4892a4c9a2cd5",
+    "visualizations/week11/selection/105666_training_feature_scores.csv": "e1fd10271d46c91a71747cb19dc3aa61f006b67c60a58c88636048bb6db9c845",
+    "visualizations/week11/selection/105855_candidates.json": "d662bb2aac4122513a3284d4f1d21cae49de270a52311cd8b22213865236e0ce",
+    "visualizations/week11/selection/105855_selected.json": "30d7432043040cde054399bb8a12701221cb4a04586fbace8563ca4d05c412f9",
+    "visualizations/week11/selection/105855_training_feature_scores.csv": "f955376daaf5a5534ecaf3ab3b1b249f338230caa90b62b1f059b29b9eb70ec7",
+    "visualizations/week11/selection/105875_candidates.json": "f9bee5f8223cc12604766731bf063ed0f8abb4e12399e3d59d5e269421162997",
+    "visualizations/week11/selection/105875_selected.json": "64bee428501ef7f615df6edf2006fa1aeac97f676ae0b71d244c962863e8ff69",
+    "visualizations/week11/selection/105875_training_feature_scores.csv": "46ebfa06dfd9b8fe2c15eef8e58d352c434f72f9ae8dfbd5b3d2bfbe910f84da",
+    "visualizations/week11/selection/105886_candidates.json": "b1bab013471313f728ed4261768c22c4793b64545705b8e8e0df5f7e1b5ca965",
+    "visualizations/week11/selection/105886_selected.json": "e20be9933d2c86c8254ed2dea45e332370a8b24dcc270aec77207c3b540a23b4",
+    "visualizations/week11/selection/105886_training_feature_scores.csv": "6e40e0f536c772199d7c812f3f5b23572fed8c3ebad4fb10d99b3bd2f65a841b",
+    "visualizations/week11/selection/105937_candidates.json": "09fa2b343418ca60afea17626882fd81ac715df0e6d9c325aa6ee1371ed67978",
+    "visualizations/week11/selection/105937_selected.json": "ca1f4b32984c2fac9e0aad7fc9f45cf328acea4dd56612297775f8a6256923a5",
+    "visualizations/week11/selection/105937_training_feature_scores.csv": "9d48736d6cac6b04ca5fa18a0f48cb2a7f759ae0d2c30779c880a71114c76d8b",
+    "visualizations/week11/selection/106055_candidates.json": "dab1cc0d6207c5c86b55ce840521f31f1d8ba91a88a4d82dcce6a1574b149955",
+    "visualizations/week11/selection/106055_selected.json": "013a04778ab3a5abd0de9e721af2e70cf2e6b267d6caae4d1d7c02de4d63d1f1",
+    "visualizations/week11/selection/106055_training_feature_scores.csv": "5b539131feb318667588f7f87241a9218cceb17c79bedc04b406e36c8722484a",
+    "visualizations/week11/selection/106093_candidates.json": "87e14bf0f5eb525c46bb7a0e436f3ce09a7a66be6d4eb3c06dd8cc1a92c5ef88",
+    "visualizations/week11/selection/106093_selected.json": "0d53c7624511cf725e112a960b24dedd00dd753fa770f1c39b9b602acbbd52b4",
+    "visualizations/week11/selection/106093_training_feature_scores.csv": "600d17121fc16bf2aa8851b2641956ff66c31e4a18949c956565f7b8898f70cf",
+    "visualizations/week11/selection/106113_candidates.json": "d9f8a30a4f86176fa3f56e39c72a79c2347e98c0b70905c015574ae2997864a6",
+    "visualizations/week11/selection/106113_selected.json": "1ca151b9f363a925817f853962e2faf75904daa8180d356ed412bf45acc74488",
+    "visualizations/week11/selection/106113_training_feature_scores.csv": "ddb30011c7872a6a9dec49a89482e1cb5f88ad9847df84104a7cb98d6094e44f",
+    "visualizations/week11/selection/selected_model_summary.csv": "20466ddd714c0788bdfd4e7b04d1bd765b802fe4af007a98c0d66616cb89f54e",
+    "visualizations/week11/selection/selected_models.json": "efe3ef2108387c2416943a6c69f26552c8ee7082e58a1bfff2b6f4666a79b3e4"
+  },
+  "code_hashes": {
+    "export_week11_pdf.cjs": "24fbc51fa5fb004ff56903fe9f46cf32ed49951df9dca2155fbceb784ecc9b0a",
+    "week11_models.py": "ef5b06574f7524901ef38dc765c132b9c20b4096107095eac0c98ef71f181ce2",
+    "week11_report_diagnostics.py": "8ce4cb3d86ff1da079800a23762ea954979a9763827da3fecdd1f3db1b31559a",
+    "validate_week11_reports.py": "d925124c017e804f4ad310452ab41bb4b5047118fe3487d637617e5703a55aed",
+    "README.md": "dc33589cf38bf827e5327cf644d9859dd1562a2f930a21547049a9d8b21d2533",
+    "week11_features.py": "7fcfd871e2f8ec2384988cab57047a248533f94ce71c8b24c73e80ac89aad3fc",
+    "week11_plots.py": "6612ef1538e79fb1efcb58950d9e608f03492768cf82009d5920ffe838f6f090",
+    "build_week11_reports.py": "1fc20894e4a0124236e4852d92b200748a8d3380d8733d353cbbdfb48abda0d6",
+    "run_week11.py": "78b01925c43e58a662dff7944f7e3669fda4f57c97b3e990de68d9d54d216f1b",
+    "requirements-week11.txt": "65c80f2b29bd91dba4fb028f4016b078060520cbc0b1e6c018f13ffdd29efdae",
+    "validate_week11.py": "db1e05a8d88024ae1f0870be05133fade9f42a5743589efa36a6eecb0ebe74c9"
+  },
+  "report_hashes": {
+    "week11_appendix.md": "f97091246fa4a1aa6e80ef1ce4ce78be12edb01952fc5102f78abdd05138e565",
+    "week11_code_walkthrough.md": "2154f8eddf7c97dd6a69df7d75bf9b8bb22baee3d62e0c8abb17674bf0b32582",
+    "week11_technical_report.md": "b1ef6fd7a624f083cb1016a7208c9e5afaae4792a06be53778214f2b3b6fe0ce",
+    "week11_main_report.md": "d39e064a6932d67bbe174102373eed6d739e5aaf9fd31ae06dfe456d21cce7f3",
+    "week11_main_report.html": "79eef230bfeb7b2d70f847ba14bc443837483ec5e5a86f4d08c2b9219e105dc9",
+    "00_READ_ME_FIRST.md": "f9fd8a037f2917ed688cc16a815cde39117bc11efca728bab21832790b93fff4",
+    "README.md": "1c2e8d8ad84bef7768a1bce4272cb54a5e8b8ac4a81c99cffbdfdf4dbb3ed07d",
+    "week11_main_report.pdf": "6371834d1d61c3dbe1f46603fb15b9c56dda70af14a3471bc973d155738cf6a7",
+    "week11_appendix.html": "902a424965bae68c8e32626353b2990dd09b388c1d4ac1df6caf9bd706ce1a10"
+  },
+  "diagnostic_hashes": {
+    "diagnostics/h1_period_metrics.csv": "a05fe87bcbd03c6811579d8b0e5ca4a6d2015b0665df4bfbcba78d8889759337",
+    "diagnostics/report_diagnostics.json": "cb615bbdda77f4f206700178e8c5fb77b94f61ff38baf37f488b145cd124fffc"
+  }
+}

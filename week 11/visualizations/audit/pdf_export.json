@@ -1,0 +1,10 @@
+{
+  "html_sha256": "79eef230bfeb7b2d70f847ba14bc443837483ec5e5a86f4d08c2b9219e105dc9",
+  "pdf_sha256": "6371834d1d61c3dbe1f46603fb15b9c56dda70af14a3471bc973d155738cf6a7",
+  "export_script_sha256": "24fbc51fa5fb004ff56903fe9f46cf32ed49951df9dca2155fbceb784ecc9b0a",
+  "local_links_removed": 0,
+  "policy": "No cross-file links. Main HTML and PDF are self-contained; appendix navigation stays within the appendix.",
+  "created_utc": "2026-10-16T07:45:35.429Z",
+  "figures": 12,
+  "open_sections": 1
+}
