@@ -46,10 +46,11 @@ One scoring fix was made after the lock but before the test data were opened: th
 | Chronos-Bolt zero-shot (validation and 2026) | `15_v3_chronos.py` | Done | `final/lock_v3_addendum.json` |
 | Per-feature screening (81 → 66 → 20; final models keep all 81) | `16_v3_feature_screening.py` | Done | `validation/feature_screening.{csv,json}` |
 | Chronos with 28- and 14-day input (ablation, not a candidate) | `17_v3_chronos_context.py` | Done | `visualizations/v3/ablation/` |
+| Selection rules by type of home (v3), per-home gain of pooling, strategy and scaling tables | `18_v3_selection_rules.py` | Done | `visualizations/v3/analysis/selection_rules.*`, `per_home_gain.csv` |
 | Metrics, ranks, observed rankings by group (incl. CMS staffing rating) | `12_v3_analysis.py` | Done | `visualizations/v3/analysis/` |
 | Report | `14_v3_report.py` | Done | `documents/week15_benchmark_v3.{md,html,pdf}` |
 | Pipeline figure | `13_pipeline_figure.py` | Done | `visualizations/figures/v3_00_pipeline.png` |
-| Manuscript initial draft | `make_manuscript_draft.cjs` | Done | `manuscript/IISE2027_manuscript_draft.docx` |
+| Manuscript skeleton (facts, outlines, blanks for co-authors) | `make_manuscript_skeleton.cjs` | Done | `manuscript/IISE2027_manuscript_skeleton.docx` |
 
 Checks:
 - Statistical models: forecasts did not change when data after the forecast day were replaced with junk values.

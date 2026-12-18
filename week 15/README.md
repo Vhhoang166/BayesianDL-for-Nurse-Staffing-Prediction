@@ -51,6 +51,7 @@ week\ 15/code/run_v3.sh 11_v3_final.py                         # lock v3, refit 
 week\ 15/code/run_v3.sh 15_v3_chronos.py --period validation   # zero-shot foundation model (also --period final)
 week\ 15/code/run_v3.sh 16_v3_feature_screening.py            # per-feature screening (2025 data only)
 week\ 15/code/run_v3.sh 17_v3_chronos_context.py              # Chronos with 28/14-day input (ablation)
+week\ 15/code/run_v3.sh 18_v3_selection_rules.py               # choosing a model by type of home; per-home gain
 week\ 15/code/run_v3.sh 12_v3_analysis.py                      # metrics, ranks, rankings by group
 week\ 15/code/run_v3.sh 14_v3_report.py                        # documents/week15_benchmark_v3.{md,html,pdf}
 week\ 15/.venv/bin/python week\ 15/code/13_pipeline_figure.py  # Figure 1 (pipeline)
@@ -58,7 +59,7 @@ week\ 15/.venv/bin/python week\ 15/code/13_pipeline_figure.py  # Figure 1 (pipel
 
 Code for v3 is in `code/bench/`: `data.py` (groups, calendar, home characteristics), `engine.py` (features, model zoo, local/pooled, recursive/direct) and `ts.py` (ARIMA/SARIMA/ETS). `neural.py` adds GRU, CNN and Transformer.
 
-Manuscript initial draft (Word, IISE format until the official template arrives): `manuscript/IISE2027_manuscript_draft.docx`. It is built by `code/make_manuscript_draft.cjs`.
+Manuscript skeleton (Word, IISE format until the official template arrives): `manuscript/IISE2027_manuscript_skeleton.docx`, built by `code/make_manuscript_skeleton.cjs`. It holds the settled data and method facts, outlines for the sections co-authors lead, and marked blanks; current results live in the benchmark v3 report.
 
 ## Folders
 

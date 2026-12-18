@@ -1,0 +1,405 @@
+{
+ "validation_pairs_per_horizon": [
+  58136,
+  58136,
+  58136
+ ],
+ "made_validation_forecasts_seconds": {},
+ "picks": {
+  "All 40 models": {
+   "statewide": {
+    "1": "Chronos-Bolt (zero-shot)",
+    "3": "Chronos-Bolt (zero-shot)",
+    "7": "Chronos-Bolt (zero-shot)"
+   },
+   "size_group": {
+    "101-120 beds | 1": "XGBoost | pooled",
+    "101-120 beds | 3": "Chronos-Bolt (zero-shot)",
+    "101-120 beds | 7": "XGBoost | pooled",
+    "<=100 beds | 1": "Chronos-Bolt (zero-shot)",
+    "<=100 beds | 3": "Chronos-Bolt (zero-shot)",
+    "<=100 beds | 7": "Chronos-Bolt (zero-shot)",
+    ">120 beds | 1": "Chronos-Bolt (zero-shot)",
+    ">120 beds | 3": "Chronos-Bolt (zero-shot)",
+    ">120 beds | 7": "ExtraTrees | pooled"
+   },
+   "ownership": {
+    "For profit | 1": "Chronos-Bolt (zero-shot)",
+    "For profit | 3": "Chronos-Bolt (zero-shot)",
+    "For profit | 7": "OLS | pooled",
+    "Government | 1": "Chronos-Bolt (zero-shot)",
+    "Government | 3": "Chronos-Bolt (zero-shot)",
+    "Government | 7": "RF | pooled",
+    "Non profit | 1": "Chronos-Bolt (zero-shot)",
+    "Non profit | 3": "Chronos-Bolt (zero-shot)",
+    "Non profit | 7": "Chronos-Bolt (zero-shot)"
+   },
+   "quality": {
+    "High (4-5 stars) | 1": "Chronos-Bolt (zero-shot)",
+    "High (4-5 stars) | 3": "Chronos-Bolt (zero-shot)",
+    "High (4-5 stars) | 7": "Chronos-Bolt (zero-shot)",
+    "Low (1-2 stars) | 1": "Chronos-Bolt (zero-shot)",
+    "Low (1-2 stars) | 3": "Chronos-Bolt (zero-shot)",
+    "Low (1-2 stars) | 7": "Chronos-Bolt (zero-shot)",
+    "Medium (3 stars) | 1": "XGBoost | pooled",
+    "Medium (3 stars) | 3": "XGBoost | pooled",
+    "Medium (3 stars) | 7": "OLS | pooled",
+    "No rating | 1": "OLS | pooled",
+    "No rating | 3": "ElasticNet | pooled",
+    "No rating | 7": "SARIMA"
+   },
+   "staffing_quality": {
+    "High (4-5 stars) | 1": "Chronos-Bolt (zero-shot)",
+    "High (4-5 stars) | 3": "Chronos-Bolt (zero-shot)",
+    "High (4-5 stars) | 7": "Chronos-Bolt (zero-shot)",
+    "Low (1-2 stars) | 1": "XGBoost | pooled",
+    "Low (1-2 stars) | 3": "HGB | pooled",
+    "Low (1-2 stars) | 7": "XGBoost | pooled",
+    "Medium (3 stars) | 1": "Chronos-Bolt (zero-shot)",
+    "Medium (3 stars) | 3": "Chronos-Bolt (zero-shot)",
+    "Medium (3 stars) | 7": "Chronos-Bolt (zero-shot)",
+    "No rating | 1": "OLS | pooled",
+    "No rating | 3": "ElasticNet | pooled",
+    "No rating | 7": "SARIMA"
+   },
+   "region": {
+    "Central | 1": "Chronos-Bolt (zero-shot)",
+    "Central | 3": "Chronos-Bolt (zero-shot)",
+    "Central | 7": "Chronos-Bolt (zero-shot)",
+    "North | 1": "Chronos-Bolt (zero-shot)",
+    "North | 3": "Chronos-Bolt (zero-shot)",
+    "North | 7": "OLS | pooled",
+    "South | 1": "Chronos-Bolt (zero-shot)",
+    "South | 3": "Chronos-Bolt (zero-shot)",
+    "South | 7": "RF | pooled"
+   },
+   "urbanicity": {
+    "Metro | 1": "Chronos-Bolt (zero-shot)",
+    "Metro | 3": "Chronos-Bolt (zero-shot)",
+    "Metro | 7": "Chronos-Bolt (zero-shot)",
+    "Non-metro | 1": "Chronos-Bolt (zero-shot)",
+    "Non-metro | 3": "Chronos-Bolt (zero-shot)",
+    "Non-metro | 7": "Chronos-Bolt (zero-shot)"
+   },
+   "per_home_counts": {
+    "1": {
+     "Chronos-Bolt (zero-shot)": 93,
+     "XGBoost | pooled, per-home scaling": 62,
+     "ETS": 54,
+     "Ridge | pooled, per-home scaling": 46,
+     "OLS | pooled": 43
+    },
+    "3": {
+     "Chronos-Bolt (zero-shot)": 82,
+     "Ridge | pooled, per-home scaling": 58,
+     "ETS": 56,
+     "XGBoost | pooled, per-home scaling": 54,
+     "OLS | pooled": 36
+    },
+    "7": {
+     "Chronos-Bolt (zero-shot)": 74,
+     "Ridge | pooled, per-home scaling": 73,
+     "XGBoost | pooled, per-home scaling": 47,
+     "RF | pooled, per-home scaling": 43,
+     "SARIMA": 40
+    }
+   }
+  },
+  "Main lock (39 models, without Chronos)": {
+   "statewide": {
+    "1": "XGBoost | pooled",
+    "3": "XGBoost | pooled",
+    "7": "XGBoost | pooled"
+   },
+   "size_group": {
+    "101-120 beds | 1": "XGBoost | pooled",
+    "101-120 beds | 3": "XGBoost | pooled",
+    "101-120 beds | 7": "XGBoost | pooled",
+    "<=100 beds | 1": "XGBoost | pooled",
+    "<=100 beds | 3": "XGBoost | pooled",
+    "<=100 beds | 7": "OLS | pooled",
+    ">120 beds | 1": "ExtraTrees | pooled",
+    ">120 beds | 3": "ExtraTrees | pooled",
+    ">120 beds | 7": "ExtraTrees | pooled"
+   },
+   "ownership": {
+    "For profit | 1": "XGBoost | pooled",
+    "For profit | 3": "XGBoost | pooled",
+    "For profit | 7": "OLS | pooled",
+    "Government | 1": "XGBoost | pooled",
+    "Government | 3": "XGBoost | pooled",
+    "Government | 7": "RF | pooled",
+    "Non profit | 1": "XGBoost | pooled, per-home scaling",
+    "Non profit | 3": "ExtraTrees | pooled",
+    "Non profit | 7": "ExtraTrees | pooled"
+   },
+   "quality": {
+    "High (4-5 stars) | 1": "XGBoost | pooled",
+    "High (4-5 stars) | 3": "XGBoost | pooled",
+    "High (4-5 stars) | 7": "RF | pooled",
+    "Low (1-2 stars) | 1": "XGBoost | pooled",
+    "Low (1-2 stars) | 3": "HGB | pooled",
+    "Low (1-2 stars) | 7": "OLS | pooled",
+    "Medium (3 stars) | 1": "XGBoost | pooled",
+    "Medium (3 stars) | 3": "XGBoost | pooled",
+    "Medium (3 stars) | 7": "OLS | pooled",
+    "No rating | 1": "OLS | pooled",
+    "No rating | 3": "ElasticNet | pooled",
+    "No rating | 7": "SARIMA"
+   },
+   "staffing_quality": {
+    "High (4-5 stars) | 1": "XGBoost | pooled",
+    "High (4-5 stars) | 3": "XGBoost | pooled",
+    "High (4-5 stars) | 7": "ExtraTrees | pooled",
+    "Low (1-2 stars) | 1": "XGBoost | pooled",
+    "Low (1-2 stars) | 3": "HGB | pooled",
+    "Low (1-2 stars) | 7": "XGBoost | pooled",
+    "Medium (3 stars) | 1": "XGBoost | pooled",
+    "Medium (3 stars) | 3": "XGBoost | pooled",
+    "Medium (3 stars) | 7": "XGBoost | pooled",
+    "No rating | 1": "OLS | pooled",
+    "No rating | 3": "ElasticNet | pooled",
+    "No rating | 7": "SARIMA"
+   },
+   "region": {
+    "Central | 1": "XGBoost | pooled",
+    "Central | 3": "XGBoost | pooled",
+    "Central | 7": "XGBoost | pooled",
+    "North | 1": "XGBoost | pooled",
+    "North | 3": "XGBoost | pooled",
+    "North | 7": "OLS | pooled",
+    "South | 1": "XGBoost | pooled",
+    "South | 3": "XGBoost | pooled",
+    "South | 7": "RF | pooled"
+   },
+   "urbanicity": {
+    "Metro | 1": "XGBoost | pooled",
+    "Metro | 3": "XGBoost | pooled",
+    "Metro | 7": "XGBoost | pooled",
+    "Non-metro | 1": "XGBoost | pooled",
+    "Non-metro | 3": "HGB | pooled",
+    "Non-metro | 7": "OLS | pooled"
+   },
+   "per_home_counts": {
+    "1": {
+     "ETS": 69,
+     "XGBoost | pooled, per-home scaling": 67,
+     "Ridge | pooled, per-home scaling": 51,
+     "ExtraTrees | pooled": 48,
+     "OLS | pooled": 46
+    },
+    "3": {
+     "ETS": 70,
+     "XGBoost | pooled, per-home scaling": 63,
+     "Ridge | pooled, per-home scaling": 61,
+     "OLS | pooled": 43,
+     "ExtraTrees | pooled": 39
+    },
+    "7": {
+     "Ridge | pooled, per-home scaling": 84,
+     "XGBoost | pooled, per-home scaling": 51,
+     "RF | pooled, per-home scaling": 50,
+     "SARIMA": 42,
+     "Transformer | local": 37
+    }
+   }
+  }
+ },
+ "strategy_mean_MAE": {
+  "local|Bagging": {
+   "direct 3d": 7.3227,
+   "recursive 3d": 7.2957,
+   "direct 7d": 7.5583,
+   "recursive 7d": 7.4819
+  },
+  "local|CART": {
+   "direct 3d": 7.801,
+   "recursive 3d": 7.8378,
+   "direct 7d": 7.9272,
+   "recursive 7d": 7.8588
+  },
+  "local|ElasticNet": {
+   "direct 3d": 6.966,
+   "recursive 3d": 6.9237,
+   "direct 7d": 7.3144,
+   "recursive 7d": 7.1745
+  },
+  "local|ExtraTrees": {
+   "direct 3d": 7.2592,
+   "recursive 3d": 7.218,
+   "direct 7d": 7.4933,
+   "recursive 7d": 7.3951
+  },
+  "local|HGB": {
+   "direct 3d": 7.5904,
+   "recursive 3d": 7.5571,
+   "direct 7d": 7.9061,
+   "recursive 7d": 7.818
+  },
+  "local|Lasso": {
+   "direct 3d": 6.9581,
+   "recursive 3d": 6.9171,
+   "direct 7d": 7.3001,
+   "recursive 7d": 7.1678
+  },
+  "local|OLS": {
+   "direct 3d": 6.9858,
+   "recursive 3d": 6.9432,
+   "direct 7d": 7.3406,
+   "recursive 7d": 7.1874
+  },
+  "local|RF": {
+   "direct 3d": 7.3026,
+   "recursive 3d": 7.2661,
+   "direct 7d": 7.565,
+   "recursive 7d": 7.4895
+  },
+  "local|Ridge": {
+   "direct 3d": 6.968,
+   "recursive 3d": 6.9285,
+   "direct 7d": 7.3225,
+   "recursive 7d": 7.1797
+  },
+  "local|XGBoost": {
+   "direct 3d": 7.6929,
+   "recursive 3d": 7.6154,
+   "direct 7d": 8.026,
+   "recursive 7d": 7.7943
+  },
+  "pooled|Bagging": {
+   "direct 3d": 6.7025,
+   "recursive 3d": 6.713,
+   "direct 7d": 6.9619,
+   "recursive 7d": 6.9758
+  },
+  "pooled|CART": {
+   "direct 3d": 7.139,
+   "recursive 3d": 7.0947,
+   "direct 7d": 7.3747,
+   "recursive 7d": 7.3175
+  },
+  "pooled|ElasticNet": {
+   "direct 3d": 6.7375,
+   "recursive 3d": 6.7659,
+   "direct 7d": 6.9781,
+   "recursive 7d": 7.0131
+  },
+  "pooled|ExtraTrees": {
+   "direct 3d": 6.6739,
+   "recursive 3d": 6.6963,
+   "direct 7d": 6.927,
+   "recursive 7d": 6.9542
+  },
+  "pooled|HGB": {
+   "direct 3d": 6.6968,
+   "recursive 3d": 6.7077,
+   "direct 7d": 6.9474,
+   "recursive 7d": 6.961
+  },
+  "pooled|Lasso": {
+   "direct 3d": 6.7368,
+   "recursive 3d": 6.7635,
+   "direct 7d": 6.9791,
+   "recursive 7d": 7.0124
+  },
+  "pooled|OLS": {
+   "direct 3d": 6.7396,
+   "recursive 3d": 6.7707,
+   "direct 7d": 6.9778,
+   "recursive 7d": 7.015
+  },
+  "pooled|RF": {
+   "direct 3d": 6.6707,
+   "recursive 3d": 6.6925,
+   "direct 7d": 6.9244,
+   "recursive 7d": 6.9557
+  },
+  "pooled|Ridge": {
+   "direct 3d": 6.7393,
+   "recursive 3d": 6.77,
+   "direct 7d": 6.9777,
+   "recursive 7d": 7.0146
+  },
+  "pooled|XGBoost": {
+   "direct 3d": 6.6871,
+   "recursive 3d": 6.7004,
+   "direct 7d": 6.9428,
+   "recursive 7d": 6.9599
+  }
+ },
+ "scaling_mean_MAE": {
+  "RF|pooled-home|All sets": {
+   "1": 6.1962,
+   "3": 6.7342,
+   "7": 7.121,
+   "mean": 6.6838
+  },
+  "RF|pooled-home|F0 lags": {
+   "1": 6.3109,
+   "3": 6.8549,
+   "7": 7.2033,
+   "mean": 6.7897
+  },
+  "RF|pooled|All sets": {
+   "1": 6.0886,
+   "3": 6.5414,
+   "7": 6.8207,
+   "mean": 6.4836
+  },
+  "RF|pooled|F0 lags": {
+   "1": 6.2006,
+   "3": 6.6707,
+   "7": 6.9244,
+   "mean": 6.5986
+  },
+  "Ridge|pooled-home|All sets": {
+   "1": 6.197,
+   "3": 6.708,
+   "7": 7.0964,
+   "mean": 6.6671
+  },
+  "Ridge|pooled-home|F0 lags": {
+   "1": 6.3746,
+   "3": 6.9313,
+   "7": 7.2556,
+   "mean": 6.8539
+  },
+  "Ridge|pooled|All sets": {
+   "1": 6.1367,
+   "3": 6.557,
+   "7": 6.8338,
+   "mean": 6.5092
+  },
+  "Ridge|pooled|F0 lags": {
+   "1": 6.2805,
+   "3": 6.7393,
+   "7": 6.9777,
+   "mean": 6.6658
+  },
+  "XGBoost|pooled-home|All sets": {
+   "1": 6.1544,
+   "3": 6.6716,
+   "7": 7.0727,
+   "mean": 6.6329
+  },
+  "XGBoost|pooled-home|F0 lags": {
+   "1": 6.2712,
+   "3": 6.8059,
+   "7": 7.1841,
+   "mean": 6.7537
+  },
+  "XGBoost|pooled|All sets": {
+   "1": 6.077,
+   "3": 6.5202,
+   "7": 6.8188,
+   "mean": 6.472
+  },
+  "XGBoost|pooled|F0 lags": {
+   "1": 6.2188,
+   "3": 6.6871,
+   "7": 6.9428,
+   "mean": 6.6163
+  }
+ },
+ "near_tie_rule": "about the same = |local - pooled| <= 1% of the local MAE of that home"
+}
