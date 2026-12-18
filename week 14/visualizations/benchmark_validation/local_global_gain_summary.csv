@@ -1,0 +1,49 @@
+family,global_scope,horizon,size_group,facilities,mean_gain,median_gain,global_better,near_tie,global_worse
+RF,Global (per-facility normalized),1,All,676.0,0.471,0.218,187.0,470.0,19.0
+RF,Global (per-facility normalized),3,All,676.0,0.421,0.162,171.0,480.0,25.0
+RF,Global (per-facility normalized),7,All,676.0,0.4,0.174,179.0,461.0,36.0
+RF,Global (raw scale),1,All,676.0,0.547,0.183,191.0,458.0,27.0
+RF,Global (raw scale),3,All,676.0,0.522,0.139,173.0,462.0,41.0
+RF,Global (raw scale),7,All,676.0,0.497,0.136,185.0,419.0,72.0
+Ridge,Global (per-facility normalized),1,All,676.0,0.031,0.058,64.0,551.0,61.0
+Ridge,Global (per-facility normalized),3,All,676.0,0.015,0.061,73.0,530.0,73.0
+Ridge,Global (per-facility normalized),7,All,676.0,-0.026,0.055,76.0,516.0,84.0
+Ridge,Global (raw scale),1,All,676.0,0.122,0.044,88.0,546.0,42.0
+Ridge,Global (raw scale),3,All,676.0,0.157,0.003,111.0,496.0,69.0
+Ridge,Global (raw scale),7,All,676.0,0.155,-0.044,119.0,467.0,90.0
+RF,Global (per-facility normalized),1,101-120 beds,323.0,0.394,0.223,84.0,236.0,3.0
+RF,Global (per-facility normalized),1,<=100 beds,166.0,0.634,0.27,56.0,97.0,13.0
+RF,Global (per-facility normalized),1,>120 beds,187.0,0.46,0.198,47.0,137.0,3.0
+RF,Global (per-facility normalized),3,101-120 beds,323.0,0.321,0.155,70.0,242.0,11.0
+RF,Global (per-facility normalized),3,<=100 beds,166.0,0.591,0.183,57.0,97.0,12.0
+RF,Global (per-facility normalized),3,>120 beds,187.0,0.443,0.166,44.0,141.0,2.0
+RF,Global (per-facility normalized),7,101-120 beds,323.0,0.325,0.17,77.0,230.0,16.0
+RF,Global (per-facility normalized),7,<=100 beds,166.0,0.502,0.165,57.0,96.0,13.0
+RF,Global (per-facility normalized),7,>120 beds,187.0,0.437,0.185,45.0,135.0,7.0
+RF,Global (raw scale),1,101-120 beds,323.0,0.441,0.192,84.0,232.0,7.0
+RF,Global (raw scale),1,<=100 beds,166.0,0.768,0.235,55.0,97.0,14.0
+RF,Global (raw scale),1,>120 beds,187.0,0.534,0.148,52.0,129.0,6.0
+RF,Global (raw scale),3,101-120 beds,323.0,0.39,0.13,72.0,237.0,14.0
+RF,Global (raw scale),3,<=100 beds,166.0,0.78,0.179,53.0,92.0,21.0
+RF,Global (raw scale),3,>120 beds,187.0,0.521,0.118,48.0,133.0,6.0
+RF,Global (raw scale),7,101-120 beds,323.0,0.373,0.166,85.0,212.0,26.0
+RF,Global (raw scale),7,<=100 beds,166.0,0.77,0.179,56.0,86.0,24.0
+RF,Global (raw scale),7,>120 beds,187.0,0.469,0.085,44.0,121.0,22.0
+Ridge,Global (per-facility normalized),1,101-120 beds,323.0,0.079,0.087,24.0,281.0,18.0
+Ridge,Global (per-facility normalized),1,<=100 beds,166.0,-0.07,-0.009,22.0,121.0,23.0
+Ridge,Global (per-facility normalized),1,>120 beds,187.0,0.037,0.001,18.0,149.0,20.0
+Ridge,Global (per-facility normalized),3,101-120 beds,323.0,0.054,0.072,32.0,264.0,27.0
+Ridge,Global (per-facility normalized),3,<=100 beds,166.0,-0.149,0.036,22.0,120.0,24.0
+Ridge,Global (per-facility normalized),3,>120 beds,187.0,0.091,0.022,19.0,146.0,22.0
+Ridge,Global (per-facility normalized),7,101-120 beds,323.0,0.016,0.073,35.0,259.0,29.0
+Ridge,Global (per-facility normalized),7,<=100 beds,166.0,-0.271,-0.009,18.0,120.0,28.0
+Ridge,Global (per-facility normalized),7,>120 beds,187.0,0.118,0.038,23.0,137.0,27.0
+Ridge,Global (raw scale),1,101-120 beds,323.0,0.128,0.066,34.0,277.0,12.0
+Ridge,Global (raw scale),1,<=100 beds,166.0,0.102,0.04,31.0,115.0,20.0
+Ridge,Global (raw scale),1,>120 beds,187.0,0.131,0.023,23.0,154.0,10.0
+Ridge,Global (raw scale),3,101-120 beds,323.0,0.131,0.001,44.0,258.0,21.0
+Ridge,Global (raw scale),3,<=100 beds,166.0,0.133,-0.016,37.0,100.0,29.0
+Ridge,Global (raw scale),3,>120 beds,187.0,0.222,0.02,30.0,138.0,19.0
+Ridge,Global (raw scale),7,101-120 beds,323.0,0.104,-0.015,44.0,246.0,33.0
+Ridge,Global (raw scale),7,<=100 beds,166.0,0.136,-0.121,39.0,90.0,37.0
+Ridge,Global (raw scale),7,>120 beds,187.0,0.261,-0.052,36.0,131.0,20.0

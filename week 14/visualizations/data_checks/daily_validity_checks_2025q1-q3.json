@@ -1,0 +1,31 @@
+{
+  "quarters": [
+    "2025q1",
+    "2025q2",
+    "2025q3"
+  ],
+  "calendar": [
+    "2025-01-01",
+    "2025-09-30"
+  ],
+  "calendar_days": 273,
+  "possible_windows_per_facility": 259,
+  "duplicate_facility_days": 0,
+  "facilities": 689,
+  "day_totals": {
+    "missing_row": 728,
+    "invalid_census": 115,
+    "missing_cna": 0,
+    "negative_cna": 0,
+    "valid": 187254,
+    "zero_cna": 128,
+    "high_y": 0
+  },
+  "y_quantiles": {
+    "0.0": 0.0,
+    "0.01": 101.63,
+    "0.5": 133.19,
+    "0.99": 247.48,
+    "1.0": 444.8
+  }
+}

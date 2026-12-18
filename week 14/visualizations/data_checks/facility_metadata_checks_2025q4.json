@@ -1,0 +1,20 @@
+{
+  "pbj_rows": 63388,
+  "pbj_states": [
+    "FL"
+  ],
+  "pbj_date_range": [
+    "20251001",
+    "20251231"
+  ],
+  "pbj_duplicate_facility_days": 0,
+  "pbj_provnum_lengths": [
+    6
+  ],
+  "snapshot_rows": 14752,
+  "snapshot_duplicate_ccn": 0,
+  "daily_rows_after_join": 63388,
+  "matched_with_non_fl_metadata_state": 0,
+  "fl_snapshot_facilities_not_present_in_pbj_quarter": 6,
+  "facilities_with_exactly_120_beds": 256
+}

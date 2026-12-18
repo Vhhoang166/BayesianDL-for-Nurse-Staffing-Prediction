@@ -1,0 +1,690 @@
+PROVNUM,PROVNAME,CITY,COUNTY_NAME,pbj_days_reported,meta_state,ownership_type,certified_beds,overall_rating,matched_metadata,size_group,size_group_week10
+105001,LAKE EUSTIS HEALTHCARE AND REHABILITATION CENTER,EUSTIS,Lake,92,FL,For profit - Limited Liability company,90,4,True,<=100 beds,50-100 beds
+105002,BEACH STREET HEALTH AND REHABILITATION CENTER,DAYTONA BEACH,Volusia,92,FL,For profit - Corporation,99,4,True,<=100 beds,50-100 beds
+105005,CORAL GABLES NURSING AND REHABILITATION CENTER,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,87,5,True,<=100 beds,50-100 beds
+105008,BISCAYNE HEALTH AND REHABILITATION CENTER,NORTH MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,98,5,True,<=100 beds,50-100 beds
+105009,GOLFCREST NURSING CENTER,HOLLYWOOD,Broward,92,FL,Non profit - Corporation,67,3,True,<=100 beds,50-100 beds
+105016,RIVER GARDEN HEBREW HOME FOR THE AGED,JACKSONVILLE,Duval,92,FL,Non profit - Corporation,180,5,True,>120 beds,>100 beds
+105029,COMMUNITY CONVALESCENT CENTER,PLANT CITY,Hillsborough,92,FL,For profit - Corporation,120,1,True,101-120 beds,>100 beds
+105030,"MIAMI JEWISH HEALTH SYSTEMS, INC",MIAMI,Miami-Dade,92,FL,Non profit - Corporation,393,5,True,>120 beds,>100 beds
+105037,PALMS AT SEBRING NURSING AND REHABILITATION THE,SEBRING,Highlands,92,FL,For profit - Individual,120,3,True,101-120 beds,>100 beds
+105038,BEACHSIDE CENTER FOR REHABILITATION AND NURSING,NEW SMYRNA BEACH,Volusia,92,FL,For profit - Limited Liability company,239,4,True,>120 beds,>100 beds
+105039,"REHABILITATION CENTER OF THE PALM BEACHES,THE",WEST PALM BEACH,Palm Beach,92,FL,Non profit - Corporation,85,4,True,<=100 beds,50-100 beds
+105045,BRADEN RIVER REHABILITATION CENTER LLC,BRADENTON,Manatee,92,FL,For profit - Limited Liability company,208,3,True,>120 beds,>100 beds
+105052,SEASIDE HEALTH AND REHABILITATION CENTER,DAYTONA BEACH,Volusia,92,FL,For profit - Limited Liability company,192,5,True,>120 beds,>100 beds
+105057,PINES NURSING HOME,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,46,1,True,<=100 beds,<50 beds
+105067,BOULEVARD REHABILITATION CENTER,BOYNTON BEACH,Palm Beach,92,FL,For profit - Corporation,167,4,True,>120 beds,>100 beds
+105071,BAYSIDE CARE CENTER,SAINT PETERSBURG,Pinellas,92,FL,For profit - Limited Liability company,92,2,True,<=100 beds,50-100 beds
+105072,LEXINGTON HEALTHCARE AND REHABILITATION CENTER,SAINT PETERSBURG,Pinellas,92,FL,For profit - Limited Liability company,159,2,True,>120 beds,>100 beds
+105083,BROWARD NURSING & REHABILITATION CENTER,FORT LAUDERDALE,Broward,92,FL,For profit - Corporation,198,5,True,>120 beds,>100 beds
+105089,PEARL AT FORT LAUDERDALE REHABILITATION AND NURSIN,FORT LAUDERDALE,Broward,92,FL,For profit - Limited Liability company,206,2,True,>120 beds,>100 beds
+105117,SOUTH HERITAGE HEALTH & REHABILITATION CENTER,SAINT PETERSBURG,Pinellas,92,FL,Non profit - Corporation,74,1,True,<=100 beds,50-100 beds
+105119,WILTON MANORS HEALTHCARE & REHABILITATION CENTER,WILTON MANORS,Broward,92,FL,For profit - Individual,147,3,True,>120 beds,>100 beds
+105120,SERENITY BAY NURSING AND REHABILITATION CENTER,NORTH MIAMI BEACH,Miami-Dade,92,FL,For profit - Individual,143,1,True,>120 beds,>100 beds
+105125,TERRACES OF LAKE WORTH CARE CENTER AND REHAB,LAKE WORTH,Palm Beach,92,FL,For profit - Limited Liability company,91,3,True,<=100 beds,50-100 beds
+105128,MORTON PLANT REHABILITATION CENTER,BELLEAIR,Pinellas,92,FL,Non profit - Corporation,126,4,True,>120 beds,>100 beds
+105132,AVIATA AT LAKESIDE OAKS,DUNEDIN,Pinellas,92,FL,For profit - Corporation,93,4,True,<=100 beds,50-100 beds
+105135,RIVERWOOD CENTER,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,240,2,True,>120 beds,>100 beds
+105138,JACKSONVILLE NURSING AND REHABILATION,JACKSONVILLE,Duval,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105140,THE BRISTOL CARE CENTER,TAMPA,Hillsborough,92,FL,For profit - Individual,266,,True,>120 beds,>100 beds
+105145,PARKSIDE HEALTH AND REHABILITATION CENTER,DELAND,Volusia,92,FL,For profit - Corporation,122,4,True,>120 beds,>100 beds
+105146,VENTURA HEALTH AND REHABILITATION CENTER,BOYNTON BEACH,Palm Beach,92,FL,For profit - Corporation,99,2,True,<=100 beds,50-100 beds
+105147,PINES OF SARASOTA,SARASOTA,Sarasota,92,FL,Non profit - Corporation,171,5,True,>120 beds,>100 beds
+105148,AVIATA AT EMERALD SHORES,CALLAWAY,Bay,92,FL,For profit - Corporation,77,4,True,<=100 beds,50-100 beds
+105149,NORTH HEALTHCARE AND REHABILITATION CENTER,SAINT PETERSBURG,Pinellas,92,FL,For profit - Individual,45,4,True,<=100 beds,<50 beds
+105153,PINECREST CENTER FOR REHABILITATION AND HEALING,NORTH MIAMI,Miami-Dade,92,FL,For profit - Corporation,100,5,True,<=100 beds,50-100 beds
+105155,SARASOTA HEALTH AND REHABILITATION CENTER,SARASOTA,Sarasota,92,FL,Non profit - Other,144,1,True,>120 beds,>100 beds
+105158,TALLAHASSEE MEMORIAL HOSPITAL EXTENDED CARE,TALLAHASSEE,Leon,92,FL,Non profit - Corporation,113,5,True,101-120 beds,>100 beds
+105159,GREENBRIAR HEALTHCARE REHABILITATION AND NURSING C,BRADENTON,Manatee,92,FL,For profit - Individual,79,2,True,<=100 beds,50-100 beds
+105166,MADISON POINTE CARE CENTER,NEW PORT RICHEY,Pasco,92,FL,For profit - Limited Liability company,119,3,True,101-120 beds,>100 beds
+105172,FOUNTAIN MANOR HEALTH & REHABILITATION CENTER,NORTH MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,139,5,True,>120 beds,>100 beds
+105175,PLANTATION NURSING & REHABILITATION CENTER,PLANTATION,Broward,92,FL,For profit - Individual,152,4,True,>120 beds,>100 beds
+105176,WINTER HAVEN HEALTH AND REHABILITATION CENTER,WINTER HAVEN,Polk,92,FL,Non profit - Corporation,140,2,True,>120 beds,>100 beds
+105190,"CRESTVIEW REHABILITATION CENTER, LLC",CRESTVIEW,Okaloosa,92,FL,For profit - Corporation,180,5,True,>120 beds,>100 beds
+105193,PARK MEADOWS HEALTHCARE & REHABILITATION CENTER,GAINESVILLE,Alachua,92,FL,For profit - Individual,148,1,True,>120 beds,>100 beds
+105196,THE LODGE HEALTHCARE AND REHABILITATION CENTER,OCALA,Marion,92,FL,For profit - Limited Liability company,99,3,True,<=100 beds,50-100 beds
+105202,APOLLO HEALTHCARE & REHABILITATION CENTER,SAINT PETERSBURG,Pinellas,92,FL,For profit - Limited Liability company,99,2,True,<=100 beds,50-100 beds
+105205,SAVOY AT FORT LAUDERDALE REHABILITATION AND NURSIN,FORT LAUDERDALE,Broward,92,FL,For profit - Corporation,116,2,True,101-120 beds,>100 beds
+105207,MELBOURNE HEALTHCARE AND REHABILITATION CENTER,MELBOURNE,Brevard,92,FL,For profit - Individual,138,1,True,>120 beds,>100 beds
+105210,W FRANK WELLS NURSING HOME,MACCLENNY,Baker,92,FL,Non profit - Corporation,69,2,True,<=100 beds,50-100 beds
+105217,NORTH BEACH HEALTHCARE AND REHABILITATION CENTER,NORTH MIAMI BEACH,Miami-Dade,92,FL,For profit - Limited Liability company,99,1,True,<=100 beds,50-100 beds
+105219,BOCA RATON REHABILITATION CENTER,BOCA RATON,Palm Beach,92,FL,Non profit - Corporation,120,3,True,101-120 beds,>100 beds
+105228,LAURELLWOOD POST- ACUTE AND REHABILITATION CENTER,SAINT PETERSBURG,Pinellas,92,FL,For profit - Corporation,60,2,True,<=100 beds,50-100 beds
+105229,"SANDS AT SOUTH BEACH CARE CENTER, THE",MIAMI BEACH,Miami-Dade,92,FL,For profit - Limited Liability company,230,3,True,>120 beds,>100 beds
+105232,VILLA MARIA NURSING CENTER,NORTH MIAMI,Miami-Dade,92,FL,Non profit - Corporation,212,2,True,>120 beds,>100 beds
+105234,REHABILITATION AND HEALTHCARE CENTER OF TAMPA,TAMPA,Hillsborough,92,FL,Non profit - Corporation,174,1,True,>120 beds,>100 beds
+105237,BROWARD OAKS NURSING AND REHABILITATION,PLANTATION,Broward,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105248,OAK MANOR HEALTHCARE & REHABILITATION CENTER,LARGO,Pinellas,92,FL,For profit - Limited Liability company,180,4,True,>120 beds,>100 beds
+105250,SUNRISE POINT HEALTH AND REHABILITATION CENTER,ROCKLEDGE,Brevard,92,FL,For profit - Limited Liability company,100,1,True,<=100 beds,50-100 beds
+105251,ROCKLEDGE HEALTHCARE & REHABILITATION CENTER,ROCKLEDGE,Brevard,92,FL,For profit - Limited Liability company,107,2,True,101-120 beds,>100 beds
+105252,JACKSON MEMORIAL PERDUE MEDICAL CENTER,CUTLER BAY,Miami-Dade,92,FL,Government - County,163,4,True,>120 beds,>100 beds
+105255,JOHN KNOX VILLAGE OF POMPANO BEACH,POMPANO BEACH,Broward,92,FL,Non profit - Corporation,194,4,True,>120 beds,>100 beds
+105257,AVIATA AT SAINT LUCIE,FORT PIERCE,St. Lucie,92,FL,For profit - Limited Liability company,171,1,True,>120 beds,>100 beds
+105258,AVIATA AT THE SEA - POMPANO BEACH,POMPANO BEACH,Broward,92,FL,For profit - Limited Liability company,83,2,True,<=100 beds,50-100 beds
+105259,MEDICANA NURSING AND REHAB CENTER,LAKE WORTH,Palm Beach,92,FL,For profit - Corporation,116,3,True,101-120 beds,>100 beds
+105261,ATHENS POST ACUTE LLC,DELAND,Volusia,92,FL,For profit - Limited Liability company,60,2,True,<=100 beds,50-100 beds
+105262,BLUE LAKE POST ACUTE,DELAND,Volusia,92,FL,For profit - Limited Liability company,60,1,True,<=100 beds,50-100 beds
+105265,EMERALD COAST CENTER,FORT WALTON BEACH,Okaloosa,92,FL,Non profit - Corporation,120,3,True,101-120 beds,>100 beds
+105267,BAYSIDE HEALTH AND REHABILITATION CENTER,PENSACOLA,Escambia,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105268,LAKESIDE HEALTH CENTER,WEST PALM BEACH,Palm Beach,92,FL,For profit - Corporation,107,4,True,101-120 beds,>100 beds
+105269,GROVES CENTER,LAKE WALES,Polk,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105271,BOCA CIEGA CENTER,GULFPORT,Pinellas,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105274,CLEARWATER CENTER,CLEARWATER,Pinellas,92,FL,Non profit - Corporation,109,1,True,101-120 beds,>100 beds
+105275,SOUTHERN PINES NURSING CENTER,NEW PORT RICHEY,Pasco,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105277,STUART REHABILITATION AND HEALTHCARE,STUART,Martin,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105280,TARPON BAYOU CENTER,TARPON SPRINGS,Pinellas,92,FL,Non profit - Corporation,114,1,True,101-120 beds,>100 beds
+105282,EDEN SPRINGS NURSING AND REHAB CENTER,CRAWFORDVILLE,Wakulla,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105283,LAKELAND HILLS CENTER,LAKELAND,Polk,92,FL,Non profit - Corporation,120,1,True,101-120 beds,>100 beds
+105286,BARTOW CENTER,BARTOW,Polk,92,FL,Non profit - Corporation,120,2,True,101-120 beds,>100 beds
+105287,WESTSIDE OAKS REHABILITATION & NURSING CENTER,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,180,3,True,>120 beds,>100 beds
+105289,LIFE CARE CENTER OF PUNTA GORDA,PUNTA GORDA,Charlotte,92,FL,For profit - Corporation,180,3,True,>120 beds,>100 beds
+105291,LIFE CARE CENTER OF MELBOURNE,MELBOURNE,Brevard,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105292,EAGLE LAKE NURSING AND REHAB CARE CENTER,SAINT PETERSBURG,Pinellas,92,FL,For profit - Limited Liability company,59,1,True,<=100 beds,50-100 beds
+105293,EGRET COVE CENTER,SAINT PETERSBURG,Pinellas,92,FL,Non profit - Corporation,120,2,True,101-120 beds,>100 beds
+105295,"FORT WALTON REHABILITATION CENTER, LLC",FORT WALTON BEACH,Okaloosa,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105296,WESTLAKE NURSING AND REHAB CENTER,DANIA BEACH,Broward,92,FL,For profit - Corporation,88,2,True,<=100 beds,50-100 beds
+105297,BROOKSVILLE HEALTHCARE CENTER,BROOKSVILLE,Hernando,92,FL,Non profit - Corporation,180,2,True,>120 beds,>100 beds
+105298,FT LAUDERDALE HEALTH & REHABILITATION CENTER,FORT LAUDERDALE,Broward,92,FL,For profit - Limited Liability company,169,4,True,>120 beds,>100 beds
+105299,WHISPERING OAKS,TAMPA,Hillsborough,92,FL,Non profit - Corporation,236,3,True,>120 beds,>100 beds
+105300,MARTIN COAST CENTER FOR REHABILITATION AND HEALTHC,HOBE SOUND,Martin,92,FL,For profit - Individual,120,3,True,101-120 beds,>100 beds
+105301,VALENCIA HILLS HEALTH AND REHABILITATION CENTER,LAKELAND,Polk,92,FL,For profit - Limited Liability company,249,1,True,>120 beds,>100 beds
+105302,OAK HAVEN REHAB AND NURSING CENTER,AUBURNDALE,Polk,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105304,"AVANTE AT LEESBURG, INC",LEESBURG,Lake,92,FL,For profit - Corporation,116,3,True,101-120 beds,>100 beds
+105305,FAIRWAY OAKS CENTER,TAMPA,Hillsborough,92,FL,For profit - Individual,120,2,True,101-120 beds,>100 beds
+105307,PARKVIEW REHABILITATION CENTER AT WINTER PARK,WINTER PARK,Orange,92,FL,For profit - Limited Liability company,138,3,True,>120 beds,>100 beds
+105308,AVANTE AT INVERNESS INC,INVERNESS,Citrus,92,FL,For profit - Corporation,104,4,True,101-120 beds,>100 beds
+105310,"AVANTE AT ORMOND BEACH, INC",ORMOND BEACH,Volusia,92,FL,For profit - Corporation,133,4,True,>120 beds,>100 beds
+105311,DAYTONA BEACH HEALTH AND REHABILITATION CENTER,DAYTONA BEACH,Volusia,92,FL,For profit - Limited Liability company,180,3,True,>120 beds,>100 beds
+105315,ST AUGUSTINE HEALTH AND REHABILITATION CENTER,SAINT AUGUSTINE,St. Johns,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105317,CRYSTAL RIVER HEALTH AND REHABILITATION CENTER,CRYSTAL RIVER,Citrus,92,FL,For profit - Limited Liability company,150,3,True,>120 beds,>100 beds
+105319,SUN TERRACE HEALTH CARE CENTER,SUN CITY CENTER,Hillsborough,92,FL,For profit - Partnership,130,4,True,>120 beds,>100 beds
+105320,DADE CITY HEALTH AND REHABILITATION CENTER,DADE CITY,Pasco,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105321,OCALA HEALTH AND REHABILITATION CENTER,OCALA,Marion,92,FL,For profit - Limited Liability company,180,3,True,>120 beds,>100 beds
+105323,"OAKS OF CLEARWATER, THE",CLEARWATER,Pinellas,92,FL,For profit - Corporation,60,2,True,<=100 beds,50-100 beds
+105324,BAYVIEW CENTER,EUSTIS,Lake,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105325,SPACE COAST HEALTHCARE AND REHABILITATION CENTER,MERRITT ISLAND,Brevard,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105326,CANTERBURY TOWERS INC,TAMPA,Hillsborough,92,FL,Non profit - Corporation,60,4,True,<=100 beds,50-100 beds
+105327,CASA MORA REHABILITATION AND EXTENDED CARE,BRADENTON,Manatee,92,FL,Non profit - Other,240,1,True,>120 beds,>100 beds
+105328,SANTA ROSA CENTER FOR REHABILITATION AND HEALING,MILTON,Santa Rosa,92,FL,For profit - Limited Liability company,110,5,True,101-120 beds,>100 beds
+105331,AVENTURA REHAB AND NURSING CENTER,NORTH MIAMI BEACH,Miami-Dade,92,FL,For profit - Limited Liability company,86,4,True,<=100 beds,50-100 beds
+105332,WINTER PARK CARE AND REHABILITATION,WINTER PARK,Orange,92,FL,For profit - Limited Liability company,103,1,True,101-120 beds,>100 beds
+105333,"AVANTE AT MT DORA, INC",MOUNT DORA,Lake,92,FL,For profit - Corporation,116,4,True,101-120 beds,>100 beds
+105335,CASCADES HEALTH AND REHABILITATION CENTER,DELRAY BEACH,Palm Beach,92,FL,Non profit - Corporation,100,2,True,<=100 beds,50-100 beds
+105336,PALMS CARE CENTER AND REHAB,LAUDERDALE LAKES,Broward,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105342,REHAB & HEALTHCARE CENTER OF CAPE CORAL,CAPE CORAL,Lee,92,FL,Non profit - Other,118,1,True,101-120 beds,>100 beds
+105343,HEATHER HILL HEALTHCARE CENTER,NEW PORT RICHEY,Pasco,92,FL,Non profit - Other,105,2,True,101-120 beds,>100 beds
+105346,LAKE MONTGOMERY HEALTH AND REHABILITATION CENTER,LAKE CITY,Columbia,92,FL,For profit - Corporation,95,5,True,<=100 beds,50-100 beds
+105349,ALLIANCE HEALTH AND REHABILITATION CENTER,DELAND,Volusia,92,FL,For profit - Partnership,130,5,True,>120 beds,>100 beds
+105350,LAKE HAVEN NURSING AND REHAB CENTER,DUNEDIN,Pinellas,92,FL,For profit - Corporation,104,1,True,101-120 beds,>100 beds
+105351,BLUE PALMS HEALTH AND REHABILITATION CENTER AT FLE,TAMPA,Hillsborough,92,FL,Non profit - Church related,163,3,True,>120 beds,>100 beds
+105352,VIVO HEALTHCARE SEBRING,SEBRING,Highlands,92,FL,For profit - Corporation,104,2,True,101-120 beds,>100 beds
+105353,SOLARIS HEALTHCARE FOREST LAKE,APOPKA,Seminole,92,FL,For profit - Limited Liability company,222,5,True,>120 beds,>100 beds
+105354,VIVO HEALTHCARE LAKELAND,LAKELAND,Polk,92,FL,For profit - Limited Liability company,185,1,True,>120 beds,>100 beds
+105355,WILLOWBROOKE COURT AT ST ANDREWS ESTATES,BOCA RATON,Palm Beach,92,FL,Non profit - Corporation,89,4,True,<=100 beds,50-100 beds
+105358,RIVERSIDE POST ACUTE,JACKSONVILLE,Duval,92,FL,Non profit - Corporation,240,1,True,>120 beds,>100 beds
+105360,TAMARAC REHABILITATION AND HEALTH CENTER,TAMARAC,Broward,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+105362,VIVO HEALTHCARE WAUCHULA,WAUCHULA,Hardee,92,FL,For profit - Corporation,79,2,True,<=100 beds,50-100 beds
+105363,CHARLOTTE BAY REHAB AND CARE CENTER,PORT CHARLOTTE,Charlotte,92,FL,For profit - Corporation,164,2,True,>120 beds,>100 beds
+105364,SEVEN HILLS HEALTH & REHABILITATION CENTER,TALLAHASSEE,Leon,92,FL,For profit - Limited Liability company,156,4,True,>120 beds,>100 beds
+105365,LIFE CARE CENTER OF ALTAMONTE SPRINGS,ALTAMONTE SPRINGS,Seminole,92,FL,For profit - Corporation,228,2,True,>120 beds,>100 beds
+105366,VIVO HEALTHCARE UNIVERSITY,JACKSONVILLE,Duval,92,FL,For profit - Corporation,117,3,True,101-120 beds,>100 beds
+105371,ST JOHNS NURSING CENTER,LAUDERDALE LAKES,Broward,92,FL,Non profit - Corporation,181,3,True,>120 beds,>100 beds
+105372,"AVANTE AT LAKE WORTH, INC.",LAKE WORTH,Palm Beach,92,FL,For profit - Corporation,138,2,True,>120 beds,>100 beds
+105373,AVIATA AT SAND KEY,CLEARWATER,Pinellas,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105374,MAJESTIC OAKS,ORANGE CITY,Volusia,92,FL,Non profit - Corporation,150,5,True,>120 beds,>100 beds
+105375,SOUTH CAMPUS CARE CENTER AND REHAB,LEESBURG,Lake,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105376,WEST MELBOURNE HEALTH & REHABILITATION CENTER,WEST MELBOURNE,Brevard,92,FL,For profit - Corporation,180,2,True,>120 beds,>100 beds
+105377,LONGWOOD HEALTH AND REHABILITATION CENTER,LONGWOOD,Seminole,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105378,ST MARK VILLAGE,PALM HARBOR,Pinellas,92,FL,Non profit - Corporation,80,5,True,<=100 beds,50-100 beds
+105379,KISSIMMEE HEALTH AND REHABILITATION CENTER,KISSIMMEE,Osceola,92,FL,For profit - Limited Liability company,59,2,True,<=100 beds,50-100 beds
+105381,ORANGE PARK REHABILITATION AND NURSING CENTER,ORANGE PARK,Clay,92,FL,For profit - Limited Liability company,105,4,True,101-120 beds,>100 beds
+105382,SANDGATE GARDENS REHAB AND NURSING CENTER,FORT PIERCE,St. Lucie,92,FL,For profit - Limited Liability company,107,2,True,101-120 beds,>100 beds
+105385,ROYAL OAK NURSING CENTER,DADE CITY,Pasco,92,FL,Non profit - Corporation,120,4,True,101-120 beds,>100 beds
+105387,AMBASSADOR HEALTHCARE AT COLLEGE PARK,FORT MYERS,Lee,92,FL,For profit - Corporation,107,2,True,101-120 beds,>100 beds
+105389,BIRCHWOOD HEALTH AND REHABILITATION CENTER,SARASOTA,Sarasota,92,FL,For profit - Corporation,87,1,True,<=100 beds,50-100 beds
+105390,BALANCED HEALTHCARE,SAINT PETERSBURG,Pinellas,92,FL,For profit - Limited Liability company,299,1,True,>120 beds,>100 beds
+105392,JACKSON MEMORIAL LONG TERM CARE CENTER,MIAMI,Miami-Dade,92,FL,Government - County,180,4,True,>120 beds,>100 beds
+105393,BEAR CREEK NURSING CENTER,HUDSON,Pasco,92,FL,Non profit - Corporation,120,3,True,101-120 beds,>100 beds
+105394,AVIATA AT THE PALMS,PALM HARBOR,Pinellas,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105395,WESTWOOD NURSING AND REHABILITATION CENTER,FORT WALTON BEACH,Okaloosa,92,FL,For profit - Individual,60,5,True,<=100 beds,50-100 beds
+105396,"CHATEAU AT MOORINGS PARK, THE",NAPLES,Collier,92,FL,Non profit - Corporation,106,5,True,101-120 beds,>100 beds
+105397,EVERGREEN WOODS,SPRING HILL,Hernando,92,FL,Non profit - Corporation,120,2,True,101-120 beds,>100 beds
+105398,TIERRA PINES CENTER,LARGO,Pinellas,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105399,SEA BREEZE REHAB AND NURSING CENTER,VERO BEACH,Indian River,92,FL,For profit - Corporation,110,4,True,101-120 beds,>100 beds
+105401,AYERS HEALTH AND REHABILITATION CENTER,TRENTON,Gilchrist,92,FL,Non profit - Corporation,120,5,True,101-120 beds,>100 beds
+105402,BRIDGEVIEW CENTER,ORMOND BEACH,Volusia,92,FL,For profit - Limited Liability company,139,4,True,>120 beds,>100 beds
+105404,"WATERFORD, THE",JUNO BEACH,Palm Beach,92,FL,Non profit - Corporation,60,4,True,<=100 beds,50-100 beds
+105407,SIESTA KEY HEALTH AND REHABILITATION CENTER,SARASOTA,Sarasota,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105408,TREASURE ISLE CARE CENTER,NORTH BAY VILLAGE,Miami-Dade,92,FL,Non profit - Corporation,176,1,True,>120 beds,>100 beds
+105409,GOLFVIEW NURSING CENTER,SAINT PETERSBURG,Pinellas,92,FL,For profit - Limited Liability company,56,2,True,<=100 beds,50-100 beds
+105410,PORT ST LUCIE REHABILITATION AND HEALTHCARE,PORT SAINT LUCIE,St. Lucie,92,FL,For profit - Corporation,180,4,True,>120 beds,>100 beds
+105411,ABBEY DELRAY SOUTH,DELRAY BEACH,Palm Beach,92,FL,Non profit - Corporation,90,4,True,<=100 beds,50-100 beds
+105413,AVIATA AT BROOKSVILLE,BROOKSVILLE,Hernando,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105416,AVIATA AT BENEVA,SARASOTA,Sarasota,92,FL,For profit - Individual,120,2,True,101-120 beds,>100 beds
+105417,AVIATA AT THE BAY,TAMPA,Hillsborough,92,FL,For profit - Limited Liability company,150,1,True,>120 beds,>100 beds
+105420,LOURDES-NOREEN MCKEEN RESIDENCE FOR GERIATRIC CARE,WEST PALM BEACH,Palm Beach,92,FL,Non profit - Corporation,132,5,True,>120 beds,>100 beds
+105421,WOODSIDE HEALTH AND REHABILITATION CENTER,NAPLES,Collier,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105422,"PINELLAS PARK FL OPCO, LLC",PINELLAS PARK,Pinellas,92,FL,For profit - Corporation,120,1,True,101-120 beds,>100 beds
+105423,"TERRACE OF JACKSONVILLE, THE",JACKSONVILLE,Duval,92,FL,For profit - Partnership,180,4,True,>120 beds,>100 beds
+105426,WOODBRIDGE CARE CENTER AND REHAB,TAMPA,Hillsborough,92,FL,For profit - Individual,120,3,True,101-120 beds,>100 beds
+105427,FORT MYERS REHABILITATION AND NURSING CENTER,FORT MYERS,Lee,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105428,LAKE MARIAM HEALTH AND REHABILITATION CENTER,WINTER HAVEN,Polk,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105429,FIRST COAST HEALTH AND REHABILITATION CENTER,JACKSONVILLE,Duval,92,FL,Non profit - Other,100,3,True,<=100 beds,50-100 beds
+105430,REHABILITATION CENTER OF WINTER PARK,MAITLAND,Orange,92,FL,For profit - Limited Liability company,180,1,True,>120 beds,>100 beds
+105431,COURTYARDS OF ORLANDO CARE CENTER AND REHAB,ORLANDO,Orange,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105432,RIVERSIDE CARE CENTER,MIAMI,Miami-Dade,92,FL,For profit - Individual,120,5,True,101-120 beds,>100 beds
+105433,AVIATA AT TALLAHASSEE,TALLAHASSEE,Leon,92,FL,For profit - Limited Liability company,180,2,True,>120 beds,>100 beds
+105434,PLAZA HEALTH AND REHAB,GAINESVILLE,Alachua,92,FL,For profit - Limited Liability company,180,5,True,>120 beds,>100 beds
+105435,SHORES NURSING AND REHAB CENTER,PORT SAINT JOE,Gulf,92,FL,For profit - Corporation,120,1,True,101-120 beds,>100 beds
+105436,MEADOWPARK HEALTH AND REHABILITATION CENTER,DUNEDIN,Pinellas,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105437,CYPRESS COVE CARE CENTER,CRYSTAL RIVER,Citrus,92,FL,Non profit - Corporation,120,5,True,101-120 beds,>100 beds
+105438,ASPIRE AT RIDGE HAVEN,NEW PORT RICHEY,Pasco,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105439,NAPLES HEALTH AND REHABILITATION CENTER,NAPLES,Collier,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105440,AVIATA AT COLONIAL LAKES,WINTER GARDEN,Orange,92,FL,For profit - Limited Liability company,180,1,True,>120 beds,>100 beds
+105441,SUNRISE HEALTH & REHABILITATION CENTER,SUNRISE,Broward,92,FL,For profit - Corporation,237,3,True,>120 beds,>100 beds
+105442,HAINES CITY REHABILITATION AND NURSING CENTER,HAINES CITY,Polk,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105443,AVIATA AT VENICE,VENICE,Sarasota,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105444,WILLOWBROOKE COURT AT AZALEA TRACE,PENSACOLA,Escambia,92,FL,For profit - Corporation,24,5,True,<=100 beds,<50 beds
+105445,AVIATA AT UNIVERSITY HILLS,PENSACOLA,Escambia,92,FL,For profit - Corporation,120,1,True,101-120 beds,>100 beds
+105447,WEST VOLUSIA HEALTHCARE AND REHABILITATION CENTER,DELTONA,Volusia,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105448,TITUSVILLE REHABILITATION & NURSING CENTER,TITUSVILLE,Brevard,92,FL,Non profit - Corporation,157,1,True,>120 beds,>100 beds
+105449,MIAMI SHORES NURSING AND REHAB CENTER,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,99,3,True,<=100 beds,50-100 beds
+105451,PENINSULA HEALTH CENTER BY HARBORVIEW,TARPON SPRINGS,Pinellas,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105452,AVIATA AT ENGLEWOOD,ENGLEWOOD,Sarasota,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105453,KENSINGTON GARDENS REHAB AND NURSING CENTER,CLEARWATER,Pinellas,92,FL,For profit - Individual,150,2,True,>120 beds,>100 beds
+105454,CREEKSIDE HEALTH AND REHABILITATION CENTER,SARASOTA,Sarasota,92,FL,For profit - Corporation,178,3,True,>120 beds,>100 beds
+105455,LAKE PLACID HEALTH AND REHABILITATION CENTER,LAKE PLACID,Highlands,92,FL,For profit - Limited Liability company,180,2,True,>120 beds,>100 beds
+105458,ORMOND REHABILITATION AND NURSING CENTER,ORMOND BEACH,Volusia,92,FL,For profit - Limited Liability company,60,3,True,<=100 beds,50-100 beds
+105459,NURSING & REHABILITATION CENTER OF NEW PORT RICHEY,NEW PORT RICHEY,Pasco,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105460,AVIATA AT NORTH FLORIDA,GAINESVILLE,Alachua,92,FL,For profit - Corporation,120,1,True,101-120 beds,>100 beds
+105461,AVIATA AT BRENTWOOD,LECANTO,Citrus,92,FL,For profit - Individual,120,2,True,101-120 beds,>100 beds
+105462,VIVO HEALTHCARE CLEWISTON,CLEWISTON,Hendry,92,FL,For profit - Corporation,155,2,True,>120 beds,>100 beds
+105463,THE TERRACE AT COURTENAY SPRINGS,MERRITT ISLAND,Brevard,92,FL,For profit - Individual,80,1,True,<=100 beds,50-100 beds
+105464,ANCHOR CARE & REHABILITATION CENTER,PALM BAY,Brevard,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105465,AVIATA AT ARBOR SPRINGS,OCALA,Marion,92,FL,For profit - Individual,180,1,True,>120 beds,>100 beds
+105466,PALM BEACH NURSING CENTER,LAKE WORTH,Palm Beach,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105467,WILLISTON CARE CENTER AND REHAB,WILLISTON,Levy,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105468,"PONCE THERAPY CARE CENTER AND REHAB, THE",SAINT AUGUSTINE,St. Johns,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105470,FERNANDINA BEACH REHABILITATION AND NURSING CENTER,FERNANDINA BEACH,Nassau,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105471,REHABILITATION CENTER OF ORLANDO,ORLANDO,Orange,92,FL,For profit - Corporation,120,1,True,101-120 beds,>100 beds
+105472,VILLAGE ON THE ISLE,VENICE,Sarasota,92,FL,For profit - Corporation,48,5,True,<=100 beds,<50 beds
+105473,RIVER VALLEY REHABILITATION CENTER,BLOUNTSTOWN,Calhoun,92,FL,For profit - Corporation,150,4,True,>120 beds,>100 beds
+105474,VERO BEACH CARE CENTER,VERO BEACH,Indian River,92,FL,For profit - Corporation,159,1,True,>120 beds,>100 beds
+105475,THE TERRACE OF DELRAY BEACH NURSING AND REHABILITA,DELRAY BEACH,Palm Beach,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105476,LEGACY AT BOCA RATON REHABILITATION AND NURSING CE,BOCA RATON,Palm Beach,92,FL,For profit - Corporation,180,3,True,>120 beds,>100 beds
+105477,BAY POINTE NURSING PAVILION,SAINT PETERSBURG,Pinellas,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105478,ADVANCED CARE CENTER,CLEARWATER,Pinellas,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105479,HEALTH CENTRAL PARK,WINTER GARDEN,Orange,92,FL,Non profit - Corporation,218,2,True,>120 beds,>100 beds
+105480,AVIATA AT ROSEWOOD,ORLANDO,Orange,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105481,YAMATO NURSING AND REHABILITATION CENTER,BOCA RATON,Palm Beach,92,FL,For profit - Corporation,180,2,True,>120 beds,>100 beds
+105482,BREEZY HILLS REHAB AND CARE CENTER,LAKELAND,Polk,92,FL,For profit - Individual,120,2,True,101-120 beds,>100 beds
+105484,OKEECHOBEE HEALTH CARE FACILITY,OKEECHOBEE,Okeechobee,92,FL,For profit - Limited Liability company,210,3,True,>120 beds,>100 beds
+105485,HAMLIN PLACE OF BOYNTON BEACH,LANTANA,Palm Beach,92,FL,Non profit - Corporation,120,5,True,101-120 beds,>100 beds
+105486,GATEWAY POST-ACUTE AND REHABILITATION CENTER,PINELLAS PARK,Pinellas,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105487,BAY BREEZE SENIOR LIVING AND REHABILITATION CENTER,GULF BREEZE,Santa Rosa,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105488,RIVERWOOD HEALTHCARE & REHABILITATION CENTER,STARKE,Bradford,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105489,WILLOWBROOKE COURT SKILLED CARE CENTER - EDGEWATER,BOCA RATON,Palm Beach,92,FL,Non profit - Corporation,44,5,True,<=100 beds,<50 beds
+105491,VIVO HEALTHCARE GANDY,TAMPA,Hillsborough,92,FL,For profit - Limited Liability company,160,4,True,>120 beds,>100 beds
+105492,BEACH BREEZE REHAB AND CARE CENTER,WEST PALM BEACH,Palm Beach,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105494,ROYAL PALM BEACH HEALTH AND REHABILITATION CENTER,ROYAL PALM BEACH,Palm Beach,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105495,EMERALD NURSING AND REHABILITATION CENTER,HOLLYWOOD,Broward,92,FL,For profit - Limited Liability company,240,3,True,>120 beds,>100 beds
+105496,ISLES OF BOYNTON NURSING AND REHAB CENTER,BOYNTON BEACH,Palm Beach,92,FL,For profit - Corporation,180,2,True,>120 beds,>100 beds
+105497,VENICE HEALTH AND REHABILITATION CENTER,VENICE,Sarasota,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105498,SUSANNA WESLEY HEALTH CENTER,HIALEAH,Miami-Dade,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105499,SOLARIS HEALTHCARE LELY PALMS,NAPLES,Collier,92,FL,For profit - Limited Liability company,117,3,True,101-120 beds,>100 beds
+105504,MARION AND BERNARD L SAMSON NURSING CENTER,SAINT PETERSBURG,Pinellas,92,FL,Non profit - Other,180,2,True,>120 beds,>100 beds
+105505,MARGATE HEALTH AND REHABILITATION CENTER,MARGATE,Broward,92,FL,For profit - Limited Liability company,170,5,True,>120 beds,>100 beds
+105506,ENCORE AT BOCA RATON REHABILITATION AND NURSING CE,BOCA RATON,Palm Beach,92,FL,For profit - Corporation,154,3,True,>120 beds,>100 beds
+105507,AVIATA AT NORTH FORT MYERS,N FT MYERS,Lee,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105508,EAST RIDGE RETIREMENT VILLAGE INC,CUTLER BAY,Miami-Dade,92,FL,Non profit - Corporation,74,4,True,<=100 beds,50-100 beds
+105509,SEABRANCH HEALTH AND REHABILITATION CENTER,STUART,Martin,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105510,UNITY HEALTHCARE AND REHABILITATION CENTER,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,294,2,True,>120 beds,>100 beds
+105511,HIALEAH SHORES NURSING AND REHAB CENTER,MIAMI,Miami-Dade,92,FL,For profit - Corporation,106,5,True,101-120 beds,>100 beds
+105512,CLERMONT HEALTH AND REHABILITATION CENTER,CLERMONT,Lake,92,FL,Non profit - Corporation,182,3,True,>120 beds,>100 beds
+105513,CLARIDGE HOUSE NURSING AND REHABILITATION CENTER,NORTH MIAMI,Miami-Dade,92,FL,For profit - Corporation,240,1,True,>120 beds,>100 beds
+105514,DEBARY HEALTH AND REHABILITATION CENTER,DEBARY,Volusia,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105515,SOLARIS HEALTHCARE PLANT CITY,PLANT CITY,Hillsborough,92,FL,Non profit - Corporation,180,4,True,>120 beds,>100 beds
+105516,DARCY HALL OF LIFE CARE,WEST PALM BEACH,Palm Beach,92,FL,For profit - Limited Liability company,220,3,True,>120 beds,>100 beds
+105518,WINTER GARDEN REHABILITATION AND NURSING CENTER,WINTER GARDEN,Orange,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105519,NSPIRE HEALTHCARE PLANTATION,PLANTATION,Broward,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105521,"AVANTE AT BOCA RATON, INC.",BOCA RATON,Palm Beach,92,FL,For profit - Corporation,144,1,True,>120 beds,>100 beds
+105522,LEHIGH ACRES HEALTHCARE & REHAB CENTER,LEHIGH ACRES,Lee,92,FL,For profit - Individual,128,2,True,>120 beds,>100 beds
+105523,NORTH PORT REHABILITATION AND NURSING CENTER,NORTH PORT,Sarasota,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105524,PORT CHARLOTTE REHABILITATION CENTER,PORT CHARLOTTE,Charlotte,92,FL,For profit - Partnership,152,3,True,>120 beds,>100 beds
+105525,MANATEE SPRINGS REHABILITATION AND NURSING CENTER,BRADENTON,Manatee,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105526,"TERRACE AT BISHOP'S GLEN, THE",HOLLY HILL,Volusia,92,FL,For profit - Limited Liability company,60,3,True,<=100 beds,50-100 beds
+105528,"TERRACE OF ST CLOUD, THE",SAINT CLOUD,Osceola,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105529,HERITAGE PARK HEALTH CENTER BY HARBORVIEW,BRADENTON,Manatee,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105530,VISTA MANOR HEALTHCARE AND REHABILITATION CENTER,TITUSVILLE,Brevard,92,FL,For profit - Corporation,120,1,True,101-120 beds,>100 beds
+105531,AVIATA AT SAN JOSE,JACKSONVILLE,Duval,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105532,ARCADIA HEALTH AND REHABILITATION CENTER,PENSACOLA,Escambia,92,FL,For profit - Limited Liability company,170,4,True,>120 beds,>100 beds
+105533,REGENTS PARK OF JACKSONVILLE,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105537,SPRINGS AT BOCA CIEGA BAY,SOUTH PASADENA,Pinellas,92,FL,For profit - Limited Liability company,109,4,True,101-120 beds,>100 beds
+105538,HARBOUR HEALTH CENTER,PORT CHARLOTTE,Charlotte,92,FL,For profit - Limited Liability company,104,3,True,101-120 beds,>100 beds
+105539,HEALTHCARE AND REHAB OF SANFORD,SANFORD,Seminole,92,FL,Non profit - Other,114,2,True,101-120 beds,>100 beds
+105541,HOMESTEAD MANOR A PALACE COMMUNITY,HOMESTEAD,Miami-Dade,92,FL,For profit - Partnership,88,5,True,<=100 beds,50-100 beds
+105543,ST ANDREWS BAY SKILLED NURSING AND REHABILITATION,PANAMA CITY,Bay,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105544,SOLARIS HEALTHCARE BAYONET POINT,HUDSON,Pasco,92,FL,Non profit - Corporation,180,2,True,>120 beds,>100 beds
+105546,SOUTH ORANGE HEALTH AND REHABILITATION CENTER,ORLANDO,Orange,92,FL,For profit - Limited Liability company,115,1,True,101-120 beds,>100 beds
+105547,FLAGLER HEALTH AND REHABILITATION CENTER,BUNNELL,Flagler,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105548,MOULTRIE CREEK NURSING AND REHAB CENTER,SAINT AUGUSTINE,St. Johns,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+105549,AVIATA AT THE HARBOR,SAFETY HARBOR,Pinellas,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105550,BROOKWOOD GARDENS REHABILITATION AND NURSING CENTE,HOMESTEAD,Miami-Dade,92,FL,For profit - Limited Liability company,180,2,True,>120 beds,>100 beds
+105551,AVIATA AT BRADENTON,BRADENTON,Manatee,92,FL,For profit - Corporation,110,3,True,101-120 beds,>100 beds
+105552,SANDY RIDGE CENTER FOR REHABILITATION AND HEALING,MILTON,Santa Rosa,92,FL,For profit - Corporation,60,4,True,<=100 beds,50-100 beds
+105553,CARROLLWOOD CARE CENTER,TAMPA,Hillsborough,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105554,WATERFORD NURSING AND REHABILITATION CENTER,HIALEAH GARDENS,Miami-Dade,92,FL,For profit - Corporation,214,4,True,>120 beds,>100 beds
+105555,JUPITER REHABILITATION AND HEALTHCARE CENTER,JUPITER,Palm Beach,92,FL,For profit - Individual,120,2,True,101-120 beds,>100 beds
+105556,VILLAGE ON THE GREEN,LONGWOOD,Seminole,92,FL,Non profit - Corporation,60,4,True,<=100 beds,50-100 beds
+105558,AVIATA AT WEST PALM BEACH,WEST PALM BEACH,Palm Beach,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105559,THE GOOD SAMARITAN SOCIETY-KISSIMMEE VILLAGE,KISSIMMEE,Osceola,92,FL,Non profit - Corporation,161,2,True,>120 beds,>100 beds
+105560,"ST ANNES NURSING CENTER, ST ANNES RESIDENCE INC",MIAMI,Miami-Dade,92,FL,Non profit - Corporation,213,5,True,>120 beds,>100 beds
+105561,SOLARIS HEALTHCARE PENSACOLA,PENSACOLA,Escambia,92,FL,For profit - Individual,180,3,True,>120 beds,>100 beds
+105562,PALM GARDEN OF OCALA,OCALA,Marion,92,FL,For profit - Corporation,180,4,True,>120 beds,>100 beds
+105563,CENTRE POINTE HEALTH AND REHAB CENTER,TALLAHASSEE,Leon,92,FL,For profit - Limited Liability company,140,4,True,>120 beds,>100 beds
+105564,LOTUS NURSING AND REHABILITATION CENTER,ORLANDO,Orange,92,FL,For profit - Limited Liability company,180,3,True,>120 beds,>100 beds
+105565,COASTAL HEALTH AND REHABILITATION CENTER,DAYTONA BEACH,Volusia,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105566,PALM GARDEN OF WINTER HAVEN,WINTER HAVEN,Polk,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105567,SPRINGS AT LAKE POINTE WOODS,SARASOTA,Sarasota,92,FL,For profit - Limited Liability company,101,2,True,101-120 beds,>100 beds
+105568,WINDSOR WOODS REHAB AND HEALTHCARE CENTER,HUDSON,Pasco,92,FL,Non profit - Other,103,3,True,101-120 beds,>100 beds
+105570,INDIGO MANOR,DAYTONA BEACH,Volusia,92,FL,For profit - Limited Liability company,173,1,True,>120 beds,>100 beds
+105571,PALM GARDEN OF GAINESVILLE,GAINESVILLE,Alachua,92,FL,For profit - Limited Liability company,150,2,True,>120 beds,>100 beds
+105572,POMPANO HEALTH AND REHABILITATION CENTER,POMPANO BEACH,Broward,92,FL,Non profit - Corporation,127,2,True,>120 beds,>100 beds
+105574,PALM GARDEN OF LARGO,LARGO,Pinellas,92,FL,For profit - Limited Liability company,140,1,True,>120 beds,>100 beds
+105575,PALMETTO CARE CENTER AND REHAB,HIALEAH,Miami-Dade,92,FL,For profit - Limited Liability company,90,4,True,<=100 beds,50-100 beds
+105577,PALM GARDEN OF ORLANDO,ORLANDO,Orange,92,FL,For profit - Limited Liability company,132,2,True,>120 beds,>100 beds
+105578,AVIATA AT THE SEA - HARBOR BEACH,FORT LAUDERDALE,Broward,92,FL,For profit - Limited Liability company,59,4,True,<=100 beds,50-100 beds
+105579,SAVANNAS PARK HEALTH AND REHABILITATION CENTER,PORT SAINT LUCIE,St. Lucie,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105580,CARLTON SHORES HEALTHCARE AND REHABILITATION CENTE,DAYTONA BEACH,Volusia,92,FL,For profit - Limited Liability company,118,5,True,101-120 beds,>100 beds
+105581,PALM GARDEN OF CLEARWATER,CLEARWATER,Pinellas,92,FL,For profit - Corporation,165,2,True,>120 beds,>100 beds
+105584,SARASOTA MEMORIAL NURSING & REHABILITATION CENTER,SARASOTA,Sarasota,92,FL,Non profit - Corporation,120,5,True,101-120 beds,>100 beds
+105586,OAK VIEW HEALTH AND REHABILITATION CENTER,ORANGE PARK,Clay,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+105587,AVIATA AT COUNTRYSIDE,PALM HARBOR,Pinellas,92,FL,For profit - Individual,120,3,True,101-120 beds,>100 beds
+105588,AVIATA AT SANTA BARBARA,CAPE CORAL,Lee,92,FL,For profit - Individual,120,2,True,101-120 beds,>100 beds
+105589,COQUINA CENTER,ORMOND BEACH,Volusia,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105591,PALM GARDEN OF TAMPA,TAMPA,Hillsborough,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105592,PALM GARDEN OF VERO BEACH,VERO BEACH,Indian River,92,FL,For profit - Limited Liability company,189,4,True,>120 beds,>100 beds
+105593,WILLOWBROOKE COURT AT INDIAN RIVER ESTATES,VERO BEACH,Indian River,92,FL,Non profit - Corporation,20,5,True,<=100 beds,<50 beds
+105596,REGENTS PARK AT AVENTURA,AVENTURA,Miami-Dade,92,FL,For profit - Corporation,180,1,True,>120 beds,>100 beds
+105597,SURREY PLACE NURSING CENTER,LIVE OAK,Suwannee,92,FL,For profit - Corporation,60,2,True,<=100 beds,50-100 beds
+105598,HARBOURS EDGE,DELRAY BEACH,Palm Beach,92,FL,Non profit - Corporation,54,5,True,<=100 beds,50-100 beds
+105599,HILLSIDE HEALTH AND REHABILITATION CENTER	,ZEPHYRHILLS,Pasco,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105600,PALM GARDEN OF PORT SAINT LUCIE,PORT SAINT LUCIE,St. Lucie,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+105601,GRAND BOULEVARD HEALTH AND REHABILITATION CENTER,MIRAMAR BEACH,Walton,92,FL,For profit - Limited Liability company,97,5,True,<=100 beds,50-100 beds
+105602,HAWTHORNE CENTER FOR REHABILITATION AND HEALING OF,OCALA,Marion,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105603,RIVIERA PALMS REHABILITATION CENTER,PALMETTO,Manatee,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105604,COVENANT VILLAGE CARE CENTER,PLANTATION,Broward,92,FL,Non profit - Corporation,60,4,True,<=100 beds,50-100 beds
+105606,NORTHBROOK CENTER FOR REHABILITATION AND HEALING,BROOKSVILLE,Hernando,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105607,PALM GARDEN OF WEST PALM BEACH,WEST PALM BEACH,Palm Beach,92,FL,For profit - Limited Liability company,176,2,True,>120 beds,>100 beds
+105609,NSPIRE HEALTHCARE TAMARAC,TAMARAC,Broward,92,FL,For profit - Corporation,141,2,True,>120 beds,>100 beds
+105610,PALM GARDEN OF AVENTURA,NORTH MIAMI BEACH,Miami-Dade,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105611,AVIATA AT GREENACRES,GREEN ACRES,Palm Beach,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105612,SILVERCREST HEALTH AND REHABILITATION CENTER,CRESTVIEW,Okaloosa,92,FL,For profit - Limited Liability company,60,4,True,<=100 beds,50-100 beds
+105613,LIVE OAK HEALTHCARE AND REHABILITATION CENTER,LIVE OAK,Suwannee,92,FL,For profit - Limited Liability company,180,1,True,>120 beds,>100 beds
+105616,CARRINGTON PLACE OF ST PETE,SAINT PETERSBURG,Pinellas,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105617,AVANTE VILLA AT JACKSONVILLE BEACH INC,JACKSONVILLE BEACH,Duval,92,FL,Non profit - Other,165,4,True,>120 beds,>100 beds
+105618,REGENTS PARK OF WINTER PARK,WINTER PARK,Orange,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105620,HIGHLANDS LAKE CENTER,LAKELAND,Polk,92,FL,For profit - Corporation,179,2,True,>120 beds,>100 beds
+105621,NORTH CAMPUS REHABILITATION AND NURSING CENTER,LEESBURG,Lake,92,FL,For profit - Limited Liability company,90,3,True,<=100 beds,50-100 beds
+105622,DEERFIELD BEACH HEALTH AND REHABILITATION CENTER,POMPANO BEACH,Broward,92,FL,Non profit - Corporation,194,2,True,>120 beds,>100 beds
+105623,WEST GABLES HEALTH CARE CENTER,MIAMI,Miami-Dade,92,FL,For profit - Individual,120,5,True,101-120 beds,>100 beds
+105624,BONIFAY NURSING AND REHAB CENTER,BONIFAY,Holmes,92,FL,For profit - Corporation,180,5,True,>120 beds,>100 beds
+105626,CHAUTAUQUA SPRINGS HEALTH CENTER,DEFUNIAK SPRINGS,Walton,92,FL,For profit - Limited Liability company,180,4,True,>120 beds,>100 beds
+105628,ARABELLA HEALTH & WELLNESS OF PENSACOLA,PENSACOLA,Escambia,92,FL,For profit - Individual,118,4,True,101-120 beds,>100 beds
+105629,SURREY PLACE HEALTHCARE AND REHABILITATION,BRADENTON,Manatee,92,FL,For profit - Corporation,74,5,True,<=100 beds,50-100 beds
+105630,VICAR'S LANDING NURSING HOME,PONTE VEDRA BEACH,St. Johns,92,FL,Non profit - Corporation,30,5,True,<=100 beds,<50 beds
+105631,AVIATA AT BIG BEND,PERRY,Taylor,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105632,AVIATA AT HARTS HARBOR,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,180,3,True,>120 beds,>100 beds
+105634,GULFSIDE HEALTH AND REHABILITATION CENTER,CLEARWATER,Pinellas,92,FL,For profit - Limited Liability company,76,2,True,<=100 beds,50-100 beds
+105635,MELBOURNE TERRACE REHABILITATION CENTER,MELBOURNE,Brevard,92,FL,For profit - Limited Liability company,179,2,True,>120 beds,>100 beds
+105636,BELLEAIR HEALTH CARE CENTER,CLEARWATER,Pinellas,92,FL,For profit - Partnership,120,4,True,101-120 beds,>100 beds
+105637,MARIANNA HEALTH AND REHABILITATION,MARIANNA,Jackson,92,FL,Government - City,180,4,True,>120 beds,>100 beds
+105638,PARKLANDS CARE CENTER AND REHAB,GAINESVILLE,Alachua,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105640,NORTH LAKE CARE CENTER AND REHAB,LAKE PARK,Palm Beach,92,FL,For profit - Limited Liability company,85,3,True,<=100 beds,50-100 beds
+105641,NSPIRE HEALTHCARE KENDALL,KENDALL,Miami-Dade,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105643,ISLAND LAKE CENTER,LONGWOOD,Seminole,92,FL,For profit - Individual,120,4,True,101-120 beds,>100 beds
+105644,AVIATA AT FLETCHER,TAMPA,Hillsborough,92,FL,For profit - Individual,120,1,True,101-120 beds,>100 beds
+105645,BARTRAM CROSSING,JACKSONVILLE,Duval,92,FL,Non profit - Corporation,100,5,True,<=100 beds,50-100 beds
+105649,CYPRESS CARE CENTER,WILDWOOD,Sumter,92,FL,For profit - Limited Liability company,180,2,True,>120 beds,>100 beds
+105650,BAYSHORE POINTE NURSING AND REHAB CENTER,TAMPA,Hillsborough,92,FL,For profit - Limited Liability company,117,3,True,101-120 beds,>100 beds
+105651,BLUE PALMS HEALTH AND REHABILITATION CENTER OF DAY,DAYTONA BEACH,Volusia,92,FL,For profit - Limited Liability company,100,4,True,<=100 beds,50-100 beds
+105652,PALATKA CENTER FOR REHABILITATION AND HEALING,PALATKA,Putnam,92,FL,For profit - Limited Liability company,180,3,True,>120 beds,>100 beds
+105653,AVIATA AT ORANGE PARK,ORANGE PARK,Clay,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105654,WESTCHESTER GARDENS HEALTH & REHABILITATION,CLEARWATER,Pinellas,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105655,"INN AT FREEDOM VILLAGE, THE",BRADENTON,Manatee,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105657,DIAMOND RIDGE HEALTH AND REHABILITATION CENTER,LECANTO,Citrus,92,FL,For profit - Limited Liability company,142,5,True,>120 beds,>100 beds
+105658,SOLARIS HEALTHCARE LAKE ZEPHYR,ZEPHYRHILLS,Pasco,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105659,LAKE WORTH REHABILITATION CENTER,LAKE WORTH,Palm Beach,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105660,"MANOR AT CARPENTERS, THE",LAKELAND,Polk,92,FL,Non profit - Corporation,72,4,True,<=100 beds,50-100 beds
+105662,GRACEVILLE HEALTH CENTER,GRACEVILLE,Jackson,92,FL,For profit - Individual,147,5,True,>120 beds,>100 beds
+105663,AVIATA AT GREEN COVE SPRINGS,GREEN COVE SPRINGS,Clay,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105664,GAINESVILLE HEALTH AND REHABILITATION,GAINESVILLE,Alachua,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105665,AVIATA AT SOUTH DAYTONA,SOUTH DAYTONA,Volusia,92,FL,For profit - Limited Liability company,65,3,True,<=100 beds,50-100 beds
+105666,LANIER REHABILITATION CENTER,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105668,MEMORIAL MANOR,PEMBROKE PINES,Broward,92,FL,Government - Hospital district,120,5,True,101-120 beds,>100 beds
+105670,AVANTE AT ST CLOUD INC,SAINT CLOUD,Osceola,92,FL,For profit - Corporation,131,4,True,>120 beds,>100 beds
+105671,AVANTE AT MELBOURNE INC,MELBOURNE,Brevard,92,FL,For profit - Corporation,110,2,True,101-120 beds,>100 beds
+105672,GULF COAST VILLAGE,CAPE CORAL,Lee,92,FL,Non profit - Corporation,85,,True,<=100 beds,50-100 beds
+105673,INDIAN RIVER CENTER,WEST MELBOURNE,Brevard,92,FL,For profit - Corporation,179,1,True,>120 beds,>100 beds
+105679,REGENTS PARK OF SUNRISE,SUNRISE,Broward,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105680,NSPIRE HEALTHCARE LAUDERHILL,LAUDERHILL,Broward,92,FL,For profit - Corporation,109,3,True,101-120 beds,>100 beds
+105682,PALM GARDEN OF JACKSONVILLE,JACKSONVILLE,Duval,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105683,LABELLE HEALTH AND REHABILITATION CENTER,LABELLE,Hendry,92,FL,For profit - Limited Liability company,93,5,True,<=100 beds,50-100 beds
+105684,VIVO HEALTHCARE NORMANDY,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105685,MENORAH HOUSE,BOCA RATON,Palm Beach,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105686,SPRINGTREE REHABILITATION & HEALTH CARE CENTER,SUNRISE,Broward,92,FL,For profit - Limited Liability company,110,5,True,101-120 beds,>100 beds
+105687,SOLARIS HEALTHCARE PARKWAY,STUART,Martin,92,FL,Non profit - Corporation,117,3,True,101-120 beds,>100 beds
+105688,AVENTURA AT THE BAY,SAINT PETERSBURG,Pinellas,92,FL,For profit - Limited Liability company,274,,True,>120 beds,>100 beds
+105690,HIGHLAND PINES REHABILITATION CENTER,CLEARWATER,Pinellas,92,FL,Non profit - Corporation,115,1,True,101-120 beds,>100 beds
+105692,VIVO HEALTHCARE ORANGE PARK,ORANGE PARK,Clay,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105693,CHARMING LAKES REHAB,LAKELAND,Polk,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105694,SABAL PALMS HEALTH & REHABILITATION,LARGO,Pinellas,92,FL,For profit - Limited Liability company,244,2,True,>120 beds,>100 beds
+105696,WINDSOR HEALTH AND REHABILITATION CENTER,STARKE,Bradford,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105697,EAST BAY REHABILITATION CENTER,CLEARWATER,Pinellas,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105700,NORTHDALE REHABILITATION CENTER,TAMPA,Hillsborough,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105701,SOLARIS HEALTHCARE MERRITT ISLAND,MERRITT ISLAND,Brevard,92,FL,Non profit - Corporation,180,3,True,>120 beds,>100 beds
+105702,VIVO HEALTHCARE MEADOWS,SARASOTA,Sarasota,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105703,ARBOR TRAIL REHAB AND SKILLED NURSING CENTER,INVERNESS,Citrus,92,FL,For profit - Limited Liability company,116,4,True,101-120 beds,>100 beds
+105705,LAKE PORT SQUARE HEALTH CENTER,LEESBURG,Lake,92,FL,For profit - Limited Liability company,80,3,True,<=100 beds,50-100 beds
+105706,VIVO HEALTHCARE WEST ORANGE,OCOEE,Orange,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105707,FOURAKER HILLS REHAB AND NURSING CENTER,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105708,OAKPARK HEALTH AND REHABILITATION CENTER,PALM HARBOR,Pinellas,92,FL,Non profit - Other,180,5,True,>120 beds,>100 beds
+105709,NSPIRE HEALTHCARE MIAMI LAKES,HIALEAH,Miami-Dade,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105710,JACKSONVILLE NURSING AND REHAB CENTER,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,163,4,True,>120 beds,>100 beds
+105711,SHORESIDE HEALTH AND REHABILITATION CENTER,MIAMI,Miami-Dade,92,FL,For profit - Corporation,150,4,True,>120 beds,>100 beds
+105712,ALHAMBRA HEALTHCARE & REHABILITATION CENTER	,SAINT PETERSBURG,Pinellas,92,FL,For profit - Limited Liability company,60,3,True,<=100 beds,50-100 beds
+105713,ALPINE HEALTH AND REHABILITATION CENTER,SAINT PETERSBURG,Pinellas,92,FL,Non profit - Corporation,57,3,True,<=100 beds,50-100 beds
+105714,CONCORDIA MANOR,SAINT PETERSBURG,Pinellas,92,FL,For profit - Limited Liability company,39,2,True,<=100 beds,<50 beds
+105715,HAMPTON COURT NURSING AND REHABILITATION CENTER,NORTH MIAMI BEACH,Miami-Dade,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105717,TIMBERRIDGE NURSING & REHABILITATION CENTER,OCALA,Marion,92,FL,For profit - Corporation,180,3,True,>120 beds,>100 beds
+105718,AVIATA AT CENTRAL PARK,BRANDON,Hillsborough,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105719,PALACE AT KENDALL NURSING AND REHABILITATION CENTE,MIAMI,Miami-Dade,92,FL,For profit - Partnership,180,5,True,>120 beds,>100 beds
+105720,MAYFLOWER HEALTHCARE CENTER,WINTER PARK,Orange,92,FL,Non profit - Corporation,60,5,True,<=100 beds,50-100 beds
+105721,CEDAR HILL NURSING AND REHAB CENTER,JACKSONVILLE,Duval,92,FL,Government - City/county,120,3,True,101-120 beds,>100 beds
+105723,CEDARBROOK HEALTH AND REHABILITATION CENTER,FORT MYERS,Lee,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105724,OCALA OAKS REHABILITATION CENTER,OCALA,Marion,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105725,ELON MANOR NURSING AND REHABILITATION CENTER,TAMPA,Hillsborough,92,FL,Non profit - Corporation,96,3,True,<=100 beds,50-100 beds
+105727,WASHINGTON REHABILITATION AND NURSING CENTER,CHIPLEY,Washington,92,FL,For profit - Corporation,180,5,True,>120 beds,>100 beds
+105728,ORLANDO HEALTH AND REHABILITATION CENTER,ORLANDO,Orange,92,FL,Non profit - Corporation,391,1,True,>120 beds,>100 beds
+105729,CHIPOLA HEALTH AND REHABILITATION CENTER,MARIANNA,Jackson,92,FL,For profit - Limited Liability company,60,5,True,<=100 beds,50-100 beds
+105730,SPRING LAKE REHABILITATION CENTER,WINTER HAVEN,Polk,92,FL,For profit - Partnership,132,4,True,>120 beds,>100 beds
+105731,COMMONS AT ORLANDO LUTHERAN TOWERS,ORLANDO,Orange,92,FL,Non profit - Corporation,168,3,True,>120 beds,>100 beds
+105732,THE CEDAR AT MEASE LIFE,DUNEDIN,Pinellas,92,FL,Non profit - Corporation,100,5,True,<=100 beds,50-100 beds
+105733,PALM GARDEN OF PINELLAS,LARGO,Pinellas,92,FL,For profit - Individual,120,1,True,101-120 beds,>100 beds
+105734,SOLARIS HEALTHCARE OSCEOLA,SAINT CLOUD,Osceola,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105735,ORANGE CITY NURSING AND REHAB CENTER,DEBARY,Volusia,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105736,PALM GARDEN OF SUN CITY,SUN CITY CENTER,Hillsborough,92,FL,For profit - Limited Liability company,132,1,True,>120 beds,>100 beds
+105737,MACCLENNY NURSING AND REHAB CENTER,MACCLENNY,Baker,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105738,SOLARIS HEALTHCARE IMPERIAL,NAPLES,Collier,92,FL,Non profit - Corporation,113,3,True,101-120 beds,>100 beds
+105743,FLEET LANDING,ATLANTIC BEACH,Duval,92,FL,Non profit - Corporation,100,5,True,<=100 beds,50-100 beds
+105744,REGENCY OAKS HEALTH CENTER,CLEARWATER,Pinellas,92,FL,For profit - Limited Liability company,60,2,True,<=100 beds,50-100 beds
+105745,CYPRESS VILLAGE,JACKSONVILLE,Duval,92,FL,For profit - Corporation,100,5,True,<=100 beds,50-100 beds
+105747,ROSEWOOD HEALTHCARE AND REHABILITATION CENTER,PENSACOLA,Escambia,92,FL,For profit - Limited Liability company,155,4,True,>120 beds,>100 beds
+105749,ABBEY REHABILITATION AND NURSING CENTER,SAINT PETERSBURG,Pinellas,92,FL,Non profit - Corporation,132,1,True,>120 beds,>100 beds
+105751,SPECIALTY HEALTH AND REHABILITATION CENTER,PENSACOLA,Escambia,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105754,CONWAY LAKES HEALTH & REHABILITATION CENTER,ORLANDO,Orange,92,FL,For profit - Individual,120,1,True,101-120 beds,>100 beds
+105755,HEARTLAND NURSING & REHAB CENTER,BOYNTON BEACH,Palm Beach,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105756,LIFE CARE CENTER OF HILLIARD,HILLIARD,Nassau,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+105757,WESTMINSTER TOWERS,ORLANDO,Orange,92,FL,Non profit - Corporation,120,3,True,101-120 beds,>100 beds
+105761,SUNSET LAKE HEALTHCARE AND REHABILITATION CENTER,VENICE,Sarasota,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105762,PROSPER HEALTH AND REHABILITATION CENTER,PALM BEACH GARDENS,Palm Beach,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105764,AVIATA AT THE GARDENS - TALLAHASSEE,TALLAHASSEE,Leon,92,FL,For profit - Limited Liability company,109,3,True,101-120 beds,>100 beds
+105765,GARDENS NURSING AND REHAB CENTER,MIAMI,Miami-Dade,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105769,SOLARIS HEALTHCARE LAKE CITY,LAKE CITY,Columbia,92,FL,Non profit - Other,120,4,True,101-120 beds,>100 beds
+105770,TRI-COUNTY NURSING HOME,TRENTON,Gilchrist,92,FL,Non profit - Other,81,5,True,<=100 beds,50-100 beds
+105774,INDIAN BEACH NURSING AND REHAB CENTER,SARASOTA,Sarasota,92,FL,Non profit - Other,101,1,True,101-120 beds,>100 beds
+105776,PORT ORANGE NURSING AND REHAB CENTER,PORT ORANGE,Volusia,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+105777,DAVENPORT NURSING AND REHAB CENTER,DAVENPORT,Polk,92,FL,For profit - Corporation,60,3,True,<=100 beds,50-100 beds
+105779,HEALTHPARK CARE CENTER,FORT MYERS,Lee,92,FL,Government - Hospital district,112,5,True,101-120 beds,>100 beds
+105780,OAKS AT AVON,AVON PARK,Highlands,92,FL,For profit - Corporation,104,3,True,101-120 beds,>100 beds
+105782,SOLARIS HEALTHCARE APOPKA,APOPKA,Orange,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105783,SOLARIS HEALTHCARE EAST ORLANDO,ORLANDO,Orange,92,FL,For profit - Limited Liability company,110,5,True,101-120 beds,>100 beds
+105784,"MANOR AT BLUE WATER BAY, THE",NICEVILLE,Okaloosa,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105786,BAYONET POINT HEALTH CENTER BY HARBORVIEW,HUDSON,Pasco,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105790,SOLARIS SENIOR LIVING NORTH NAPLES,NAPLES,Collier,92,FL,Non profit - Other,60,4,True,<=100 beds,50-100 beds
+105791,DELANEY PARK HEALTH AND REHABILITATION CENTER,ORLANDO,Orange,92,FL,Non profit - Other,89,3,True,<=100 beds,50-100 beds
+105792,LIFE CARE CENTER OF WINTER HAVEN,WINTER HAVEN,Polk,92,FL,For profit - Corporation,177,4,True,>120 beds,>100 beds
+105793,ROYAL OAKS NURSING AND REHAB CENTER,TITUSVILLE,Brevard,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105795,AVIATA AT CORAL BAY,WEST PALM BEACH,Palm Beach,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105796,EDGEWATER AT WATERMAN VILLAGE,MOUNT DORA,Lake,92,FL,Non profit - Corporation,120,4,True,101-120 beds,>100 beds
+105797,GUARDIAN CARE NURSING & REHABILITATION CENTER,ORLANDO,Orange,92,FL,Non profit - Corporation,120,2,True,101-120 beds,>100 beds
+105801,JOSEPH L MORSE HEALTH CENTER INC THE,WEST PALM BEACH,Palm Beach,92,FL,Non profit - Corporation,230,5,True,>120 beds,>100 beds
+105803,"TERRACE OF HIALEAH, THE",HIALEAH,Miami-Dade,92,FL,For profit - Corporation,276,3,True,>120 beds,>100 beds
+105804,VIVO HEALTHCARE FORT PIERCE,FORT PIERCE,St. Lucie,92,FL,For profit - Corporation,79,3,True,<=100 beds,50-100 beds
+105805,RADIANT NURSING AND REHAB AT PALATKA,PALATKA,Putnam,92,FL,For profit - Limited Liability company,65,4,True,<=100 beds,50-100 beds
+105807,MADISON HEALTH AND REHABILITATION CENTER,MADISON,Madison,92,FL,For profit - Limited Liability company,60,5,True,<=100 beds,50-100 beds
+105808,THE PAVILION AT CRESCENT LAKE,CRESCENT CITY,Putnam,92,FL,For profit - Limited Liability company,92,5,True,<=100 beds,50-100 beds
+105809,GOOD SAMARITAN CENTER,LIVE OAK,Suwannee,92,FL,Non profit - Other,161,5,True,>120 beds,>100 beds
+105810,"MIRACLE HILL NURSING & REHABILITATION CENTER, INC",TALLAHASSEE,Leon,92,FL,Non profit - Corporation,120,3,True,101-120 beds,>100 beds
+105812,ROYAL CARE OF AVON PARK,AVON PARK,Highlands,92,FL,For profit - Limited Liability company,90,1,True,<=100 beds,50-100 beds
+105813,PARK RIDGE NURSING CENTER,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,104,5,True,101-120 beds,>100 beds
+105816,"LILAC AT BAYVIEW, THE",SAINT AUGUSTINE,St. Johns,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105817,PLYMOUTH HARBOR INCORPORATED,SARASOTA,Sarasota,92,FL,Non profit - Corporation,56,5,True,<=100 beds,50-100 beds
+105819,TIFFANY HALL NURSING AND REHAB CENTER,PORT SAINT LUCIE,St. Lucie,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105820,UNIVERSITY CROSSING,JACKSONVILLE,Duval,92,FL,Non profit - Corporation,111,5,True,101-120 beds,>100 beds
+105821,TAYLOR CARE CENTER,JACKSONVILLE,Duval,92,FL,Non profit - Corporation,120,4,True,101-120 beds,>100 beds
+105822,GARDENS HEALTHCARE & REHABILITATION CENTER,DAYTONA BEACH,Volusia,92,FL,For profit - Limited Liability company,108,2,True,101-120 beds,>100 beds
+105824,GREENVILLE NURSING AND REHAB CENTER,GREENVILLE,Madison,92,FL,For profit - Limited Liability company,51,1,True,<=100 beds,50-100 beds
+105825,SUWANNEE VALLEY NURSING CENTER,JASPER,Hamilton,92,FL,For profit - Limited Liability company,60,4,True,<=100 beds,50-100 beds
+105826,"PAVILION AT JACKSONVILLE, THE",JACKSONVILLE,Duval,92,FL,For profit - Individual,60,4,True,<=100 beds,50-100 beds
+105827,FINNISH-AMERICAN VILLAGE,LAKE WORTH,Palm Beach,92,FL,Non profit - Other,45,5,True,<=100 beds,<50 beds
+105828,WATERS EDGE HEALTH AND REHABILITATION,PALM CITY,Martin,92,FL,For profit - Corporation,36,5,True,<=100 beds,<50 beds
+105831,PALM CITY NURSING & REHAB CENTER,PALM CITY,Martin,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105834,NORTH BANK CENTER FOR REHABILITATION AND HEALING,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105835,PINE TRAIL NURSING AND REHAB CENTER,LAKE WORTH,Palm Beach,92,FL,For profit - Limited Liability company,52,2,True,<=100 beds,50-100 beds
+105837,BOYNTON BEACH REHABILITATION CENTER,BOYNTON BEACH,Palm Beach,92,FL,For profit - Limited Liability company,168,3,True,>120 beds,>100 beds
+105838,EDWARD J HEALEY REHABILITATION AND NURSING CENTER,RIVIERA BEACH,Palm Beach,92,FL,Government - County,120,5,True,101-120 beds,>100 beds
+105839,"TERRACE OF KISSIMMEE, THE",KISSIMMEE,Osceola,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105840,EMORY L BENNETT MEMORIAL VETERANS NURSING HOME,DAYTONA BEACH,Volusia,92,FL,Government - State,120,3,True,101-120 beds,>100 beds
+105842,CRESCENT HEALTH AND REHABILITATION CENTER,SARASOTA,Sarasota,92,FL,For profit - Limited Liability company,140,1,True,>120 beds,>100 beds
+105843,HARBORVIEW HEALTH CENTER WEST ALTAMONTE,ALTAMONTE SPRINGS,Seminole,92,FL,For profit - Limited Liability company,116,2,True,101-120 beds,>100 beds
+105846,BAYA POINTE NURSING AND REHABILITATION CENTER,LAKE CITY,Columbia,92,FL,For profit - Corporation,90,1,True,<=100 beds,50-100 beds
+105849,WRIGHTS HEALTHCARE AND REHABILITATION CENTER,SEMINOLE,Pinellas,92,FL,For profit - Individual,60,3,True,<=100 beds,50-100 beds
+105851,STRATFORD COURT OF BOCA RATON,BOCA RATON,Palm Beach,92,FL,For profit - Corporation,60,4,True,<=100 beds,50-100 beds
+105852,BOCA CIRCLE REHABILITATION CENTER,BOCA RATON,Palm Beach,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105854,WESTMINSTER OAKS,TALLAHASSEE,Leon,92,FL,Non profit - Corporation,120,5,True,101-120 beds,>100 beds
+105855,RULEME CENTER,EUSTIS,Lake,92,FL,For profit - Limited Liability company,138,3,True,>120 beds,>100 beds
+105856,PREMIER PLACE AT THE GLENVIEW,NAPLES,Collier,92,FL,For profit - Corporation,42,5,True,<=100 beds,<50 beds
+105858,CITRUS HEALTH AND REHABILITATION CENTER,INVERNESS,Citrus,92,FL,For profit - Limited Liability company,111,4,True,101-120 beds,>100 beds
+105859,SOLARIS HEALTHCARE CHARLOTTE HARBOR,PORT CHARLOTTE,Charlotte,92,FL,Non profit - Corporation,180,4,True,>120 beds,>100 beds
+105860,CENTURY CENTER FOR REHABILITATION AND HEALING,CENTURY,Escambia,92,FL,For profit - Limited Liability company,88,4,True,<=100 beds,50-100 beds
+105861,NURSING & REHABILITATION CENTER OF MELBOURNE,MELBOURNE,Brevard,92,FL,For profit - Corporation,167,2,True,>120 beds,>100 beds
+105864,PAGE REHABILITATION AND HEALTHCARE CENTER,FORT MYERS,Lee,92,FL,For profit - Corporation,180,2,True,>120 beds,>100 beds
+105866,PLAZA WEST,SUN CITY CENTER,Hillsborough,92,FL,For profit - Limited Liability company,113,5,True,101-120 beds,>100 beds
+105868,METRO WEST NURSING AND REHAB CENTER,ORLANDO,Orange,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+105870,LIFE CARE CENTER OF CITRUS COUNTY,LECANTO,Citrus,92,FL,For profit - Individual,120,2,True,101-120 beds,>100 beds
+105872,TUSKAWILLA NURSING AND REHAB CENTER,WINTER SPRINGS,Seminole,92,FL,For profit - Limited Liability company,98,3,True,<=100 beds,50-100 beds
+105875,COLONIAL SKILLED NURSING FACILITY LLC,WEST PALM BEACH,Palm Beach,92,FL,For profit - Corporation,30,4,True,<=100 beds,<50 beds
+105878,PINELLAS POINT NURSING AND REHAB CENTER,SAINT PETERSBURG,Pinellas,92,FL,For profit - Corporation,60,1,True,<=100 beds,50-100 beds
+105879,WESTMINSTER WINTER PARK,WINTER PARK,Orange,92,FL,Non profit - Church related,80,3,True,<=100 beds,50-100 beds
+105881,HAWTHORNE CENTER FOR REHABILITATION AND HEALING OF,BRANDON,Hillsborough,92,FL,For profit - Limited Liability company,132,4,True,>120 beds,>100 beds
+105882,WINKLER COURT,FORT MYERS,Lee,92,FL,Non profit - Corporation,120,1,True,101-120 beds,>100 beds
+105884,EXCEL CARE CENTER,TAMPA,Hillsborough,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+105885,VIERA HEALTHCARE AND REHABILITATION CENTER,VIERA,Brevard,92,FL,For profit - Individual,114,2,True,101-120 beds,>100 beds
+105886,ANSLEY COVE HEALTHCARE AND REHABILITATION,MAITLAND,Orange,92,FL,For profit - Limited Liability company,39,1,True,<=100 beds,<50 beds
+105888,AVIATA AT ST CLOUD,SAINT CLOUD,Osceola,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+105891,YBOR CITY CENTER FOR REHABILITATION AND HEALING,TAMPA,Hillsborough,92,FL,For profit - Limited Liability company,80,3,True,<=100 beds,50-100 beds
+105892,LAKE PARK OF MADISON NURSING AND REHABILITATION CE,MADISON,Madison,92,FL,For profit - Corporation,103,4,True,101-120 beds,>100 beds
+105895,AVIATA AT SEMINOLE,SEMINOLE,Pinellas,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105901,WESTMINSTER WOODS ON JULINGTON CREEK,JACKSONVILLE,St. Johns,92,FL,Non profit - Corporation,60,5,True,<=100 beds,50-100 beds
+105903,AZURE SHORES REHAB,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105904,ATLANTIC SHORES NURSING AND REHAB CENTER,MELBOURNE,Brevard,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+105910,CORAL REEF SUBACUTE CARE CENTER LLC,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,180,1,True,>120 beds,>100 beds
+105911,WESTGATE HEALTH AND REHABILITATION CENTER,WEST PALM BEACH,Palm Beach,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105915,SOLARIS HEALTHCARE DAYTONA,DAYTONA BEACH,Volusia,92,FL,Non profit - Corporation,73,5,True,<=100 beds,50-100 beds
+105917,AVIATA AT JACKSONVILLE,JACKSONVILLE,Duval,92,FL,For profit - Corporation,116,3,True,101-120 beds,>100 beds
+105921,GARDENS COURT,PALM BEACH GARDENS,Palm Beach,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+105924,BLOUNTSTOWN HEALTH AND REHABILITATION CENTER,BLOUNTSTOWN,Calhoun,92,FL,For profit - Limited Liability company,96,5,True,<=100 beds,50-100 beds
+105926,WESTMINSTER SUNCOAST,SAINT PETERSBURG,Pinellas,92,FL,Non profit - Corporation,120,3,True,101-120 beds,>100 beds
+105927,FOUNTAINS REHABILITATION AT MILL COVE,JACKSONVILLE,Duval,92,FL,For profit - Corporation,84,4,True,<=100 beds,50-100 beds
+105928,LIFE CARE CENTER OF ORANGE PARK,ORANGE PARK,Clay,92,FL,For profit - Corporation,180,5,True,>120 beds,>100 beds
+105930,VILLA HEALTHCARE & REHABILITATION CENTER,DELAND,Volusia,92,FL,For profit - Individual,120,4,True,101-120 beds,>100 beds
+105935,PENSACOLA NURSING & REHABILITATION CENTER,PENSACOLA,Escambia,92,FL,For profit - Individual,120,1,True,101-120 beds,>100 beds
+105937,BLUE PALMS HEALTH AND REHABILITATION CENTER OF DEL,DELAND,Volusia,92,FL,For profit - Limited Liability company,60,5,True,<=100 beds,50-100 beds
+105939,PALMETTO SUBACUTE CARE CENTER,MIAMI,Miami-Dade,92,FL,For profit - Corporation,95,4,True,<=100 beds,50-100 beds
+105949,FLORIDA PRESBYTERIAN HOMES INC,LAKELAND,Polk,92,FL,Non profit - Church related,68,3,True,<=100 beds,50-100 beds
+105951,AVIATA AT OAKFIELD,BRANDON,Hillsborough,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105952,AVIATA AT GRAND OAKS,PALM COAST,Flagler,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+105955,ADVINIA CARE AT VENICE,VENICE,Sarasota,92,FL,For profit - Corporation,45,1,True,<=100 beds,<50 beds
+105959,ADDINGTON PLACE AT COLLEGE HARBOR,SAINT PETERSBURG,Pinellas,92,FL,For profit - Limited Liability company,52,4,True,<=100 beds,50-100 beds
+105960,SOLARIS HEALTHCARE WINDERMERE,ORLANDO,Orange,92,FL,Non profit - Other,120,5,True,101-120 beds,>100 beds
+105961,SHANDS JACKSONVILLE MEDICAL CENTER,JACKSONVILLE,Duval,92,FL,Non profit - Corporation,56,5,True,<=100 beds,50-100 beds
+105962,LIFE CARE CENTER AT WELLS CROSSING,ORANGE PARK,Clay,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+105963,LAFAYETTE NURSING AND REHABILITATION CENTER,MAYO,Lafayette,92,FL,For profit - Limited Liability company,60,5,True,<=100 beds,50-100 beds
+105965,CAPRI HEALTH AND REHABILITATION CENTER,VENICE,Sarasota,92,FL,For profit - Corporation,129,1,True,>120 beds,>100 beds
+105966,LARSEN HEALTH CENTER,FORT MYERS,Lee,92,FL,Non profit - Corporation,180,3,True,>120 beds,>100 beds
+105967,LAKE BENNET CENTER FOR REHABILITATION & HEALING,OCOEE,Orange,92,FL,For profit - Individual,120,2,True,101-120 beds,>100 beds
+105968,VI AT LAKESIDE VILLAGE,LANTANA,Palm Beach,92,FL,For profit - Partnership,60,5,True,<=100 beds,50-100 beds
+105970,MARIANNA NURSING AND CARE CENTER,MARIANNA,Jackson,92,FL,For profit - Individual,120,5,True,101-120 beds,>100 beds
+105974,LIFE CARE CENTER OF ORLANDO,ORLANDO,Orange,92,FL,For profit - Corporation,132,3,True,>120 beds,>100 beds
+105975,COMMUNITY HEALTH AND REHABILITATION CENTER,PANAMA CITY,Bay,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105978,GULF SHORE CARE CENTER,PINELLAS PARK,Pinellas,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+105979,SOLARIS HEALTHCARE COCONUT CREEK,COCONUT CREEK,Broward,92,FL,For profit - Individual,120,4,True,101-120 beds,>100 beds
+105980,LAKESIDE CENTER FOR REHABILITATION AND HEALING,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,122,4,True,>120 beds,>100 beds
+105982,SUN HARBOR HEALTHCARE,PORT CHARLOTTE,Charlotte,92,FL,For profit - Individual,120,3,True,101-120 beds,>100 beds
+105983,HARBORVIEW SARASOTA,SARASOTA,Sarasota,92,FL,For profit - Limited Liability company,81,2,True,<=100 beds,50-100 beds
+105985,AVIATA AT PALM BAY,PALM BAY,Brevard,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+105986,SOLARIS HEALTHCARE ZEPHYRHILLS,ZEPHYRHILLS,Pasco,92,FL,For profit - Limited Liability company,113,5,True,101-120 beds,>100 beds
+105987,HUNTERS CREEK NURSING AND REHAB CENTER,ORLANDO,Orange,92,FL,For profit - Limited Liability company,116,2,True,101-120 beds,>100 beds
+105995,ADVINIACARE AT NAPLES,NAPLES,Collier,92,FL,For profit - Corporation,40,1,True,<=100 beds,<50 beds
+105996,AVIATA AT SPRING HILL,BROOKSVILLE,Hernando,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+105998,VIVO HEALTHCARE WINTER HAVEN,WINTER HAVEN,Polk,92,FL,For profit - Individual,120,1,True,101-120 beds,>100 beds
+105999,LIFE CARE CENTER OF OCALA,OCALA,Marion,92,FL,For profit - Individual,120,5,True,101-120 beds,>100 beds
+106000,ASPIRE AT EVANS,FORT MYERS,Lee,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+106002,WEDGEWOOD HEALTHCARE AND REHABILITATION CENTER,LAKELAND,Polk,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+106003,LADY LAKE SPECIALTY CARE CENTER AND REHAB,LADY LAKE,Lake,92,FL,For profit - Corporation,145,3,True,>120 beds,>100 beds
+106005,WEST DELRAY NURSING & REHAB CENTER,DELRAY BEACH,Palm Beach,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+106006,BALDOMERO LOPEZ MEMORIAL VETERANS NURSING HOME,LAND O LAKES,Pasco,92,FL,Government - State,120,5,True,101-120 beds,>100 beds
+106007,FLORIDEAN HEALTH & REHABILITATION CENTER,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,90,5,True,<=100 beds,50-100 beds
+106008,OSPREY POINT NURSING CENTER,BUSHNELL,Sumter,92,FL,For profit - Limited Liability company,60,5,True,<=100 beds,50-100 beds
+106009,CROSS CITY NURSING AND REHABILITATION CENTER,CROSS CITY,Dixie,92,FL,For profit - Corporation,60,5,True,<=100 beds,50-100 beds
+106011,KISSIMMEE NURSING & REHABILITATION CENTER,KISSIMMEE,Osceola,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+106012,LIFE CARE CENTER OF PORT SAINT LUCIE,PORT SAINT LUCIE,St. Lucie,92,FL,For profit - Corporation,123,3,True,>120 beds,>100 beds
+106013,CHATSWORTH AT PGA NATIONAL,PALM BEACH GARDENS,Palm Beach,92,FL,For profit - Corporation,62,5,True,<=100 beds,50-100 beds
+106015,ST. ANDREW POST-ACUTE REHABILITATION CENTER,TAMPA,Hillsborough,92,FL,For profit - Limited Liability company,45,2,True,<=100 beds,<50 beds
+106017,AVIATA AT PALMA SOLA BAY,BRADENTON,Manatee,92,FL,For profit - Limited Liability company,105,1,True,101-120 beds,>100 beds
+106018,GLADES HEALTH CARE CENTER,PAHOKEE,Palm Beach,92,FL,Non profit - Corporation,120,4,True,101-120 beds,>100 beds
+106019,"LODGE AT CYPRESS COVE, THE",FORT MYERS,Lee,92,FL,Non profit - Corporation,64,5,True,<=100 beds,50-100 beds
+106020,EAGLERIDGE HEALTH AND REHABILITATION CENTER,FORT MYERS,Lee,92,FL,For profit - Corporation,120,1,True,101-120 beds,>100 beds
+106021,PONCE HEALTH AND REHABILITATION CENTER,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,147,5,True,>120 beds,>100 beds
+106022,BROOKDALE PALMER RANCH SNF,SARASOTA,Sarasota,92,FL,For profit - Limited Liability company,60,1,True,<=100 beds,50-100 beds
+106024,SOLARIS HEALTHCARE COLLEGE PARK,ORLANDO,Orange,92,FL,For profit - Limited Liability company,108,2,True,101-120 beds,>100 beds
+106025,LIFE CARE CENTER OF SARASOTA,SARASOTA,Manatee,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+106028,AVIATA AT SHOAL CREEK,CRESTVIEW,Okaloosa,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+106029,AVIATA AT LAKE MARY,LAKE MARY,Seminole,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+106030,WESTMINSTER POINT PLEASANT,BRADENTON,Manatee,92,FL,Non profit - Corporation,120,5,True,101-120 beds,>100 beds
+106031,"VICTORIA NURSING & REHABILITATION CENTER, INC.",MIAMI,Miami-Dade,92,FL,For profit - Corporation,264,5,True,>120 beds,>100 beds
+106032,AVIATA AT SARASOTA,SARASOTA,Sarasota,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+106033,VIVO HEALTHCARE  ST PETERSBURG,SAINT PETERSBURG,Pinellas,92,FL,For profit - Corporation,96,1,True,<=100 beds,50-100 beds
+106034,JACKSON GARDENS HEALTH AND REHABILITATION CENTER,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+106035,INN AT SARASOTA BAY CLUB,SARASOTA,Sarasota,92,FL,For profit - Corporation,44,4,True,<=100 beds,<50 beds
+106036,GROVE HEALTHCARE AND REHABILITATION CENTER AND REH,HERNANDO,Citrus,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+106038,"ALEXANDER ""SANDY"" NININGER STATE VETERANS NURSING",PEMBROKE PINES,Broward,92,FL,Government - State,120,3,True,101-120 beds,>100 beds
+106040,WESTMINSTER ST AUGUSTINE,SAINT AUGUSTINE,St. Johns,92,FL,Non profit - Church related,30,5,True,<=100 beds,<50 beds
+106041,HARBOURWOOD POST-ACUTE AND REHABILITATION CENTER,CLEARWATER,Pinellas,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+106042,FREEDOM SQUARE HEALTH CARE CENTER,SEMINOLE,Pinellas,92,FL,For profit - Corporation,116,3,True,101-120 beds,>100 beds
+106043,RIVERCHASE HEALTH AND REHABILITATION CENTER,QUINCY,Gadsden,92,FL,For profit - Individual,120,5,True,101-120 beds,>100 beds
+106045,BRYNWOOD HEALTH AND REHABILITATION CENTER,MONTICELLO,Jefferson,92,FL,For profit - Corporation,97,4,True,<=100 beds,50-100 beds
+106046,TERRACE HEALTHCARE & REHABILITATION CENTER,GAINESVILLE,Alachua,92,FL,For profit - Limited Liability company,138,5,True,>120 beds,>100 beds
+106047,LIFE CARE CENTER AT INVERRARY,LAUDERHILL,Broward,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+106048,PRUITTHEALTH - SANTA ROSA,MILTON,Santa Rosa,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+106049,LIFE CARE CENTER OF NEW PORT RICHEY,NEW PORT RICHEY,Pasco,92,FL,For profit - Corporation,113,3,True,101-120 beds,>100 beds
+106051,"CORAL BAY AT PENSACOLA, LLC",PENSACOLA,Escambia,92,FL,For profit - Partnership,210,4,True,>120 beds,>100 beds
+106052,"HAVENS AT PENSACOLA, THE",PENSACOLA,Escambia,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+106053,SUNNYSIDE NURSING HOME,SARASOTA,Sarasota,92,FL,Non profit - Church related,60,5,True,<=100 beds,50-100 beds
+106055,NORTHWEST FLORIDA COMMUNITY HOSPITAL (SNU),CHIPLEY,Washington,92,FL,For profit - Corporation,34,4,True,<=100 beds,<50 beds
+106056,CLIFFORD CHESTER SIMS STATE VETERANS NURSING HOME,PANAMA CITY,Bay,92,FL,Government - State,120,5,True,101-120 beds,>100 beds
+106057,LIFE CARE CENTER OF ESTERO,ESTERO,Lee,92,FL,For profit - Corporation,155,5,True,>120 beds,>100 beds
+106058,WOODLAND GROVE HEALTHCARE & REHABILITATION CENTER,JACKSONVILLE,Duval,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+106059,DOUGLAS JACOBSON STATE VETERANS NURSING HOME,PORT CHARLOTTE,Charlotte,92,FL,Government - State,120,2,True,101-120 beds,>100 beds
+106060,LIFE CARE CENTER OF PALM BAY,PALM BAY,Brevard,92,FL,For profit - Corporation,141,5,True,>120 beds,>100 beds
+106061,RIDGECREST HEALTHCARE AND REHABILITATION CENTER,DELAND,Volusia,92,FL,For profit - Limited Liability company,146,5,True,>120 beds,>100 beds
+106062,BENTLEY CARE CENTER,NAPLES,Collier,92,FL,For profit - Corporation,84,3,True,<=100 beds,50-100 beds
+106063,GLENRIDGE ON PALMER RANCH INC.,SARASOTA,Sarasota,92,FL,Non profit - Corporation,61,5,True,<=100 beds,50-100 beds
+106064,LIFE CARE CENTER OF JACKSONVILLE,JACKSONVILLE,Duval,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+106065,ISLE HEALTHCARE & REHABILITATION CENTER,ORANGE PARK,Clay,92,FL,For profit - Limited Liability company,108,3,True,101-120 beds,>100 beds
+106066,OAK HAMMOCK AT THE UNIVERSITY OF FLORIDA INC,GAINESVILLE,Alachua,92,FL,Non profit - Corporation,73,4,True,<=100 beds,50-100 beds
+106067,"NURSING CENTER AT LA POSADA, THE",PALM BEACH GARDENS,Palm Beach,92,FL,For profit - Individual,40,3,True,<=100 beds,<50 beds
+106068,LAKEVIEW TERRACE REHAB AND HEALTH CARE CENTER,ALTOONA,Lake,92,FL,Non profit - Corporation,40,5,True,<=100 beds,<50 beds
+106069,LAKE WALES WELLNESS AND REHABILITATION CENTER,LAKE WALES,Polk,92,FL,For profit - Corporation,100,1,True,<=100 beds,50-100 beds
+106070,DESOTO HEALTH AND REHAB,ARCADIA,De Soto,92,FL,For profit - Corporation,78,4,True,<=100 beds,50-100 beds
+106072,VILLAGE PLACE HEALTHCARE AND REHABILITATION CENTER,PORT CHARLOTTE,Charlotte,92,FL,For profit - Limited Liability company,104,3,True,101-120 beds,>100 beds
+106073,LIFE CARE CENTER OF PENSACOLA,PENSACOLA,Escambia,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+106074,AVIATA AT KISSIMMEE GARDENS,KISSIMMEE,Osceola,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+106075,GARDEN VIEW HEALTH AND REHABILITATION CENTER,VERO BEACH,Indian River,92,FL,For profit - Limited Liability company,72,3,True,<=100 beds,50-100 beds
+106076,VI AT AVENTURA,AVENTURA,Miami-Dade,92,FL,For profit - Corporation,40,5,True,<=100 beds,<50 beds
+106077,MOOSEHAVEN,ORANGE PARK,Clay,92,FL,Non profit - Corporation,72,4,True,<=100 beds,50-100 beds
+106079,TRINITY REGIONAL REHAB CENTER,TRINITY,Pasco,92,FL,For profit - Corporation,120,3,True,101-120 beds,>100 beds
+106080,VILLA MARIA WEST SKILLED NURSING FACILITY,HIALEAH GARDENS,Miami-Dade,92,FL,Non profit - Church related,27,5,True,<=100 beds,<50 beds
+106081,ARABELLA HEALTH & WELLNESS OF CARRABELLE,CARRABELLE,Franklin,92,FL,For profit - Limited Liability company,74,5,True,<=100 beds,50-100 beds
+106083,FREEDOM POINTE HEALTH CENTER,THE VILLAGES,Lake,92,FL,For profit - Limited Liability company,72,3,True,<=100 beds,50-100 beds
+106084,"AVANTE AT OCALA, INC",OCALA,Marion,92,FL,For profit - Corporation,133,4,True,>120 beds,>100 beds
+106085,BAY VILLAGE OF SARASOTA,SARASOTA,Sarasota,92,FL,Non profit - Corporation,95,4,True,<=100 beds,50-100 beds
+106086,ASTORIA HEALTH AND REHABILITATION CENTER,WINTER HAVEN,Polk,92,FL,For profit - Corporation,132,3,True,>120 beds,>100 beds
+106088,CLYDE E LASSEN STATE VETERANS NURSING HOME,SAINT AUGUSTINE,St. Johns,92,FL,Government - State,120,4,True,101-120 beds,>100 beds
+106089,OASIS AT THE CONCH REPUBLIC NURSING AND REHAB,KEY WEST,Monroe,92,FL,For profit - Limited Liability company,120,1,True,101-120 beds,>100 beds
+106090,BENDERSON FAMILY SKILLED NURSING AND REHAB CENTER,SARASOTA,Sarasota,92,FL,Non profit - Corporation,45,5,True,<=100 beds,<50 beds
+106091,LUXE AT WELLINGTON REHABILITATION CENTER THE,WELLINGTON,Palm Beach,92,FL,For profit - Corporation,120,2,True,101-120 beds,>100 beds
+106092,OASIS AT THE KEYS NURSING AND REHAB,TAVERNIER,Monroe,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+106093,LUXE AT LUTZ REHABILITATION CENTER (THE),LUTZ,Hillsborough,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+106094,RIVIERA HEALTH RESORT,CORAL GABLES,Miami-Dade,92,FL,For profit - Corporation,223,5,True,>120 beds,>100 beds
+106095,CLUB HEALTHCARE AND REHABILITATION CENTER AT THE V,THE VILLAGES,Sumter,92,FL,For profit - Limited Liability company,68,1,True,<=100 beds,50-100 beds
+106096,"PAVILION FOR HEALTH CARE, THE",PENNEY FARMS,Clay,92,FL,Non profit - Corporation,50,5,True,<=100 beds,50-100 beds
+106097,HIDDEN LAKES SENIOR LIVING COMMUNITY,VERO BEACH,Indian River,92,FL,For profit - Limited Liability company,24,3,True,<=100 beds,<50 beds
+106098,HAWTHORNE CENTER FOR REHAB & HEALING  OF SARASOTA,SARASOTA,Sarasota,92,FL,For profit - Individual,120,3,True,101-120 beds,>100 beds
+106099,"VILLAGES HEALTHCARE AND REHABILITATION CENTER, THE",LADY LAKE,Lake,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+106100,UNIVERSITY HEALTH AND REHABILITATION CENTER,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,148,4,True,>120 beds,>100 beds
+106102,SARASOTA POINT REHABILITATION CENTER,SARASOTA,Sarasota,92,FL,For profit - Limited Liability company,120,4,True,101-120 beds,>100 beds
+106103,GULFPORT NURSING CENTER,PASADENA,Pinellas,92,FL,For profit - Corporation,126,1,True,>120 beds,>100 beds
+106104,RENAISSANCE AT THE TERRACES,BONITA SPRINGS,Lee,92,FL,Non profit - Corporation,40,4,True,<=100 beds,<50 beds
+106105,SKYTOP VIEW REHABILITATION CENTER,CLERMONT,Lake,92,FL,For profit - Individual,30,5,True,<=100 beds,<50 beds
+106106,GLADES WEST REHABILITATION AND NURSING C,PEMBROKE PINES,Broward,92,FL,For profit - Individual,120,5,True,101-120 beds,>100 beds
+106108,OAKTON PLACE HEALTH AND REHABILITATION AT THE ARLI,NAPLES,Collier,92,FL,For profit - Limited Liability company,44,2,True,<=100 beds,<50 beds
+106109,KINDRED HOSPITAL SOUTH FLORIDA HOLLYWOOD,HOLLYWOOD,Broward,92,FL,For profit - Corporation,30,3,True,<=100 beds,<50 beds
+106110,CHILDRENS COMPREHENSIVE CARE CENTER INC,POMPANO BEACH,Broward,92,FL,Non profit - Corporation,36,1,True,<=100 beds,<50 beds
+106111,HEALTH CENTER AT SINAI RESIDENCES,BOCA RATON,Palm Beach,92,FL,Non profit - Corporation,60,5,True,<=100 beds,50-100 beds
+106112,TAMPA LAKES HEALTH AND REHABILITATION CENTER,LUTZ,Hillsborough,92,FL,For profit - Limited Liability company,179,4,True,>120 beds,>100 beds
+106113,LEE MEMORIAL HOSPITAL SKILLED NURSING UNIT,FORT MYERS,Lee,92,FL,Government - Hospital district,18,5,True,<=100 beds,<50 beds
+106114,BUFFALO CROSSINGS HEALTHCARE & REHABILITATION CEN,THE VILLAGES,Sumter,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+106115,BRIDGEWATER PARK HEALTH & REHABILITATION CENTER,OCALA,Marion,92,FL,For profit - Corporation,120,5,True,101-120 beds,>100 beds
+106116,AVIATA AT BRYAN DAIRY,LARGO,Pinellas,92,FL,For profit - Limited Liability company,158,1,True,>120 beds,>100 beds
+106117,OLIVE BRANCH HEALTH AND REHABILITATION CENTER,PENSACOLA,Escambia,92,FL,For profit - Limited Liability company,90,4,True,<=100 beds,50-100 beds
+106118,WESTMINSTER BALDWIN PARK,ORLANDO,Orange,92,FL,Non profit - Church related,40,5,True,<=100 beds,<50 beds
+106119,SOLARIS HEALTHCARE WATERMAN,TAVARES,Lake,92,FL,For profit - Corporation,120,4,True,101-120 beds,>100 beds
+106120,SCOTT LAKE HEALTH AND REHABILITATION CENTER,LAKELAND,Polk,92,FL,For profit - Corporation,120,1,True,101-120 beds,>100 beds
+106121,PRUITTHEALTH - PANAMA CITY,PANAMA CITY,Bay,92,FL,For profit - Individual,101,4,True,101-120 beds,>100 beds
+106122,GULF COAST MEDICAL CENTER SKILLED NURSING UNIT,FORT MYERS,Lee,92,FL,Government - Hospital district,75,5,True,<=100 beds,50-100 beds
+106123,VIERA DEL MAR HEALTH AND REHABILITATION CENTER,VIERA,Brevard,92,FL,For profit - Limited Liability company,131,2,True,>120 beds,>100 beds
+106124,PRUITTHEALTH - FLEMING ISLAND,FLEMING ISLAND,Clay,92,FL,For profit - Limited Liability company,97,5,True,<=100 beds,50-100 beds
+106126,LAKE CITY HEALTHCARE AND REHABILITATION CENTER,LAKE CITY,Columbia,92,FL,For profit - Limited Liability company,113,3,True,101-120 beds,>100 beds
+106127,SOLARIS HEALTHCARE CELEBRATION,KISSIMMEE,Osceola,92,FL,For profit - Limited Liability company,120,3,True,101-120 beds,>100 beds
+106128,MIAMI SPRINGS NURSING AND REHABILITATION CENTER,MIAMI SPRINGS,Miami-Dade,92,FL,For profit - Limited Liability company,269,4,True,>120 beds,>100 beds
+106129,GARDENS AT TERRACINA HEALTH & REHABILITATION,NAPLES,Collier,92,FL,For profit - Corporation,30,5,True,<=100 beds,<50 beds
+106131,SIERRA LAKES NURSING & REHABILITATION CENTER,MIAMI,Miami-Dade,92,FL,For profit - Individual,180,2,True,>120 beds,>100 beds
+106132,SOUTH DADE NURSING AND REHABILITATION CENTER,MIAMI,Miami-Dade,92,FL,For profit - Corporation,180,1,True,>120 beds,>100 beds
+106133,NORTH DADE NURSING AND REHABILITATION CENTER,NORTH MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,245,2,True,>120 beds,>100 beds
+106134,LAKES OF CLERMONT HEALTH AND REHABILITATION CENTER,CLERMONT,Lake,92,FL,For profit - Corporation,80,3,True,<=100 beds,50-100 beds
+106135,DOLPHIN POINTE HEALTH CARE CENTER,JACKSONVILLE,Duval,92,FL,For profit - Limited Liability company,146,3,True,>120 beds,>100 beds
+106136,DE LUNA HEALTH AND REHABILITATION CENTER,PENSACOLA,Escambia,92,FL,For profit - Limited Liability company,90,5,True,<=100 beds,50-100 beds
+106137,THE PRESERVE,FORT MYERS,Lee,92,FL,Non profit - Corporation,75,4,True,<=100 beds,50-100 beds
+106138,"BRIDGEWALK ON HARDEN HEALTH AND REHABILITATION, LL",LAKELAND,Polk,92,FL,For profit - Corporation,120,1,True,101-120 beds,>100 beds
+106139,CHATHAM GLEN HEALTHCARE AND REHABILITATION CENTER,THE VILLAGES,Marion,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+106140,PRUITTHEALTH - SOUTHWOOD,TALLAHASSEE,Leon,92,FL,For profit - Corporation,101,5,True,101-120 beds,>100 beds
+106142,RIVER CITY NURSING AND REHAB CENTER,JACKSONVILLE,Duval,92,FL,For profit - Corporation,116,4,True,101-120 beds,>100 beds
+106143,MIDDLEBURG REHABILITATION AND NURSING CENTER,MIDDLEBURG,Clay,92,FL,For profit - Limited Liability company,120,5,True,101-120 beds,>100 beds
+106144,APOPKA HEALTH AND REHABILITATION CENTER,APOPKA,Orange,92,FL,Non profit - Corporation,180,1,True,>120 beds,>100 beds
+106145,OAK HILL HEALTH & REHABILITATION,BROOKSVILLE,Hernando,92,FL,For profit - Limited Liability company,109,3,True,101-120 beds,>100 beds
+106146,THE CLUB AT LAKE GIBSON,LAKELAND,Polk,92,FL,For profit - Limited Liability company,120,2,True,101-120 beds,>100 beds
+106147,BLUE HERON HEALTH AND REHABILITATION,WESLEY CHAPEL,Pasco,92,FL,For profit - Limited Liability company,141,2,True,>120 beds,>100 beds
+106148,LUXE AT JUPITER REHABILITATION CENTER (THE),JUPITER,Palm Beach,92,FL,For profit - Partnership,129,1,True,>120 beds,>100 beds
+106149,MAGNOLIA RIDGE HEALTH AND REHABILITATION CENTER,GAINESVILLE,Alachua,92,FL,For profit - Limited Liability company,223,3,True,>120 beds,>100 beds
+106150,"PRUITTHEALTH-NORTH TAMPA, LLC",LUTZ,Hillsborough,92,FL,For profit - Corporation,90,,True,<=100 beds,50-100 beds
+106151,ALWYN C CASHE STATE VETERANS NURSING HOME,ORLANDO,Orange,92,FL,Government - State,112,2,True,101-120 beds,>100 beds
+106152,DESTINATION HEALTH AND REHABILITATION CENTER,DESTIN,Okaloosa,92,FL,For profit - Partnership,119,5,True,101-120 beds,>100 beds
+106153,LEGACY POINTE AT UCF,OVIEDO,Seminole,92,FL,Non profit - Corporation,48,3,True,<=100 beds,<50 beds
+106155,VICTORIA CROSSING REHABILITATION CENTER,BRANDON,Hillsborough,92,FL,For profit - Partnership,120,,True,101-120 beds,>100 beds
+106156,"PRUITTHEALTH - PENSACOLA, LLC",PENSACOLA,Escambia,92,FL,For profit - Corporation,120,,True,101-120 beds,>100 beds
+686123,KENDALL LAKES HEALTHCARE AND REHAB CENTER,MIAMI,Miami-Dade,92,FL,For profit - Corporation,150,5,True,>120 beds,>100 beds
+686124,HARMONY HEALTH CENTER,MIAMI,Miami-Dade,92,FL,For profit - Limited Liability company,203,5,True,>120 beds,>100 beds
+686125,THE LILAC AT SILVER PALMS,NORTH MIAMI,Miami-Dade,92,FL,For profit - Corporation,104,3,True,101-120 beds,>100 beds
+686128,ARDIE R COPAS STATE VETERANS NURSING HOME,PORT SAINT LUCIE,St. Lucie,92,FL,Government - State,120,4,True,101-120 beds,>100 beds

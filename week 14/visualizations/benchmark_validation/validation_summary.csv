@@ -1,0 +1,9 @@
+method,MAE H1,MAE H3,MAE H7,RMSE H1,RMSE H3,RMSE H7
+Persistence,7.766,9.434,8.399,11.82,14.285,12.853
+Seasonal naive,8.399,8.399,8.399,12.853,12.853,12.853
+Ridge | Local,6.403,6.927,7.169,9.738,10.565,10.969
+Ridge | Global (raw scale),6.28,6.77,7.014,9.554,10.353,10.727
+Ridge | Global (per-facility normalized),6.372,6.912,7.195,9.714,10.605,11.062
+RF | Local,6.791,7.252,7.474,10.525,11.184,11.493
+RF | Global (raw scale),6.244,6.73,6.977,9.596,10.322,10.711
+RF | Global (per-facility normalized),6.32,6.831,7.075,9.744,10.531,10.923

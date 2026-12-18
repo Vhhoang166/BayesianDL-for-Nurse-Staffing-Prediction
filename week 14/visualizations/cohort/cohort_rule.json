@@ -1,0 +1,12 @@
+{
+  "start": "facilities present in PBJ Q4 2025",
+  "valid_day": "PBJ row, MDScensus > 0, Hrs_CNA >= 0",
+  "complete_days_required": 365,
+  "max_zero_cna_share_2025": 0.01,
+  "zero_share_scope": "whole 2025 year (train + validation), not per period",
+  "flow": {
+    "start": 689,
+    "complete_2025": 682,
+    "cohort": 676
+  }
+}

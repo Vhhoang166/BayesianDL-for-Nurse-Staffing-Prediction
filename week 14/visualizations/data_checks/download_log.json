@@ -1,0 +1,51 @@
+{
+  "provider_info": {
+    "source": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/nursing-homes/nursing-homes_2025-09-24.zip",
+    "member": "NH_ProviderInfo_Sep2025.csv",
+    "file": "dataset/provider_info_2025-09-24.csv",
+    "sha256": "d19a88a991c35da6713012defe39c7148dd5e11dad1d4d7c9dd0d92545cfce4f",
+    "downloaded": "2026-11-27"
+  },
+  "pbj_2025Q4": {
+    "quarter": "2025Q4",
+    "rows": 63388,
+    "file": "dataset/pbj_fl_2025q4.csv",
+    "sha256": "0fbb2d5e1c44a072e700ba355749373ac6b4d123b6509a582898a7c6d4e0c0b5",
+    "downloaded": "2026-11-27"
+  },
+  "pbj_2025Q1": {
+    "quarter": "2025Q1",
+    "rows": 61740,
+    "file": "dataset/pbj_fl_2025q1.csv",
+    "sha256": "bf78992fe28f7ce48e7f37cc6a27392ea0cb69b9f1faea03dc4794b4742934ee",
+    "downloaded": "2026-11-27"
+  },
+  "pbj_2025Q2": {
+    "quarter": "2025Q2",
+    "rows": 62517,
+    "file": "dataset/pbj_fl_2025q2.csv",
+    "sha256": "aac4974dffcca49d8ea3079d3084d0917f07fe9e19b716431b335287c6707d6e",
+    "downloaded": "2026-11-27"
+  },
+  "pbj_2025Q3": {
+    "quarter": "2025Q3",
+    "rows": 63112,
+    "file": "dataset/pbj_fl_2025q3.csv",
+    "sha256": "5adc8092d2027aabe378185f5ac08b33dad29a2042a6de6ce226bb82d2ea01f7",
+    "downloaded": "2026-11-27"
+  },
+  "pbj_2026Q1": {
+    "quarter": "2026Q1",
+    "rows": 61740,
+    "file": "dataset/pbj_fl_2026q1.csv",
+    "sha256": "16d6392c440ffd7c91ccba505a230737bbdbae78ea6e21a60616a693f0d9c69f",
+    "downloaded": "2026-12-11"
+  },
+  "pbj_2026Q2": {
+    "quarter": "2026Q2",
+    "rows": 62790,
+    "file": "dataset/pbj_fl_2026q2.csv",
+    "sha256": "daf8f87fea45b7a105256313c3814fc271c1d3cb288a19a27220ce33d6f523fd",
+    "downloaded": "2026-12-11"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "cohort_file": "week 14/visualizations/cohort/cohort_ids.txt",
+  "cohort_sha256": "1dff3a8ad929de7ee3442e80c648b4981ce279f2b76d9e644d9494f19d9d3b00",
+  "facilities": 676,
+  "data_files": [
+    "dataset/pbj_fl_2025q1.csv",
+    "dataset/pbj_fl_2025q2.csv",
+    "dataset/pbj_fl_2025q3.csv",
+    "dataset/pbj_fl_2025q4.csv"
+  ],
+  "data_sha256": {
+    "2025q1": "bf78992fe28f7ce48e7f37cc6a27392ea0cb69b9f1faea03dc4794b4742934ee",
+    "2025q2": "aac4974dffcca49d8ea3079d3084d0917f07fe9e19b716431b335287c6707d6e",
+    "2025q3": "5adc8092d2027aabe378185f5ac08b33dad29a2042a6de6ce226bb82d2ea01f7",
+    "2025q4": "0fbb2d5e1c44a072e700ba355749373ac6b4d123b6509a582898a7c6d4e0c0b5"
+  },
+  "reads_2026_data": false,
+  "window": 14,
+  "fit_target_days": [
+    "2025-01-15",
+    "2025-09-30"
+  ],
+  "examples_per_facility": 259,
+  "origins": [
+    "2025-09-30",
+    "2025-12-30"
+  ],
+  "common_targets": [
+    "2025-10-07",
+    "2025-12-31"
+  ],
+  "target_days": 86,
+  "pairs_per_horizon": 58136,
+  "horizons": [
+    1,
+    3,
+    7
+  ],
+  "multi_step": "recursive",
+  "ridge_alpha": 1.0,
+  "rf": {
+    "n_estimators": 80,
+    "min_samples_leaf": 8,
+    "max_features": 1.0,
+    "random_state": 17
+  },
+  "clip_at_zero": true,
+  "tie_threshold": 0.5,
+  "runtime_seconds": {
+    "Ridge | Local": 2.1,
+    "Ridge | Global (raw scale)": 0.0,
+    "Ridge | Global (per-facility normalized)": 0.0,
+    "RF | Local": 14.1,
+    "RF | Global (raw scale)": 38.6,
+    "RF | Global (per-facility normalized)": 38.6
+  },
+  "n_jobs": -1,
+  "sklearn": "1.7.2"
+}

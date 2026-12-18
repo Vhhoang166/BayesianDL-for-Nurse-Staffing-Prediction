@@ -1,0 +1,9 @@
+item,facilities,share_%
+Florida facilities in PBJ,689,100.0
+Joined to Provider Information,689,100.0
+Not joined,0,0.0
+Size (primary): <=100 beds,172,25.0
+Size (primary): 101-120 beds,328,47.6
+Size (primary): >120 beds,189,27.4
+Size (primary): missing beds,0,0.0
+Size (primary): no metadata,0,0.0
